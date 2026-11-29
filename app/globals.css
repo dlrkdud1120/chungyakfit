@@ -10,11 +10,12 @@
   --color-line: #e3e8e6; /* 얇은 구분선 */
   --color-ok: #2e9e6a; /* 판정: 안정 */
   --color-bad: #d9534f; /* 판정: 어려움 */
+  --color-paper: #f7f6f2; /* 페이지 바탕(따뜻한 미색) */
   --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
 }
 
 body {
-  background: #fbfcfb;
+  background: var(--color-paper);
   color: var(--color-ink);
   font-family: var(--font-sans);
   word-break: keep-all;

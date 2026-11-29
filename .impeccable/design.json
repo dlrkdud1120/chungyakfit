@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-29T00:00:00+09:00",
+  "title": "Design System: 청약핏",
+  "extensions": {
+    "colorMeta": {
+      "brand": { "role": "primary", "displayName": "깊은 숲 초록", "canonical": "#1f4e46", "tonalRamp": ["#0d2420", "#163a34", "#1f4e46", "#2f6a60", "#4f8a7f", "#7fada4", "#b6d1cb", "#e6f0ed"] },
+      "accent": { "role": "secondary", "displayName": "볕 든 주황", "canonical": "#f4a53f", "tonalRamp": ["#4a2c05", "#7a4a0b", "#c47a14", "#f4a53f", "#f7bb6b", "#f9cf96", "#fce3c3", "#fef4e7"] },
+      "accent-dark": { "role": "secondary", "displayName": "구운 주황", "canonical": "#c47a14", "tonalRamp": ["#3d2506", "#63400c", "#8f5b10", "#c47a14", "#dc9a43", "#e9bb7d", "#f4dbb8", "#fbf1e3"] },
+      "ok": { "role": "tertiary", "displayName": "안정 초록", "canonical": "#2e9e6a", "tonalRamp": ["#0c2e1f", "#145034", "#1f7550", "#2e9e6a", "#55b88a", "#86d0ad", "#bde6d2", "#eaf7f0"] },
+      "bad": { "role": "tertiary", "displayName": "경고 빨강", "canonical": "#d9534f", "tonalRamp": ["#3f1110", "#6a1d1b", "#a33532", "#d9534f", "#e47b78", "#eda4a2", "#f6cfce", "#fcefee"] },
+      "ink": { "role": "neutral", "displayName": "먹색", "canonical": "#1c2422", "tonalRamp": ["#0e1211", "#1c2422", "#333d3a", "#4d5855", "#6b7672", "#96a09c", "#c5ccc9", "#eef1f0"] },
+      "muted": { "role": "neutral", "displayName": "이끼 회색", "canonical": "#6b7672", "tonalRamp": ["#1c2422", "#333d3a", "#4d5855", "#6b7672", "#8a9490", "#aab2af", "#cfd5d3", "#eef1f0"] },
+      "line": { "role": "neutral", "displayName": "옅은 선", "canonical": "#e3e8e6", "tonalRamp": ["#4d5855", "#7a8581", "#a6b0ac", "#c7cfcc", "#d6ddda", "#e3e8e6", "#eef2f0", "#f7f9f8"] },
+      "paper": { "role": "neutral", "displayName": "미색 종이", "canonical": "#f7f6f2", "tonalRamp": ["#58564c", "#87847a", "#b3b0a5", "#d6d3c8", "#e6e3da", "#efede6", "#f7f6f2", "#fcfbf9"] },
+      "surface": { "role": "neutral", "displayName": "흰 면", "canonical": "#ffffff", "tonalRamp": ["#5c5c5c", "#8a8a8a", "#b3b3b3", "#d4d4d4", "#e6e6e6", "#f2f2f2", "#fafafa", "#ffffff"] }
+    },
+    "typographyMeta": {
+      "headline": { "displayName": "Headline", "purpose": "페이지 제목. 한 화면에 하나, 640px 이상에서 30px." },
+      "section": { "displayName": "Section", "purpose": "섹션 제목과 버튼 글자. 2px brand 밑줄과 함께." },
+      "body": { "displayName": "Body", "purpose": "행 내용과 설명 문장." },
+      "label": { "displayName": "Label", "purpose": "보조 설명, 출처, 단위, 칩. 가장 많이 쓰는 크기." }
+    },
+    "shadows": [
+      { "name": "map-float", "value": "0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1)", "purpose": "지도 마커와 확대·축소 버튼처럼 지도 위에 떠 있는 부품." },
+      { "name": "sheet-up", "value": "0 -4px 16px rgba(0,0,0,0.08)", "purpose": "지도 화면에서 아래에서 올라오는 단지 정보 시트." }
+    ],
+    "motion": [
+      { "name": "step", "value": "0.25s ease-out", "purpose": "단계 화면 전환(좌우 28px 밀림)." },
+      { "name": "menu", "value": "0.2s ease-out", "purpose": "메뉴 판 열기, 겹침 배경 흐려짐, 토스트." },
+      { "name": "bar-grow", "value": "0.6s cubic-bezier(0.2, 0.8, 0.2, 1)", "purpose": "점수 위치 막대가 왼쪽부터 자람." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "단계 화면의 다음 버튼, 주 행동.",
+      "html": "<button class=\"ds-btn-primary\">다음</button>",
+      "css": ".ds-btn-primary { background: #1f4e46; color: #fff; border: none; border-radius: 4px; padding: 10px 16px; font-size: 14px; font-weight: 600; cursor: pointer; } .ds-btn-primary:hover { background: rgb(31 78 70 / 0.9); } .ds-btn-primary:focus-visible { outline: 2px solid #f4a53f; outline-offset: 2px; } .ds-btn-primary:disabled { background: #e3e8e6; color: #6b7672; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "보조 행동. brand 테두리.",
+      "html": "<button class=\"ds-btn-secondary\">가능성 확인하기</button>",
+      "css": ".ds-btn-secondary { background: #fff; color: #1f4e46; border: 1px solid #1f4e46; border-radius: 4px; padding: 10px 16px; font-size: 14px; font-weight: 600; cursor: pointer; } .ds-btn-secondary:hover { background: rgb(31 78 70 / 0.05); } .ds-btn-secondary:focus-visible { outline: 2px solid #f4a53f; outline-offset: 2px; }"
+    },
+    {
+      "name": "Small Button",
+      "kind": "button",
+      "refersTo": "button-small",
+      "description": "행 안의 작은 행동(캘린더 추가, 링크).",
+      "html": "<button class=\"ds-btn-small\">내 캘린더에 추가</button>",
+      "css": ".ds-btn-small { background: #fff; color: #1f4e46; border: 1px solid #e3e8e6; border-radius: 4px; padding: 6px 12px; font-size: 12px; cursor: pointer; } .ds-btn-small:hover { border-color: #1f4e46; } .ds-btn-small:focus-visible { outline: 2px solid #f4a53f; outline-offset: 2px; }"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input-text",
+      "description": "숫자·글자 입력. 포커스에 brand 테두리.",
+      "html": "<input class=\"ds-input\" placeholder=\"단지명 검색\" />",
+      "css": ".ds-input { background: #fff; color: #1c2422; border: 1px solid #e3e8e6; border-radius: 4px; padding: 6px 12px; font-size: 14px; font-variant-numeric: tabular-nums; } .ds-input:focus { border-color: #1f4e46; outline: none; }"
+    },
+    {
+      "name": "Filter Chip",
+      "kind": "chip",
+      "refersTo": "chip-filter",
+      "description": "지역·판정 필터. 고르면 brand 바탕.",
+      "html": "<div class=\"ds-chips\"><button class=\"ds-chip ds-chip-on\">전체</button><button class=\"ds-chip\">안정</button><button class=\"ds-chip\">도전</button></div>",
+      "css": ".ds-chips { display: flex; gap: 6px; } .ds-chip { background: #fff; color: #6b7672; border: 1px solid #e3e8e6; border-radius: 9999px; padding: 4px 12px; font-size: 12px; cursor: pointer; } .ds-chip:hover { border-color: #1f4e46; } .ds-chip-on { background: #1f4e46; color: #fff; border-color: #1f4e46; }"
+    },
+    {
+      "name": "Verdict Row",
+      "kind": "custom",
+      "refersTo": "row-list",
+      "description": "행 목록: 이름, 숫자, 판정, 1px 구분선.",
+      "html": "<div class=\"ds-rows\"><div class=\"ds-row\"><span class=\"ds-row-name\">단지 이름</span><span class=\"ds-row-num\">평균 당첨가점 —</span><span class=\"ds-verdict ds-ok\">안정</span></div><div class=\"ds-row\"><span class=\"ds-row-name\">단지 이름</span><span class=\"ds-row-num\">평균 당첨가점 —</span><span class=\"ds-verdict ds-mid\">도전</span></div><div class=\"ds-row\"><span class=\"ds-row-name\">단지 이름</span><span class=\"ds-row-num\">데이터 없음</span><span class=\"ds-verdict ds-bad\">어려움</span></div></div>",
+      "css": ".ds-rows { background: #f7f6f2; } .ds-row { display: flex; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid #e3e8e6; font-size: 14px; color: #1c2422; } .ds-row:hover { background: rgb(31 78 70 / 0.05); } .ds-row-name { flex: 1; } .ds-row-num { color: #6b7672; font-size: 12px; font-variant-numeric: tabular-nums; } .ds-verdict { font-weight: 600; font-size: 14px; } .ds-ok { color: #2e9e6a; } .ds-mid { color: #c47a14; } .ds-bad { color: #d9534f; }"
+    },
+    {
+      "name": "Fold (자세히 보기)",
+      "kind": "custom",
+      "refersTo": "fold",
+      "description": "자세한 정보를 접어 두는 행 모양 버튼.",
+      "html": "<button class=\"ds-fold\"><span>판정 근거 자세히 보기</span><svg viewBox=\"0 0 16 16\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M4 6l4 4 4-4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button>",
+      "css": ".ds-fold { display: flex; width: 100%; align-items: center; justify-content: space-between; background: transparent; border: none; border-bottom: 1px solid #e3e8e6; padding: 12px 0; font-size: 14px; color: #1f4e46; text-align: left; cursor: pointer; } .ds-fold:hover { background: rgb(31 78 70 / 0.05); } .ds-fold:focus-visible { outline: 2px solid #f4a53f; outline-offset: 2px; }"
+    },
+    {
+      "name": "Section Heading",
+      "kind": "custom",
+      "refersTo": "section-heading",
+      "description": "섹션 제목: brand 14px 600, 2px 밑줄.",
+      "html": "<h2 class=\"ds-section\">추첨제로 노려볼 타입</h2>",
+      "css": ".ds-section { margin: 0; padding-bottom: 8px; border-bottom: 2px solid #1f4e46; font-size: 14px; font-weight: 600; color: #1f4e46; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "근거 있는 성적표",
+    "overview": "청약핏은 성적표처럼 읽힌다. 내 점수, 비교 대상, 판정이 한 줄에 나란히 놓이고, 판정 근거는 언제든 펼쳐 볼 수 있다. 화면은 카드를 쌓는 대신 행과 얇은 구분선으로 정리하고, 색은 판정과 행동을 가리킬 때만 쓴다. 숫자를 크게 키워 놀라게 하지 않는다. 숫자는 표 안에서 정확하게 읽혀야 한다.\n\n밀도는 중간이다. 한 화면에 섹션은 셋까지만 두고, 나머지는 \"자세히 보기\"로 접는다. 청약을 처음 하는 사람이 휴대폰으로 보는 화면이므로, 한 단계 화면은 질문 하나만 묻는다(폭 560px). 따뜻한 미색 바탕 위에 짙은 초록 글씨가 기본 톤이다.\n\n부품은 단정하지만 딱딱하지 않게, 앞으로는 조금 더 부드럽고 친근한 쪽으로 간다. 그림자, 그라데이션, 큰 카드 박스는 쓰지 않는다.",
+    "keyCharacteristics": [
+      "행과 얇은 구분선(1px)으로 나누는 표 같은 화면",
+      "짙은 초록 하나가 글씨·버튼·제목을 이끌고, 주황은 드물게",
+      "판정 색 세 가지(안정 초록, 도전 주황, 어려움 빨강)는 판정에만",
+      "자세한 정보는 접어 두고 근거는 숨기지 않음",
+      "그림자 없는 평평한 화면"
+    ],
+    "rules": [
+      { "name": "The 판정색은 판정에만 Rule", "body": "ok·accent-dark·bad는 안정·도전·어려움 판정과 그 근거에만 쓴다. 장식, 제목, 일반 버튼에는 쓰지 않는다.", "section": "colors" },
+      { "name": "The 주황은 점 하나 Rule", "body": "accent는 한 화면에서 내 위치를 가리키는 점이나 작은 표시에만 쓴다. 넓은 면을 주황으로 채우지 않는다.", "section": "colors" },
+      { "name": "The 숫자는 키우지 않는다 Rule", "body": "점수·가점·분양가는 본문 크기(14px) 안팎에서 굵기와 색으로만 구분한다. 숫자 열은 tabular-nums로 자릿수를 맞춘다.", "section": "typography" },
+      { "name": "The \"/84\" 없음 Rule", "body": "가점 옆에 만점 표기를 붙이지 않는다.", "section": "typography" },
+      { "name": "The 지도 위에서만 뜬다 Rule", "body": "일반 페이지의 행, 섹션, 버튼에는 그림자를 쓰지 않는다. 겹쳐 보여야 하는 지도 부품만 예외다.", "section": "elevation" },
+      { "name": "The 조금 더 부드럽게 Rule", "body": "새 부품의 방향은 \"부드럽고 친근함\"이다. 지금의 4px 기준을 지키되, 새로 만드는 부품은 6px(md) 쪽으로 기울여도 좋다. 다만 같은 화면 안에서 같은 종류 부품의 모서리는 하나로 맞춘다.", "section": "shapes" }
+    ],
+    "dos": [
+      "Do 섹션을 행과 1px line 구분선으로 나눈다.",
+      "Do 섹션 제목은 brand 14px 600에 2px brand 밑줄로 쓴다.",
+      "Do 판정 옆에는 근거(사례 수, 최저·평균)를 \"자세히 보기\"로 붙인다.",
+      "Do 데이터가 없으면 \"데이터 없음\"이라고 쓰거나 그 줄을 숨긴다.",
+      "Do 움직임은 0.2~0.25초 ease-out으로 짧게, prefers-reduced-motion이면 끈다."
+    ],
+    "donts": [
+      "Don't 큰 카드 박스로 섹션을 감싸지 않는다.",
+      "Don't 점수나 가격 숫자를 크게 키워 강조하지 않는다.",
+      "Don't 가점 옆에 \"/84\"를 쓰지 않는다.",
+      "Don't 판정 색(초록·주황·빨강)을 판정이 아닌 곳에 쓰지 않는다.",
+      "Don't 일반 페이지 부품에 그림자를 쓰지 않는다.",
+      "Don't 한 화면에 섹션을 셋보다 많이 펼쳐 두지 않는다."
+    ]
+  }
+}
