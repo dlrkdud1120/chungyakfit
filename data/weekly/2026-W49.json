@@ -1,0 +1,3828 @@
+{
+  "_설명": "scripts/weekly-data.ts(GitHub Actions)가 매주 만드는 파일입니다. 직접 고치지 마세요. 홈 '이번 주 청약 소식' 팝업이 이 파일을 먼저 읽습니다.",
+  "week": "2026-W49",
+  "start": "2026-11-30",
+  "end": "2026-12-06",
+  "generatedAt": "2026-11-30T02:24:40.322Z",
+  "tipIndex": 8,
+  "notices": [
+    {
+      "houseManageNo": "2026000591",
+      "name": "소사 휴먼빌",
+      "region": "경기",
+      "unit": "부천시",
+      "address": "경기도 부천시 소사구 소사본동 277-30번지 일원",
+      "kind": "APT",
+      "supplyKind": "민영",
+      "noticeDate": "2026-11-20",
+      "receiptStart": "2026-11-30",
+      "receiptEnd": "2026-12-02",
+      "winnerDate": "2026-12-08",
+      "overheated": false,
+      "schedule": {
+        "special": {
+          "start": "2026-11-30",
+          "end": "2026-11-30"
+        },
+        "rank1": {
+          "start": "2026-12-01",
+          "end": "2026-12-01"
+        },
+        "rank1Areas": [
+          "해당지역 12.1",
+          "기타지역 12.1"
+        ],
+        "rank2": {
+          "start": "2026-12-02",
+          "end": "2026-12-02"
+        },
+        "rank2Areas": [
+          "해당지역 12.2",
+          "기타지역 12.2"
+        ],
+        "winner": "2026-12-08",
+        "contract": "2026-12-21"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": false,
+        "정비사업": false,
+        "공공주택지구": false,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://www.소사휴먼빌.com",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000591&pblancNo=2026000591",
+      "builder": "일신건영(주)",
+      "developer": "소사본동277의30번지일원가로주택정비사업조합",
+      "types": [
+        {
+          "type": "059.9906A",
+          "supply": 4,
+          "special": 5,
+          "topAmount": 55932
+        },
+        {
+          "type": "059.2735B",
+          "supply": 6,
+          "special": 6,
+          "topAmount": 54986
+        },
+        {
+          "type": "059.2599C",
+          "supply": 2,
+          "special": 0,
+          "topAmount": 55051
+        },
+        {
+          "type": "059.1615D",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 49355
+        },
+        {
+          "type": "084.5869A",
+          "supply": 4,
+          "special": 6,
+          "topAmount": 78256
+        },
+        {
+          "type": "084.6433B",
+          "supply": 4,
+          "special": 6,
+          "topAmount": 78307
+        },
+        {
+          "type": "084.9848C",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 78847
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000585",
+      "name": "고양 한신더휴 퍼스트원",
+      "region": "경기",
+      "unit": "고양시",
+      "address": "경기도 고양시 덕양구 행신동 173-1번지 일원",
+      "kind": "APT",
+      "supplyKind": "민영",
+      "noticeDate": "2026-11-19",
+      "receiptStart": "2026-11-30",
+      "receiptEnd": "2026-12-02",
+      "winnerDate": "2026-12-09",
+      "overheated": false,
+      "schedule": {
+        "special": {
+          "start": "2026-11-30",
+          "end": "2026-11-30"
+        },
+        "rank1": {
+          "start": "2026-12-01",
+          "end": "2026-12-01"
+        },
+        "rank1Areas": [
+          "해당지역 12.1",
+          "기타지역 12.1"
+        ],
+        "rank2": {
+          "start": "2026-12-02",
+          "end": "2026-12-02"
+        },
+        "rank2Areas": [
+          "해당지역 12.2",
+          "기타지역 12.2"
+        ],
+        "winner": "2026-12-09",
+        "contract": "2026-12-21"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": false,
+        "정비사업": true,
+        "공공주택지구": false,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://gy-thehue.com",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000585&pblancNo=2026000585",
+      "builder": "한신공영 주식회사",
+      "developer": "행신2의1구역재건축정비사업조합",
+      "types": [
+        {
+          "type": "059.8728",
+          "supply": 7,
+          "special": 19,
+          "topAmount": 64472
+        },
+        {
+          "type": "071.9348",
+          "supply": 21,
+          "special": 24,
+          "topAmount": 72944
+        },
+        {
+          "type": "084.9614",
+          "supply": 13,
+          "special": 18,
+          "topAmount": 84579
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000575",
+      "name": "왕숙 한신더휴 센텀(남양주 왕숙 A-17BL) 공공분양주택",
+      "region": "경기",
+      "unit": "남양주시",
+      "address": "경기도 남양주시 진건읍 진관리 일원 남양주 왕숙 공공주택지구 A-17BL",
+      "kind": "APT",
+      "supplyKind": "국민",
+      "noticeDate": "2026-11-19",
+      "receiptStart": "2026-11-30",
+      "receiptEnd": "2026-12-02",
+      "winnerDate": "2026-12-08",
+      "overheated": false,
+      "schedule": {
+        "special": {
+          "start": "2026-11-30",
+          "end": "2026-11-30"
+        },
+        "rank1": {
+          "start": "2026-12-01",
+          "end": "2026-12-01"
+        },
+        "rank1Areas": [
+          "해당지역 12.1",
+          "기타경기 12.1",
+          "기타지역 12.1"
+        ],
+        "rank2": {
+          "start": "2026-12-02",
+          "end": "2026-12-02"
+        },
+        "rank2Areas": [
+          "해당지역 12.2",
+          "기타경기 12.2",
+          "기타지역 12.2"
+        ],
+        "winner": "2026-12-08",
+        "contract": "2027-02-15"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": true,
+        "정비사업": false,
+        "공공주택지구": true,
+        "대규모택지개발지구": true,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://ws-thehue.com",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000575&pblancNo=2026000575",
+      "builder": "한신공영(주),쌍용건설(주),(주)대승글로벌,(주)고덕종합건설,(주)지아이",
+      "developer": "한신공영(주)",
+      "types": [
+        {
+          "type": "059.9600A",
+          "supply": 57,
+          "special": 184,
+          "topAmount": 60750
+        },
+        {
+          "type": "059.7100B",
+          "supply": 15,
+          "special": 48,
+          "topAmount": 60496
+        },
+        {
+          "type": "059.1400C",
+          "supply": 19,
+          "special": 56,
+          "topAmount": 59919
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000560",
+      "name": "해링턴 플레이스 문래",
+      "region": "서울",
+      "unit": "영등포구",
+      "address": "서울특별시 영등포구 문래동3가 27-1번지 일원",
+      "kind": "APT",
+      "supplyKind": "민영",
+      "noticeDate": "2026-11-13",
+      "receiptStart": "2026-11-23",
+      "receiptEnd": "2026-11-26",
+      "winnerDate": "2026-12-02",
+      "overheated": true,
+      "schedule": {
+        "special": {
+          "start": "2026-11-23",
+          "end": "2026-11-23"
+        },
+        "rank1": {
+          "start": "2026-11-24",
+          "end": "2026-11-25"
+        },
+        "rank1Areas": [
+          "해당지역 11.24",
+          "기타지역 11.25"
+        ],
+        "rank2": {
+          "start": "2026-11-26",
+          "end": "2026-11-26"
+        },
+        "rank2Areas": [
+          "해당지역 11.26",
+          "기타지역 11.26"
+        ],
+        "winner": "2026-12-02",
+        "contract": "2026-12-14"
+      },
+      "regulations": {
+        "투기과열지구": true,
+        "조정대상지역": true,
+        "분양가상한제": false,
+        "정비사업": false,
+        "공공주택지구": false,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://www.해링턴플레이스문래.com",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000560&pblancNo=2026000560",
+      "builder": "효성중공업 주식회사",
+      "developer": "우리자산신탁 주식회사",
+      "types": [
+        {
+          "type": "084.9409A",
+          "supply": 51,
+          "special": 59,
+          "topAmount": 182700
+        },
+        {
+          "type": "084.9708B",
+          "supply": 25,
+          "special": 29,
+          "topAmount": 178500
+        },
+        {
+          "type": "084.9894C",
+          "supply": 25,
+          "special": 29,
+          "topAmount": 177500
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000505",
+      "name": "경희궁 에피트",
+      "region": "서울",
+      "unit": "종로구",
+      "address": "서울특별시 종로구 교남동 28번지 일원",
+      "kind": "APT",
+      "supplyKind": "민영",
+      "noticeDate": "2026-11-13",
+      "receiptStart": "2026-11-25",
+      "receiptEnd": "2026-11-30",
+      "winnerDate": "2026-12-04",
+      "overheated": true,
+      "schedule": {
+        "special": {
+          "start": "2026-11-25",
+          "end": "2026-11-25"
+        },
+        "rank1": {
+          "start": "2026-11-26",
+          "end": "2026-11-27"
+        },
+        "rank1Areas": [
+          "해당지역 11.26",
+          "기타지역 11.27"
+        ],
+        "rank2": {
+          "start": "2026-11-30",
+          "end": "2026-11-30"
+        },
+        "rank2Areas": [
+          "해당지역 11.30",
+          "기타지역 11.30"
+        ],
+        "winner": "2026-12-04",
+        "contract": "2026-12-16"
+      },
+      "regulations": {
+        "투기과열지구": true,
+        "조정대상지역": true,
+        "분양가상한제": false,
+        "정비사업": true,
+        "공공주택지구": false,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://brand.hldni.com/gyeonghuigung/",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000505&pblancNo=2026000505",
+      "builder": "에이치엘디앤아이한라 주식회사",
+      "developer": "한국투자부동산신탁 주식회사",
+      "types": [
+        {
+          "type": "039.9342",
+          "supply": 5,
+          "special": 0,
+          "topAmount": 118241
+        },
+        {
+          "type": "059.9926",
+          "supply": 13,
+          "special": 18,
+          "topAmount": 189843
+        },
+        {
+          "type": "084.9794A",
+          "supply": 25,
+          "special": 28,
+          "topAmount": 257484
+        },
+        {
+          "type": "084.9940B",
+          "supply": 19,
+          "special": 26,
+          "topAmount": 251744
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000576",
+      "name": "아르뮤제자이",
+      "region": "경기",
+      "unit": "안산시",
+      "address": "경기도 안산시 상록구 성포동 586번지 일원",
+      "kind": "APT",
+      "supplyKind": "민영",
+      "noticeDate": "2026-11-12",
+      "receiptStart": "2026-11-23",
+      "receiptEnd": "2026-11-25",
+      "winnerDate": "2026-12-01",
+      "overheated": false,
+      "schedule": {
+        "special": {
+          "start": "2026-11-23",
+          "end": "2026-11-23"
+        },
+        "rank1": {
+          "start": "2026-11-24",
+          "end": "2026-11-24"
+        },
+        "rank1Areas": [
+          "해당지역 11.24",
+          "기타지역 11.24"
+        ],
+        "rank2": {
+          "start": "2026-11-25",
+          "end": "2026-11-25"
+        },
+        "rank2Areas": [
+          "해당지역 11.25",
+          "기타지역 11.25"
+        ],
+        "winner": "2026-12-01",
+        "contract": "2026-12-13"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": false,
+        "정비사업": false,
+        "공공주택지구": false,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://xi.co.kr/armusee",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000576&pblancNo=2026000576",
+      "builder": "지에스건설(주)",
+      "developer": "우리자산신탁 주식회사",
+      "types": [
+        {
+          "type": "084.8861A",
+          "supply": 82,
+          "special": 98,
+          "topAmount": 110500
+        },
+        {
+          "type": "084.9580B",
+          "supply": 43,
+          "special": 45,
+          "topAmount": 110500
+        },
+        {
+          "type": "084.8700C",
+          "supply": 42,
+          "special": 48,
+          "topAmount": 109900
+        },
+        {
+          "type": "099.9001A",
+          "supply": 157,
+          "special": 23,
+          "topAmount": 127200
+        },
+        {
+          "type": "099.9015B",
+          "supply": 237,
+          "special": 35,
+          "topAmount": 124200
+        },
+        {
+          "type": "104.8286",
+          "supply": 152,
+          "special": 22,
+          "topAmount": 140840
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000457",
+      "name": "부천대장 하우스토리 디센트(부천대장지구 A2BL) 공공분양주택",
+      "region": "경기",
+      "unit": "부천시",
+      "address": "경기도 부천시 오정구 대장동, 오정동, 원종동, 삼정동 일원 부천대장 공공주택지구 내 A2블록",
+      "kind": "APT",
+      "supplyKind": "국민",
+      "noticeDate": "2026-11-12",
+      "receiptStart": "2026-11-23",
+      "receiptEnd": "2026-11-25",
+      "winnerDate": "2026-12-01",
+      "overheated": false,
+      "schedule": {
+        "special": {
+          "start": "2026-11-23",
+          "end": "2026-11-23"
+        },
+        "rank1": {
+          "start": "2026-11-24",
+          "end": "2026-11-24"
+        },
+        "rank1Areas": [
+          "해당지역 11.24",
+          "기타경기 11.24",
+          "기타지역 11.24"
+        ],
+        "rank2": {
+          "start": "2026-11-25",
+          "end": "2026-11-25"
+        },
+        "rank2Areas": [
+          "해당지역 11.25",
+          "기타경기 11.25",
+          "기타지역 11.25"
+        ],
+        "winner": "2026-12-01",
+        "contract": "2027-01-25"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": true,
+        "정비사업": false,
+        "공공주택지구": true,
+        "대규모택지개발지구": true,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://www.부천대장하우스토리디센트.com",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000457&pblancNo=2026000457",
+      "builder": "남광토건(주), 중흥토건(주), (주)케이알산업, 극동건설(주), 씨앤씨종합건설(주)",
+      "developer": "남광토건 주식회사",
+      "types": [
+        {
+          "type": "059.7100A",
+          "supply": 37,
+          "special": 205,
+          "topAmount": 61345
+        },
+        {
+          "type": "059.9900B",
+          "supply": 18,
+          "special": 108,
+          "topAmount": 61520
+        },
+        {
+          "type": "059.9900C",
+          "supply": 3,
+          "special": 11,
+          "topAmount": 61515
+        },
+        {
+          "type": "074.9800A",
+          "supply": 8,
+          "special": 42,
+          "topAmount": 75423
+        },
+        {
+          "type": "084.9500A",
+          "supply": 16,
+          "special": 100,
+          "topAmount": 85406
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000557",
+      "name": "제일풍경채 광주 포에듀",
+      "region": "경기",
+      "unit": "광주시",
+      "address": "경기도 광주시 탄벌동 203-4번지 일원 (탄벌A지구 A5블럭)",
+      "kind": "APT",
+      "supplyKind": "민영",
+      "noticeDate": "2026-11-06",
+      "receiptStart": "2026-11-16",
+      "receiptEnd": "2026-11-18",
+      "winnerDate": "2026-11-24",
+      "overheated": false,
+      "schedule": {
+        "special": {
+          "start": "2026-11-16",
+          "end": "2026-11-16"
+        },
+        "rank1": {
+          "start": "2026-11-17",
+          "end": "2026-11-17"
+        },
+        "rank1Areas": [
+          "해당지역 11.17",
+          "기타지역 11.17"
+        ],
+        "rank2": {
+          "start": "2026-11-18",
+          "end": "2026-11-18"
+        },
+        "rank2Areas": [
+          "해당지역 11.18",
+          "기타지역 11.18"
+        ],
+        "winner": "2026-11-24",
+        "contract": "2026-12-07"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": false,
+        "정비사업": false,
+        "공공주택지구": false,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "http://jeil-foredu.co.kr",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000557&pblancNo=2026000557",
+      "builder": "제일건설 주식회사",
+      "developer": "주식회사 브랜드뉴탄벌",
+      "types": [
+        {
+          "type": "084.9904A",
+          "supply": 193,
+          "special": 226,
+          "topAmount": 69100
+        },
+        {
+          "type": "084.9732B",
+          "supply": 72,
+          "special": 81,
+          "topAmount": 69100
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000553",
+      "name": "의정부역 펠리스타워 양우내안애",
+      "region": "경기",
+      "unit": "의정부시",
+      "address": "경기도 의정부시 의정부동 424번지 일원",
+      "kind": "APT",
+      "supplyKind": "민영",
+      "noticeDate": "2026-11-06",
+      "receiptStart": "2026-11-16",
+      "receiptEnd": "2026-11-18",
+      "winnerDate": "2026-11-24",
+      "overheated": false,
+      "schedule": {
+        "special": {
+          "start": "2026-11-16",
+          "end": "2026-11-16"
+        },
+        "rank1": {
+          "start": "2026-11-17",
+          "end": "2026-11-17"
+        },
+        "rank1Areas": [
+          "해당지역 11.17",
+          "기타지역 11.17"
+        ],
+        "rank2": {
+          "start": "2026-11-18",
+          "end": "2026-11-18"
+        },
+        "rank2Areas": [
+          "해당지역 11.18",
+          "기타지역 11.18"
+        ],
+        "winner": "2026-11-24",
+        "contract": "2026-12-07"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": false,
+        "정비사업": false,
+        "공공주택지구": false,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://feliztower-yangwoo.co.kr",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000553&pblancNo=2026000553",
+      "builder": "양우건설(주)",
+      "developer": "의정부동지역주택조합,양우건설(주)",
+      "types": [
+        {
+          "type": "059.9777",
+          "supply": 6,
+          "special": 20,
+          "topAmount": 63720
+        },
+        {
+          "type": "084.7415A",
+          "supply": 85,
+          "special": 92,
+          "topAmount": 85692
+        },
+        {
+          "type": "084.8836B",
+          "supply": 58,
+          "special": 65,
+          "topAmount": 83678
+        },
+        {
+          "type": "084.9911C",
+          "supply": 39,
+          "special": 49,
+          "topAmount": 86314
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000497",
+      "name": "중화역 라온프라이빗 센트로",
+      "region": "서울",
+      "unit": "중랑구",
+      "address": "서울특별시 중랑구 중화동 303-9번지 일원",
+      "kind": "APT",
+      "supplyKind": "민영",
+      "noticeDate": "2026-11-06",
+      "receiptStart": "2026-11-16",
+      "receiptEnd": "2026-11-19",
+      "winnerDate": "2026-11-25",
+      "overheated": true,
+      "schedule": {
+        "special": {
+          "start": "2026-11-16",
+          "end": "2026-11-16"
+        },
+        "rank1": {
+          "start": "2026-11-17",
+          "end": "2026-11-18"
+        },
+        "rank1Areas": [
+          "해당지역 11.17",
+          "기타지역 11.18"
+        ],
+        "rank2": {
+          "start": "2026-11-19",
+          "end": "2026-11-19"
+        },
+        "rank2Areas": [
+          "해당지역 11.19",
+          "기타지역 11.19"
+        ],
+        "winner": "2026-11-25",
+        "contract": "2026-12-07"
+      },
+      "regulations": {
+        "투기과열지구": true,
+        "조정대상지역": true,
+        "분양가상한제": false,
+        "정비사업": true,
+        "공공주택지구": false,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://www.jh-raon.com",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000497&pblancNo=2026000497",
+      "builder": "라온건설(주)",
+      "developer": "중화3재정비촉진구역 도시환경정비사업 토지등소유자",
+      "types": [
+        {
+          "type": "045.0210",
+          "supply": 4,
+          "special": 3,
+          "topAmount": 65800
+        },
+        {
+          "type": "058.3650",
+          "supply": 7,
+          "special": 10,
+          "topAmount": 86200
+        },
+        {
+          "type": "059.9740",
+          "supply": 9,
+          "special": 11,
+          "topAmount": 95600
+        },
+        {
+          "type": "070.9640",
+          "supply": 10,
+          "special": 16,
+          "topAmount": 110100
+        },
+        {
+          "type": "073.4730T",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 119200
+        },
+        {
+          "type": "084.9940",
+          "supply": 15,
+          "special": 20,
+          "topAmount": 127700
+        },
+        {
+          "type": "084.9400T",
+          "supply": 2,
+          "special": 0,
+          "topAmount": 139100
+        },
+        {
+          "type": "093.5970T",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 150600
+        },
+        {
+          "type": "098.9000T",
+          "supply": 2,
+          "special": 0,
+          "topAmount": 160900
+        },
+        {
+          "type": "126.8090T",
+          "supply": 2,
+          "special": 0,
+          "topAmount": 202100
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026820013",
+      "name": "안산신길2 A-6블록 신혼희망타운(공공분양)(본청약)",
+      "region": "경기",
+      "unit": "안산시",
+      "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 A-6블록",
+      "kind": "신혼희망타운",
+      "supplyKind": "국민",
+      "noticeDate": "2026-10-30",
+      "receiptStart": "2026-11-16",
+      "receiptEnd": "2026-11-24",
+      "winnerDate": "2026-12-04",
+      "overheated": false,
+      "schedule": {
+        "special": null,
+        "rank1": {
+          "start": "2026-11-16",
+          "end": "2026-11-23"
+        },
+        "rank1Areas": [
+          "해당지역 11.16~11.23",
+          "기타경기 11.16~11.23",
+          "기타지역 11.16~11.23"
+        ],
+        "rank2": {
+          "start": "2026-11-24",
+          "end": "2026-11-24"
+        },
+        "rank2Areas": [
+          "해당지역 11.24",
+          "기타경기 11.24",
+          "기타지역 11.24"
+        ],
+        "winner": "2026-12-04",
+        "contract": "2027-03-30"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": true,
+        "정비사업": false,
+        "공공주택지구": true,
+        "대규모택지개발지구": true,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://apply.lh.or.kr/",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820013&pblancNo=2026820013",
+      "builder": "동문건설(주), 남진건설 주식회사, 아라이앤씨 주식회사",
+      "developer": "한국토지주택공사 경기남부지역본부",
+      "types": [
+        {
+          "type": "055.0000A",
+          "supply": 0,
+          "special": 200,
+          "topAmount": 46658
+        },
+        {
+          "type": "055.0000B",
+          "supply": 0,
+          "special": 20,
+          "topAmount": 45692
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000533",
+      "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
+      "region": "경기",
+      "unit": "안산시",
+      "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
+      "kind": "APT",
+      "supplyKind": "국민",
+      "noticeDate": "2026-10-30",
+      "receiptStart": "2026-11-09",
+      "receiptEnd": "2026-11-18",
+      "winnerDate": "2026-11-30",
+      "overheated": false,
+      "schedule": {
+        "special": null,
+        "rank1": {
+          "start": "2026-11-09",
+          "end": "2026-11-17"
+        },
+        "rank1Areas": [
+          "해당지역 11.9~11.17",
+          "기타경기 11.9~11.17",
+          "기타지역 11.9~11.17"
+        ],
+        "rank2": {
+          "start": "2026-11-18",
+          "end": "2026-11-18"
+        },
+        "rank2Areas": [
+          "해당지역 11.18",
+          "기타경기 11.18",
+          "기타지역 11.18"
+        ],
+        "winner": "2026-11-30",
+        "contract": "2027-03-15"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": true,
+        "정비사업": false,
+        "공공주택지구": true,
+        "대규모택지개발지구": true,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://apply.lh.or.kr",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000533&pblancNo=2026000533",
+      "builder": "동부건설(주),㈜발해,㈜만훈,㈜동서",
+      "developer": "한국토지주택공사 경기남부지역본부",
+      "types": [
+        {
+          "type": "074.9400A",
+          "supply": 6,
+          "special": 22,
+          "topAmount": 51190
+        },
+        {
+          "type": "084.7100A",
+          "supply": 8,
+          "special": 26,
+          "topAmount": 59653
+        },
+        {
+          "type": "084.9800B",
+          "supply": 9,
+          "special": 25,
+          "topAmount": 58646
+        },
+        {
+          "type": "084.8700D",
+          "supply": 4,
+          "special": 15,
+          "topAmount": 59766
+        },
+        {
+          "type": "084.5300G",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 60116
+        },
+        {
+          "type": "084.4400H",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 60052
+        },
+        {
+          "type": "084.5400I",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 60123
+        },
+        {
+          "type": "084.9800J",
+          "supply": 1,
+          "special": 5,
+          "topAmount": 60969
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000531",
+      "name": "시흥거모지구 S-1블록 공공분양(본청약)",
+      "region": "경기",
+      "unit": "시흥시",
+      "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구 내 S-1블록",
+      "kind": "APT",
+      "supplyKind": "국민",
+      "noticeDate": "2026-10-23",
+      "receiptStart": "2026-11-02",
+      "receiptEnd": "2026-11-17",
+      "winnerDate": "2026-11-26",
+      "overheated": false,
+      "schedule": {
+        "special": null,
+        "rank1": {
+          "start": "2026-11-02",
+          "end": "2026-11-16"
+        },
+        "rank1Areas": [
+          "해당지역 11.2~11.16",
+          "기타경기 11.2~11.16",
+          "기타지역 11.2~11.16"
+        ],
+        "rank2": {
+          "start": "2026-11-17",
+          "end": "2026-11-17"
+        },
+        "rank2Areas": [
+          "해당지역 11.17",
+          "기타경기 11.17",
+          "기타지역 11.17"
+        ],
+        "winner": "2026-11-26",
+        "contract": "2027-02-01"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": true,
+        "정비사업": false,
+        "공공주택지구": true,
+        "대규모택지개발지구": true,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://apply.lh.or.kr/",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000531&pblancNo=2026000531",
+      "builder": "씨에이이앤씨주식회사",
+      "developer": "한국토지주택공사 경기남부지역본부",
+      "types": [
+        {
+          "type": "059.9000A",
+          "supply": 3,
+          "special": 10,
+          "topAmount": 41110
+        },
+        {
+          "type": "059.8000B",
+          "supply": 5,
+          "special": 15,
+          "topAmount": 41042
+        },
+        {
+          "type": "084.8900A",
+          "supply": 19,
+          "special": 53,
+          "topAmount": 57026
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "region": "서울",
+      "unit": "강동구",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "kind": "APT",
+      "supplyKind": "국민",
+      "noticeDate": "2026-10-16",
+      "receiptStart": "2026-10-26",
+      "receiptEnd": "2026-11-06",
+      "winnerDate": "2026-11-26",
+      "overheated": true,
+      "schedule": {
+        "special": null,
+        "rank1": {
+          "start": "2026-10-26",
+          "end": "2026-11-05"
+        },
+        "rank1Areas": [
+          "해당지역 10.26~11.4",
+          "기타지역 11.5"
+        ],
+        "rank2": {
+          "start": "2026-11-06",
+          "end": "2026-11-06"
+        },
+        "rank2Areas": [
+          "해당지역 11.6",
+          "기타지역 11.6"
+        ],
+        "winner": "2026-11-26",
+        "contract": "2027-03-22"
+      },
+      "regulations": {
+        "투기과열지구": true,
+        "조정대상지역": true,
+        "분양가상한제": true,
+        "정비사업": false,
+        "공공주택지구": true,
+        "대규모택지개발지구": true,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://www.i-sh.co.kr/main/index.do",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "builder": "에이치에스화성(주), (주)서해종합건설, 홍문종합건설(주)",
+      "developer": "서울주택도시개발공사",
+      "types": [
+        {
+          "type": "049.0000A",
+          "supply": 5,
+          "special": 18,
+          "topAmount": 30800
+        },
+        {
+          "type": "049.0000B",
+          "supply": 2,
+          "special": 6,
+          "topAmount": 30800
+        },
+        {
+          "type": "049.0000C",
+          "supply": 19,
+          "special": 74,
+          "topAmount": 31416
+        },
+        {
+          "type": "049.0000D",
+          "supply": 3,
+          "special": 10,
+          "topAmount": 30800
+        },
+        {
+          "type": "049.0000E",
+          "supply": 4,
+          "special": 20,
+          "topAmount": 30800
+        },
+        {
+          "type": "049.0000F",
+          "supply": 14,
+          "special": 58,
+          "topAmount": 31724
+        },
+        {
+          "type": "049.0000G",
+          "supply": 2,
+          "special": 5,
+          "topAmount": 31724
+        },
+        {
+          "type": "049.0000H",
+          "supply": 8,
+          "special": 31,
+          "topAmount": 29567
+        },
+        {
+          "type": "049.0000I",
+          "supply": 2,
+          "special": 7,
+          "topAmount": 31416
+        },
+        {
+          "type": "049.0000J",
+          "supply": 2,
+          "special": 5,
+          "topAmount": 31416
+        },
+        {
+          "type": "049.0000K",
+          "supply": 3,
+          "special": 11,
+          "topAmount": 30184
+        },
+        {
+          "type": "059.0000A",
+          "supply": 6,
+          "special": 18,
+          "topAmount": 38670
+        },
+        {
+          "type": "059.0000B",
+          "supply": 12,
+          "special": 48,
+          "topAmount": 39050
+        },
+        {
+          "type": "059.0000C",
+          "supply": 1,
+          "special": 2,
+          "topAmount": 38670
+        },
+        {
+          "type": "059.0000D",
+          "supply": 16,
+          "special": 60,
+          "topAmount": 39050
+        },
+        {
+          "type": "059.0000E",
+          "supply": 9,
+          "special": 35,
+          "topAmount": 38670
+        },
+        {
+          "type": "059.0000F",
+          "supply": 9,
+          "special": 37,
+          "topAmount": 37154
+        },
+        {
+          "type": "059.0000G",
+          "supply": 25,
+          "special": 95,
+          "topAmount": 37912
+        },
+        {
+          "type": "059.0000H",
+          "supply": 4,
+          "special": 20,
+          "topAmount": 37154
+        },
+        {
+          "type": "059.0000I",
+          "supply": 1,
+          "special": 6,
+          "topAmount": 39050
+        }
+      ]
+    }
+  ],
+  "remndr": [
+    {
+      "houseManageNo": "2026930047",
+      "name": "청량리 롯데캐슬 하이루체",
+      "region": "서울",
+      "unit": "동대문구",
+      "address": "서울특별시 동대문구 청량리동 199번지 일원",
+      "homepage": "https://www.lottecastle.co.kr/APT/AT00395/main/index.do",
+      "developer": "청량리제7구역주택재개발정비사업조합",
+      "kind": "불법행위 재공급",
+      "noticeDate": "2026-11-26",
+      "receiptStart": "2026-12-02",
+      "receiptEnd": "2026-12-02",
+      "winnerDate": "2026-12-07",
+      "contractDate": "2026-12-10",
+      "supply": 1,
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930047&pblancNo=2026930047",
+      "types": [
+        {
+          "type": "059.9314B",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 82383
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026910311",
+      "name": "향남역 그로브 스위첸",
+      "region": "경기",
+      "unit": "화성특례시",
+      "address": "경기도 화성특례시 만세구 향남읍 하길리 404-2번지 일원",
+      "homepage": "https://향남역스위첸.com",
+      "developer": "대신자산신탁 주식회사",
+      "kind": "무순위",
+      "noticeDate": "2026-11-26",
+      "receiptStart": "2026-12-01",
+      "receiptEnd": "2026-12-01",
+      "winnerDate": "2026-12-04",
+      "contractDate": "2026-12-11",
+      "supply": 2,
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910311&pblancNo=2026910311",
+      "types": [
+        {
+          "type": "071.8178",
+          "supply": 2,
+          "special": 0,
+          "topAmount": 44940
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026930048",
+      "name": "동탄신도시 금강펜테리움 7차 센트럴파크 불법행위재공급",
+      "region": "경기",
+      "unit": "화성시",
+      "address": "경기도 화성시 신동 동탄2택지개발지구(A57-2블럭)",
+      "homepage": "https://blog.naver.com/kkvista",
+      "developer": "주식회사 하이아트이앤씨",
+      "kind": "불법행위 재공급",
+      "noticeDate": "2026-11-23",
+      "receiptStart": "2026-11-30",
+      "receiptEnd": "2026-11-30",
+      "winnerDate": "2026-12-03",
+      "contractDate": "2026-12-10",
+      "supply": 1,
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930048&pblancNo=2026930048",
+      "types": [
+        {
+          "type": "084.9676A",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 55320
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026910305",
+      "name": "판교TH212(2차)",
+      "region": "경기",
+      "unit": "성남시",
+      "address": "경기도 성남시 분당구 판교대장지구 B2, B3BL",
+      "homepage": "https://blog.naver.com/kkvista",
+      "developer": "(주)하이아트",
+      "kind": "무순위",
+      "noticeDate": "2026-11-23",
+      "receiptStart": "2026-11-30",
+      "receiptEnd": "2026-11-30",
+      "winnerDate": "2026-12-03",
+      "contractDate": "2026-12-10",
+      "supply": 1,
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910305&pblancNo=2026910305",
+      "types": [
+        {
+          "type": "128.8329C",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 159300
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026910304",
+      "name": "더샵 분당하이스트(2차)",
+      "region": "경기",
+      "unit": "성남시",
+      "address": "경기도 성남시 분당구 정자동 90번지",
+      "homepage": "https://더샵분당하이스트.kr",
+      "developer": "느티마을4단지 리모델링주택조합",
+      "kind": "무순위",
+      "noticeDate": "2026-11-23",
+      "receiptStart": "2026-11-30",
+      "receiptEnd": "2026-11-30",
+      "winnerDate": "2026-12-03",
+      "contractDate": "2026-12-05",
+      "supply": 34,
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910304&pblancNo=2026910304",
+      "types": [
+        {
+          "type": "074.0000A",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 234200
+        },
+        {
+          "type": "074.4400D",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 230200
+        },
+        {
+          "type": "084.0000A",
+          "supply": 18,
+          "special": 0,
+          "topAmount": 298100
+        },
+        {
+          "type": "084.0000C",
+          "supply": 2,
+          "special": 0,
+          "topAmount": 273900
+        },
+        {
+          "type": "084.6400G",
+          "supply": 12,
+          "special": 0,
+          "topAmount": 292000
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026910303",
+      "name": "동탄신도시 금강펜테리움 7차 센트럴파크(2차)",
+      "region": "경기",
+      "unit": "화성시",
+      "address": "경기도 화성시 동탄구 동탄신리천로8길 17, 동탄신도시 금강펜테리움 7차 센트럴파크",
+      "homepage": "https://blog.naver.com/kkvista",
+      "developer": "주식회사 하이아트이앤씨",
+      "kind": "무순위",
+      "noticeDate": "2026-11-23",
+      "receiptStart": "2026-11-30",
+      "receiptEnd": "2026-11-30",
+      "winnerDate": "2026-12-03",
+      "contractDate": "2026-12-10",
+      "supply": 4,
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910303&pblancNo=2026910303",
+      "types": [
+        {
+          "type": "084.9676A",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 55320
+        },
+        {
+          "type": "084.9264B",
+          "supply": 3,
+          "special": 0,
+          "topAmount": 55810
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026910302",
+      "name": "한화포레나 영흥숲(4차)",
+      "region": "경기",
+      "unit": "수원시",
+      "address": "경기도 수원시 영통구 원천동 333-1번지 일원",
+      "homepage": null,
+      "developer": "(주)한화",
+      "kind": "무순위",
+      "noticeDate": "2026-11-23",
+      "receiptStart": "2026-12-01",
+      "receiptEnd": "2026-12-01",
+      "winnerDate": "2026-12-04",
+      "contractDate": "2026-12-11",
+      "supply": 2,
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910302&pblancNo=2026910302",
+      "types": [
+        {
+          "type": "066.8113",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 51220
+        },
+        {
+          "type": "068.9883",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 57600
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026910301",
+      "name": "이천 서희스타힐스 SKY (조합원 취소분)",
+      "region": "경기",
+      "unit": "이천시",
+      "address": "경기도 이천시 안흥동 279-1번지 일원",
+      "homepage": "http://www.이천서희스타힐스스카이.com",
+      "developer": "안흥동 지역주택조합",
+      "kind": "무순위",
+      "noticeDate": "2026-11-23",
+      "receiptStart": "2026-12-01",
+      "receiptEnd": "2026-12-01",
+      "winnerDate": "2026-12-04",
+      "contractDate": "2026-12-08",
+      "supply": 3,
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910301&pblancNo=2026910301",
+      "types": [
+        {
+          "type": "084.9800A",
+          "supply": 2,
+          "special": 0,
+          "topAmount": 65460
+        },
+        {
+          "type": "084.9900C",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 63050
+        }
+      ]
+    }
+  ],
+  "lastWeekRows": [
+    {
+      "no": "2026000557",
+      "name": "제일풍경채 광주 포에듀",
+      "sido": "경기",
+      "unit": "광주시",
+      "noticeDate": "2026-11-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000557&pblancNo=2026000557",
+      "address": "경기도 광주시 탄벌동 203-4번지 일원 (탄벌A지구 A5블럭)",
+      "houseTy": "084.9904A",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 398,
+          "req": 16,
+          "rate": null,
+          "shortage": 382
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 398,
+          "req": 23,
+          "rate": null,
+          "shortage": 359
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 398,
+          "req": 6,
+          "rate": null,
+          "shortage": 353
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 398,
+          "req": 10,
+          "rate": null,
+          "shortage": 343
+        }
+      ]
+    },
+    {
+      "no": "2026000557",
+      "name": "제일풍경채 광주 포에듀",
+      "sido": "경기",
+      "unit": "광주시",
+      "noticeDate": "2026-11-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000557&pblancNo=2026000557",
+      "address": "경기도 광주시 탄벌동 203-4번지 일원 (탄벌A지구 A5블럭)",
+      "houseTy": "084.9904A",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 398,
+          "req": 16,
+          "rate": null,
+          "shortage": 382
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 398,
+          "req": 23,
+          "rate": null,
+          "shortage": 359
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 398,
+          "req": 6,
+          "rate": null,
+          "shortage": 353
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 398,
+          "req": 10,
+          "rate": null,
+          "shortage": 343
+        }
+      ]
+    },
+    {
+      "no": "2026000557",
+      "name": "제일풍경채 광주 포에듀",
+      "sido": "경기",
+      "unit": "광주시",
+      "noticeDate": "2026-11-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000557&pblancNo=2026000557",
+      "address": "경기도 광주시 탄벌동 203-4번지 일원 (탄벌A지구 A5블럭)",
+      "houseTy": "084.9732B",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 146,
+          "req": 5,
+          "rate": null,
+          "shortage": 141
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 146,
+          "req": 8,
+          "rate": null,
+          "shortage": 133
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 146,
+          "req": 9,
+          "rate": null,
+          "shortage": 124
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 146,
+          "req": 1,
+          "rate": null,
+          "shortage": 123
+        }
+      ]
+    },
+    {
+      "no": "2026000557",
+      "name": "제일풍경채 광주 포에듀",
+      "sido": "경기",
+      "unit": "광주시",
+      "noticeDate": "2026-11-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000557&pblancNo=2026000557",
+      "address": "경기도 광주시 탄벌동 203-4번지 일원 (탄벌A지구 A5블럭)",
+      "houseTy": "084.9732B",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 146,
+          "req": 5,
+          "rate": null,
+          "shortage": 141
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 146,
+          "req": 8,
+          "rate": null,
+          "shortage": 133
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 146,
+          "req": 9,
+          "rate": null,
+          "shortage": 124
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 146,
+          "req": 1,
+          "rate": null,
+          "shortage": 123
+        }
+      ]
+    },
+    {
+      "no": "2026000553",
+      "name": "의정부역 펠리스타워 양우내안애",
+      "sido": "경기",
+      "unit": "의정부시",
+      "noticeDate": "2026-11-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000553&pblancNo=2026000553",
+      "address": "경기도 의정부시 의정부동 424번지 일원",
+      "houseTy": "059.9777",
+      "band": "s",
+      "reside": "해당지역",
+      "min": 56,
+      "avg": 59,
+      "max": 63,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 6,
+          "req": 72,
+          "rate": 12,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 6,
+          "req": 72,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 6,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 6,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000553",
+      "name": "의정부역 펠리스타워 양우내안애",
+      "sido": "경기",
+      "unit": "의정부시",
+      "noticeDate": "2026-11-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000553&pblancNo=2026000553",
+      "address": "경기도 의정부시 의정부동 424번지 일원",
+      "houseTy": "059.9777",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 6,
+          "req": 72,
+          "rate": 12,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 6,
+          "req": 72,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 6,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 6,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000553",
+      "name": "의정부역 펠리스타워 양우내안애",
+      "sido": "경기",
+      "unit": "의정부시",
+      "noticeDate": "2026-11-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000553&pblancNo=2026000553",
+      "address": "경기도 의정부시 의정부동 424번지 일원",
+      "houseTy": "084.7415A",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 152,
+          "req": 40,
+          "rate": null,
+          "shortage": 112
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 152,
+          "req": 31,
+          "rate": null,
+          "shortage": 81
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 152,
+          "req": 6,
+          "rate": null,
+          "shortage": 75
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 152,
+          "req": 19,
+          "rate": null,
+          "shortage": 56
+        }
+      ]
+    },
+    {
+      "no": "2026000553",
+      "name": "의정부역 펠리스타워 양우내안애",
+      "sido": "경기",
+      "unit": "의정부시",
+      "noticeDate": "2026-11-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000553&pblancNo=2026000553",
+      "address": "경기도 의정부시 의정부동 424번지 일원",
+      "houseTy": "084.7415A",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 152,
+          "req": 40,
+          "rate": null,
+          "shortage": 112
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 152,
+          "req": 31,
+          "rate": null,
+          "shortage": 81
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 152,
+          "req": 6,
+          "rate": null,
+          "shortage": 75
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 152,
+          "req": 19,
+          "rate": null,
+          "shortage": 56
+        }
+      ]
+    },
+    {
+      "no": "2026000553",
+      "name": "의정부역 펠리스타워 양우내안애",
+      "sido": "경기",
+      "unit": "의정부시",
+      "noticeDate": "2026-11-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000553&pblancNo=2026000553",
+      "address": "경기도 의정부시 의정부동 424번지 일원",
+      "houseTy": "084.8836B",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 111,
+          "req": 25,
+          "rate": null,
+          "shortage": 86
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 111,
+          "req": 23,
+          "rate": null,
+          "shortage": 63
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 111,
+          "req": 4,
+          "rate": null,
+          "shortage": 59
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 111,
+          "req": 8,
+          "rate": null,
+          "shortage": 51
+        }
+      ]
+    },
+    {
+      "no": "2026000553",
+      "name": "의정부역 펠리스타워 양우내안애",
+      "sido": "경기",
+      "unit": "의정부시",
+      "noticeDate": "2026-11-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000553&pblancNo=2026000553",
+      "address": "경기도 의정부시 의정부동 424번지 일원",
+      "houseTy": "084.8836B",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 111,
+          "req": 25,
+          "rate": null,
+          "shortage": 86
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 111,
+          "req": 23,
+          "rate": null,
+          "shortage": 63
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 111,
+          "req": 4,
+          "rate": null,
+          "shortage": 59
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 111,
+          "req": 8,
+          "rate": null,
+          "shortage": 51
+        }
+      ]
+    },
+    {
+      "no": "2026000553",
+      "name": "의정부역 펠리스타워 양우내안애",
+      "sido": "경기",
+      "unit": "의정부시",
+      "noticeDate": "2026-11-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000553&pblancNo=2026000553",
+      "address": "경기도 의정부시 의정부동 424번지 일원",
+      "houseTy": "084.9911C",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 75,
+          "req": 26,
+          "rate": null,
+          "shortage": 49
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 75,
+          "req": 15,
+          "rate": null,
+          "shortage": 34
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 75,
+          "req": 4,
+          "rate": null,
+          "shortage": 30
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 75,
+          "req": 5,
+          "rate": null,
+          "shortage": 25
+        }
+      ]
+    },
+    {
+      "no": "2026000553",
+      "name": "의정부역 펠리스타워 양우내안애",
+      "sido": "경기",
+      "unit": "의정부시",
+      "noticeDate": "2026-11-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000553&pblancNo=2026000553",
+      "address": "경기도 의정부시 의정부동 424번지 일원",
+      "houseTy": "084.9911C",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 75,
+          "req": 26,
+          "rate": null,
+          "shortage": 49
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 75,
+          "req": 15,
+          "rate": null,
+          "shortage": 34
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 75,
+          "req": 4,
+          "rate": null,
+          "shortage": 30
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 75,
+          "req": 5,
+          "rate": null,
+          "shortage": 25
+        }
+      ]
+    },
+    {
+      "no": "2026000531",
+      "name": "시흥거모지구 S-1블록 공공분양(본청약)",
+      "sido": "경기",
+      "unit": "시흥시",
+      "noticeDate": "2026-10-23",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000531&pblancNo=2026000531",
+      "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구 내 S-1블록",
+      "houseTy": "059.9000A",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000531",
+      "name": "시흥거모지구 S-1블록 공공분양(본청약)",
+      "sido": "경기",
+      "unit": "시흥시",
+      "noticeDate": "2026-10-23",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000531&pblancNo=2026000531",
+      "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구 내 S-1블록",
+      "houseTy": "059.9000A",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000531",
+      "name": "시흥거모지구 S-1블록 공공분양(본청약)",
+      "sido": "경기",
+      "unit": "시흥시",
+      "noticeDate": "2026-10-23",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000531&pblancNo=2026000531",
+      "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구 내 S-1블록",
+      "houseTy": "059.9000A",
+      "band": "s",
+      "reside": "기타경기",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000531",
+      "name": "시흥거모지구 S-1블록 공공분양(본청약)",
+      "sido": "경기",
+      "unit": "시흥시",
+      "noticeDate": "2026-10-23",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000531&pblancNo=2026000531",
+      "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구 내 S-1블록",
+      "houseTy": "059.8000B",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000531",
+      "name": "시흥거모지구 S-1블록 공공분양(본청약)",
+      "sido": "경기",
+      "unit": "시흥시",
+      "noticeDate": "2026-10-23",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000531&pblancNo=2026000531",
+      "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구 내 S-1블록",
+      "houseTy": "059.8000B",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000531",
+      "name": "시흥거모지구 S-1블록 공공분양(본청약)",
+      "sido": "경기",
+      "unit": "시흥시",
+      "noticeDate": "2026-10-23",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000531&pblancNo=2026000531",
+      "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구 내 S-1블록",
+      "houseTy": "059.8000B",
+      "band": "s",
+      "reside": "기타경기",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000531",
+      "name": "시흥거모지구 S-1블록 공공분양(본청약)",
+      "sido": "경기",
+      "unit": "시흥시",
+      "noticeDate": "2026-10-23",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000531&pblancNo=2026000531",
+      "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구 내 S-1블록",
+      "houseTy": "084.8900A",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000531",
+      "name": "시흥거모지구 S-1블록 공공분양(본청약)",
+      "sido": "경기",
+      "unit": "시흥시",
+      "noticeDate": "2026-10-23",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000531&pblancNo=2026000531",
+      "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구 내 S-1블록",
+      "houseTy": "084.8900A",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000531",
+      "name": "시흥거모지구 S-1블록 공공분양(본청약)",
+      "sido": "경기",
+      "unit": "시흥시",
+      "noticeDate": "2026-10-23",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000531&pblancNo=2026000531",
+      "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구 내 S-1블록",
+      "houseTy": "084.8900A",
+      "band": "m",
+      "reside": "기타경기",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000497",
+      "name": "중화역 라온프라이빗 센트로",
+      "sido": "서울",
+      "unit": "중랑구",
+      "noticeDate": "2026-11-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000497&pblancNo=2026000497",
+      "address": "서울특별시 중랑구 중화동 303-9번지 일원",
+      "houseTy": "045.0210",
+      "band": "s",
+      "reside": "해당지역",
+      "min": 62,
+      "avg": 65.5,
+      "max": 69,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 4,
+          "req": 262,
+          "rate": 65.5,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 4,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 4,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 4,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000497",
+      "name": "중화역 라온프라이빗 센트로",
+      "sido": "서울",
+      "unit": "중랑구",
+      "noticeDate": "2026-11-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000497&pblancNo=2026000497",
+      "address": "서울특별시 중랑구 중화동 303-9번지 일원",
+      "houseTy": "045.0210",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 4,
+          "req": 262,
+          "rate": 65.5,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 4,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 4,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 4,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000497",
+      "name": "중화역 라온프라이빗 센트로",
+      "sido": "서울",
+      "unit": "중랑구",
+      "noticeDate": "2026-11-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000497&pblancNo=2026000497",
+      "address": "서울특별시 중랑구 중화동 303-9번지 일원",
+      "houseTy": "058.3650",
+      "band": "s",
+      "reside": "해당지역",
+      "min": 60,
+      "avg": 64,
+      "max": 69,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 7,
+          "req": 209,
+          "rate": 29.86,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 7,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 7,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 7,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000497",
+      "name": "중화역 라온프라이빗 센트로",
+      "sido": "서울",
+      "unit": "중랑구",
+      "noticeDate": "2026-11-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000497&pblancNo=2026000497",
+      "address": "서울특별시 중랑구 중화동 303-9번지 일원",
+      "houseTy": "058.3650",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 7,
+          "req": 209,
+          "rate": 29.86,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 7,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 7,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 7,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000497",
+      "name": "중화역 라온프라이빗 센트로",
+      "sido": "서울",
+      "unit": "중랑구",
+      "noticeDate": "2026-11-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000497&pblancNo=2026000497",
+      "address": "서울특별시 중랑구 중화동 303-9번지 일원",
+      "houseTy": "059.9740",
+      "band": "s",
+      "reside": "해당지역",
+      "min": 66,
+      "avg": 67.75,
+      "max": 69,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 9,
+          "req": 349,
+          "rate": 38.78,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 9,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 9,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 9,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000497",
+      "name": "중화역 라온프라이빗 센트로",
+      "sido": "서울",
+      "unit": "중랑구",
+      "noticeDate": "2026-11-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000497&pblancNo=2026000497",
+      "address": "서울특별시 중랑구 중화동 303-9번지 일원",
+      "houseTy": "059.9740",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 9,
+          "req": 349,
+          "rate": 38.78,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 9,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 9,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 9,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000497",
+      "name": "중화역 라온프라이빗 센트로",
+      "sido": "서울",
+      "unit": "중랑구",
+      "noticeDate": "2026-11-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000497&pblancNo=2026000497",
+      "address": "서울특별시 중랑구 중화동 303-9번지 일원",
+      "houseTy": "070.9640",
+      "band": "m",
+      "reside": "해당지역",
+      "min": 56,
+      "avg": 60.14,
+      "max": 69,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 10,
+          "req": 67,
+          "rate": 6.7,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 10,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 10,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 10,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000497",
+      "name": "중화역 라온프라이빗 센트로",
+      "sido": "서울",
+      "unit": "중랑구",
+      "noticeDate": "2026-11-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000497&pblancNo=2026000497",
+      "address": "서울특별시 중랑구 중화동 303-9번지 일원",
+      "houseTy": "070.9640",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 10,
+          "req": 67,
+          "rate": 6.7,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 10,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 10,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 10,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000497",
+      "name": "중화역 라온프라이빗 센트로",
+      "sido": "서울",
+      "unit": "중랑구",
+      "noticeDate": "2026-11-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000497&pblancNo=2026000497",
+      "address": "서울특별시 중랑구 중화동 303-9번지 일원",
+      "houseTy": "073.4730T",
+      "band": "m",
+      "reside": "해당지역",
+      "min": 44,
+      "avg": 44,
+      "max": 44,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 1,
+          "req": 10,
+          "rate": 10,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000497",
+      "name": "중화역 라온프라이빗 센트로",
+      "sido": "서울",
+      "unit": "중랑구",
+      "noticeDate": "2026-11-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000497&pblancNo=2026000497",
+      "address": "서울특별시 중랑구 중화동 303-9번지 일원",
+      "houseTy": "073.4730T",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 1,
+          "req": 10,
+          "rate": 10,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000497",
+      "name": "중화역 라온프라이빗 센트로",
+      "sido": "서울",
+      "unit": "중랑구",
+      "noticeDate": "2026-11-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000497&pblancNo=2026000497",
+      "address": "서울특별시 중랑구 중화동 303-9번지 일원",
+      "houseTy": "084.9940",
+      "band": "m",
+      "reside": "해당지역",
+      "min": 54,
+      "avg": 59.27,
+      "max": 69,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 15,
+          "req": 101,
+          "rate": 6.73,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 15,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 15,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 15,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000497",
+      "name": "중화역 라온프라이빗 센트로",
+      "sido": "서울",
+      "unit": "중랑구",
+      "noticeDate": "2026-11-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000497&pblancNo=2026000497",
+      "address": "서울특별시 중랑구 중화동 303-9번지 일원",
+      "houseTy": "084.9940",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 15,
+          "req": 101,
+          "rate": 6.73,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 15,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 15,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 15,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000497",
+      "name": "중화역 라온프라이빗 센트로",
+      "sido": "서울",
+      "unit": "중랑구",
+      "noticeDate": "2026-11-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000497&pblancNo=2026000497",
+      "address": "서울특별시 중랑구 중화동 303-9번지 일원",
+      "houseTy": "084.9400T",
+      "band": "m",
+      "reside": "해당지역",
+      "min": 49,
+      "avg": 51,
+      "max": 53,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 2,
+          "req": 21,
+          "rate": 10.5,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 2,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 2,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 2,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000497",
+      "name": "중화역 라온프라이빗 센트로",
+      "sido": "서울",
+      "unit": "중랑구",
+      "noticeDate": "2026-11-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000497&pblancNo=2026000497",
+      "address": "서울특별시 중랑구 중화동 303-9번지 일원",
+      "houseTy": "084.9400T",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 2,
+          "req": 21,
+          "rate": 10.5,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 2,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 2,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 2,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000497",
+      "name": "중화역 라온프라이빗 센트로",
+      "sido": "서울",
+      "unit": "중랑구",
+      "noticeDate": "2026-11-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000497&pblancNo=2026000497",
+      "address": "서울특별시 중랑구 중화동 303-9번지 일원",
+      "houseTy": "093.5970T",
+      "band": "l",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 1,
+          "req": 3,
+          "rate": 3,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 1,
+          "req": 20,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000497",
+      "name": "중화역 라온프라이빗 센트로",
+      "sido": "서울",
+      "unit": "중랑구",
+      "noticeDate": "2026-11-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000497&pblancNo=2026000497",
+      "address": "서울특별시 중랑구 중화동 303-9번지 일원",
+      "houseTy": "093.5970T",
+      "band": "l",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 1,
+          "req": 3,
+          "rate": 3,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 1,
+          "req": 20,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000497",
+      "name": "중화역 라온프라이빗 센트로",
+      "sido": "서울",
+      "unit": "중랑구",
+      "noticeDate": "2026-11-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000497&pblancNo=2026000497",
+      "address": "서울특별시 중랑구 중화동 303-9번지 일원",
+      "houseTy": "098.9000T",
+      "band": "l",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 2,
+          "req": 3,
+          "rate": 1.5,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 2,
+          "req": 6,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 2,
+          "req": 26,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 2,
+          "req": 20,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000497",
+      "name": "중화역 라온프라이빗 센트로",
+      "sido": "서울",
+      "unit": "중랑구",
+      "noticeDate": "2026-11-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000497&pblancNo=2026000497",
+      "address": "서울특별시 중랑구 중화동 303-9번지 일원",
+      "houseTy": "098.9000T",
+      "band": "l",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 2,
+          "req": 3,
+          "rate": 1.5,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 2,
+          "req": 6,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 2,
+          "req": 26,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 2,
+          "req": 20,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000497",
+      "name": "중화역 라온프라이빗 센트로",
+      "sido": "서울",
+      "unit": "중랑구",
+      "noticeDate": "2026-11-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000497&pblancNo=2026000497",
+      "address": "서울특별시 중랑구 중화동 303-9번지 일원",
+      "houseTy": "126.8090T",
+      "band": "l",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 2,
+          "req": 0,
+          "rate": null,
+          "shortage": 2
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 2,
+          "req": 1,
+          "rate": null,
+          "shortage": 1
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 2,
+          "req": 6,
+          "rate": 6,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 2,
+          "req": 6,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000497",
+      "name": "중화역 라온프라이빗 센트로",
+      "sido": "서울",
+      "unit": "중랑구",
+      "noticeDate": "2026-11-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000497&pblancNo=2026000497",
+      "address": "서울특별시 중랑구 중화동 303-9번지 일원",
+      "houseTy": "126.8090T",
+      "band": "l",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 2,
+          "req": 0,
+          "rate": null,
+          "shortage": 2
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 2,
+          "req": 1,
+          "rate": null,
+          "shortage": 1
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 2,
+          "req": 6,
+          "rate": 6,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 2,
+          "req": 6,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "049.0000A",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "049.0000A",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "049.0000B",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "049.0000B",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "049.0000C",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "049.0000C",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "049.0000D",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "049.0000D",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "049.0000E",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "049.0000E",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "049.0000F",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "049.0000F",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "049.0000G",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "049.0000G",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "049.0000H",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "049.0000H",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "049.0000I",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "049.0000I",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "049.0000J",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "049.0000J",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "049.0000K",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "049.0000K",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "059.0000A",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "059.0000A",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "059.0000B",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "059.0000B",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "059.0000C",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "059.0000C",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "059.0000D",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "059.0000D",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "059.0000E",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "059.0000E",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "059.0000F",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "059.0000F",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "059.0000G",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "059.0000G",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "059.0000H",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "059.0000H",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "059.0000I",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000373",
+      "name": "고덕강일지구 3단지 토지임대부(본청약)",
+      "sido": "서울",
+      "unit": "강동구",
+      "noticeDate": "2026-10-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+      "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+      "houseTy": "059.0000I",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    }
+  ]
+}
