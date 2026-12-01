@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "broken-image",
+        "value": "*",
+        "files": [
+          "scripts/daily-images.ts"
+        ],
+        "createdAt": "2026-11-30T00:37:05.229Z",
+        "reason": "Claude triage: Node CLI script with no <img> tags; flagged lines are variable assignments for a markdown PR summary"
+      },
+      {
+        "rule": "broken-image",
+        "value": "*",
+        "files": [
+          "scripts/weekly-data.ts"
+        ],
+        "createdAt": "2026-11-30T00:41:37.084Z",
+        "reason": "Claude triage: Node CLI script with no <img> tags; flagged lines are readJson<Img>() generic calls"
+      }
+    ]
+  }
+}
