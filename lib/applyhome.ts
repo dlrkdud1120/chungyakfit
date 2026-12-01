@@ -369,6 +369,27 @@ export type HistoryResult =
 let memo: { at: number; result: HistoryResult } | null = null;
 const MEMO_MS = 60 * 60 * 1000;
 
+/** 과거 당첨가점 계산에 쓰는 세 API (공고 상세, 당첨가점, 경쟁률). cacheSec가 0이면 캐시 없이 새로 받음 */
+async function loadHistorySources(since: string, sinceYear: string, cache: number): Promise<[Raw[], Raw[], Raw[]]> {
+  return Promise.all([
+    getAll(`${DETAIL}/getAPTLttotPblancDetail`, { "cond[RCRIT_PBLANC_DE::GTE]": since }, cache),
+    // 주택관리번호가 연도로 시작해서(2026…) 그 이후 번호만 요청해 봅니다. 조건을 안 받으면 전체를 받습니다.
+    getAll(`${CMPET}/getAptLttotPblancScore`, { "cond[HOUSE_MANAGE_NO::GTE]": `${sinceYear}000000` }, cache).catch(
+      (e) => {
+        if (e instanceof NoDataError) return getAll(`${CMPET}/getAptLttotPblancScore`, {}, cache);
+        throw e;
+      },
+    ),
+    // 청약 경쟁률: 같은 방식으로 받고, 실패해도 당첨가점 화면은 그대로 보이도록 빈 목록으로 둡니다
+    getAll(`${CMPET}/getAPTLttotPblancCmpet`, { "cond[HOUSE_MANAGE_NO::GTE]": `${sinceYear}000000` }, cache)
+      .catch((e) => {
+        if (e instanceof NoDataError) return getAll(`${CMPET}/getAPTLttotPblancCmpet`, {}, cache);
+        throw e;
+      })
+      .catch(() => [] as Raw[]),
+  ]);
+}
+
 /**
  * 최근 N년 공고(분양정보) + 전체 당첨가점(경쟁률 API)을 주택관리번호로 이어 붙입니다.
  * yearsBack은 lib/similar.ts의 SIMILAR_RULES와 같은 값을 넘깁니다.
@@ -378,25 +399,15 @@ export async function fetchHistory(yearsBack: number): Promise<HistoryResult> {
   try {
     const since = daysAgo(Math.ceil(yearsBack * 365.25) + 31);
     const sinceYear = since.slice(0, 4);
-    const cache = NOTICE_SETTINGS.historyCacheSec;
-
-    const [details, scores, cmpetRaw] = await Promise.all([
-      getAll(`${DETAIL}/getAPTLttotPblancDetail`, { "cond[RCRIT_PBLANC_DE::GTE]": since }, cache),
-      // 주택관리번호가 연도로 시작해서(2026…) 그 이후 번호만 요청해 봅니다. 조건을 안 받으면 전체를 받습니다.
-      getAll(`${CMPET}/getAptLttotPblancScore`, { "cond[HOUSE_MANAGE_NO::GTE]": `${sinceYear}000000` }, cache).catch(
-        (e) => {
-          if (e instanceof NoDataError) return getAll(`${CMPET}/getAptLttotPblancScore`, {}, cache);
-          throw e;
-        },
-      ),
-      // 청약 경쟁률: 같은 방식으로 받고, 실패해도 당첨가점 화면은 그대로 보이도록 빈 목록으로 둡니다
-      getAll(`${CMPET}/getAPTLttotPblancCmpet`, { "cond[HOUSE_MANAGE_NO::GTE]": `${sinceYear}000000` }, cache)
-        .catch((e) => {
-          if (e instanceof NoDataError) return getAll(`${CMPET}/getAPTLttotPblancCmpet`, {}, cache);
-          throw e;
-        })
-        .catch(() => [] as Raw[]),
-    ]);
+    // 청약홈이 가끔 빈 목록을 돌려주는데, 그 빈 응답이 하루 캐시에 남으면 모든 판정이 "사례 부족"으로 보입니다.
+    // 그래서 공고·당첨가점 중 하나라도 비면 캐시 없이 한 번 더 받고, 그래도 비면 실패로 돌려 캐시·memo에 남기지 않습니다.
+    let [details, scores, cmpetRaw] = await loadHistorySources(since, sinceYear, NOTICE_SETTINGS.historyCacheSec);
+    if (!details.length || !scores.length) {
+      [details, scores, cmpetRaw] = await loadHistorySources(since, sinceYear, 0);
+    }
+    if (!details.length || !scores.length) {
+      throw new Error("청약홈에서 과거 당첨가점을 받지 못했습니다 (빈 응답). 잠시 후 다시 시도해 주세요.");
+    }
 
     // 경쟁률을 "주택관리번호|주택형"으로 묶기
     const cmpet: Record<string, CmpetRow[]> = {};
