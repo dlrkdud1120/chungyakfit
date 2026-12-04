@@ -232,9 +232,9 @@ function UpcomingNotices() {
 function Section({ title, href, children }: { title: string; href: string; children: React.ReactNode }) {
   return (
     <section>
-      <div className="flex items-baseline justify-between border-b-2 border-brand pb-2">
-        <h2 className="text-sm font-semibold text-brand">{title}</h2>
-        <Link href={href} className="text-xs text-muted hover:text-brand">
+      <div className="flex items-baseline justify-between border-b-2 border-brand pb-3">
+        <h2 className="text-xl font-bold text-brand sm:text-2xl">{title}</h2>
+        <Link href={href} className="shrink-0 text-sm text-muted hover:text-brand">
           전체 보기 →
         </Link>
       </div>
