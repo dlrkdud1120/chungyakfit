@@ -13,60 +13,61 @@ import { useEffect, useState } from "react";
 import Container from "@/components/Container";
 import { AuthMenu } from "@/components/KakaoLogin";
 
-type Item = { href: string; label: string; desc: string; icon: React.ReactNode; tab?: boolean; tabLabel?: string };
+type Item = { href: string; label: string; desc: string; icon: string; tab?: boolean; tabLabel?: string };
 
 const P = { fill: "none", stroke: "currentColor", strokeWidth: 1.5, strokeLinecap: "round", strokeLinejoin: "round" } as const;
 
 const MENU: Item[] = [
-  { href: "/", label: "홈", desc: "내 점수와 노려볼 단지 한눈에", tab: true, icon: <path {...P} d="M3 9.5 10 3l7 6.5M5 8.5V17h10V8.5" /> },
+  { href: "/", label: "홈", desc: "내 점수와 노려볼 단지 한눈에", tab: true, icon: "🏠" },
   {
     href: "/map",
     label: "지도로 찾기",
     tabLabel: "지도",
     desc: "분양 공고를 지도에서 찾기",
     tab: true,
-    icon: <path {...P} d="M3 5.5 7.5 3.5l5 2 4.5-2v11l-4.5 2-5-2L3 16.5zM7.5 3.5v11M12.5 5.5v11" />,
+    icon: "📍",
   },
   {
     href: "/score",
     label: "가점 계산",
     desc: "내 청약 점수 알아보기",
     tab: true,
-    icon: <path {...P} d="M5 3h10v14H5zM7.5 6.5h5M7.5 10h1M11.5 10h1M7.5 13.5h1M11.5 13.5h1" />,
+    icon: "➗",
   },
   {
     href: "/check",
     label: "가능성 확인",
     desc: "원하는 단지에 당첨될 수 있을지",
-    icon: <path {...P} d="M10 17a7 7 0 1 0 0-14 7 7 0 0 0 0 14ZM7 10l2 2 4-4.5" />,
+    icon: "✅",
   },
-  { href: "/compare", label: "단지 비교", desc: "과거 당첨 가점과 내 점수 비교", icon: <path {...P} d="M4 16V9M10 16V4M16 16v-5" /> },
+  { href: "/compare", label: "단지 비교", desc: "과거 당첨 가점과 내 점수 비교", icon: "📊" },
   {
     href: "/location",
     label: "입지 점수",
     desc: "교통·학군·생활 여건 점수",
-    icon: <path {...P} d="M10 17s5-5 5-8.5a5 5 0 0 0-10 0C5 12 10 17 10 17ZM10 10.2a1.7 1.7 0 1 0 0-3.4 1.7 1.7 0 0 0 0 3.4Z" />,
+    icon: "💯",
   },
-  { href: "/notice", label: "분양 공고", desc: "최근 공고와 접수 일정", icon: <path {...P} d="M4 5h12v11H4zM4 8.5h12M7 3v3M13 3v3" /> },
+  { href: "/notice", label: "분양 공고", desc: "최근 공고와 접수 일정", icon: "🗓️" },
   {
     href: "/eligibility",
     label: "부적격 점검",
     desc: "당첨 취소로 이어지는 실수 확인",
-    icon: <path {...P} d="M10 3 4 5.5V10c0 3.5 2.5 6 6 7 3.5-1 6-3.5 6-7V5.5L10 3ZM10 7.5v3.5M10 13.5v.2" />,
+    icon: "🚨",
   },
   {
     href: "/mypage",
     label: "마이페이지",
     desc: "점수 기록, 관심 공고, 청약 캘린더",
     tab: true,
-    icon: <path {...P} d="M10 10a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4ZM4 17c.5-3 3-4.5 6-4.5s5.5 1.5 6 4.5" />,
+    icon: "👤",
   },
 ];
 
-const Icon = ({ children }: { children: React.ReactNode }) => (
-  <svg viewBox="0 0 20 20" className="h-5 w-5 shrink-0" aria-hidden>
+/** 메뉴 아이콘 (이모지). 글자 크기로 맞추고, 화면 읽기 프로그램은 읽지 않음 */
+const Icon = ({ children, dim = false }: { children: string; dim?: boolean }) => (
+  <span aria-hidden className={`flex h-5 w-5 shrink-0 items-center justify-center text-[17px] leading-none ${dim ? "opacity-60 grayscale-[40%]" : ""}`}>
     {children}
-  </svg>
+  </span>
 );
 
 export default function SiteNav() {
@@ -143,9 +144,7 @@ export default function SiteNav() {
                         active ? "border-l-brand text-brand" : "border-l-transparent text-ink hover:bg-brand/5"
                       }`}
                     >
-                      <span className={active ? "text-brand" : "text-muted"}>
-                        <Icon>{m.icon}</Icon>
-                      </span>
+                      <Icon>{m.icon}</Icon>
                       <span className="min-w-0">
                         <span className={`block text-sm ${active ? "font-semibold" : ""}`}>{m.label}</span>
                         <span className="block truncate text-xs text-muted">{m.desc}</span>
@@ -173,7 +172,7 @@ export default function SiteNav() {
               aria-current={active ? "page" : undefined}
               className={`flex flex-col items-center gap-0.5 py-1.5 text-[11px] ${active ? "font-semibold text-brand" : "text-muted"}`}
             >
-              <Icon>{m.icon}</Icon>
+              <Icon dim={!active}>{m.icon}</Icon>
               {m.tabLabel ?? m.label}
             </Link>
           );
