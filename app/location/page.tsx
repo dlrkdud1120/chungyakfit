@@ -4,6 +4,7 @@
  * 아래: data/locations.csv에 입력한 단지별 점수와 계산 근거
  */
 
+import Link from "next/link";
 import { CRITERIA, LOCATION_MAX, type CountBand, type DistanceBand } from "@/lib/location";
 import { loadLocations } from "@/lib/locationData";
 
@@ -55,7 +56,11 @@ export default function LocationPage() {
           <li>· 이 기준표는 청약핏이 정한 비교용 기준이며 공식 평가 지표가 아닙니다.</li>
           <li>· 생활편의시설은 마트·병원·학교를 종류별로 따로 점수 매겨 더합니다. 한 종류만 많은 곳이 높게 나오지 않도록 하기 위해서입니다.</li>
           <li>· 거리와 개수는 단지마다 같은 지도 서비스, 같은 방법(예: 단지 정문 기준 직선거리)으로 재야 비교가 공정합니다.</li>
-          <li>· 항목 중 하나라도 비어 있으면 합계를 내지 않고 &ldquo;데이터 없음&rdquo;으로 표시합니다.</li>
+          <li>· 항목 중 하나라도 비어 있으면 합계를 내지 않고, 잰 항목만의 점수와 그 만점을 따로 적습니다.</li>
+          <li>
+            · 분양 공고 상세와 가능성 확인 결과에서는 공고 주소를 기준으로 카카오맵 장소 데이터를 그때그때 조회해 자동으로 점수를
+            매깁니다. 병원은 동물병원을 빼고, 학교는 초·중·고등학교만 셉니다. 버스정류장은 공공 데이터를 연결하기 전이라 아직 비어 있습니다.
+          </li>
         </ul>
       </section>
 
@@ -76,9 +81,16 @@ export default function LocationPage() {
 
         {sorted.length === 0 ? (
           <div className="py-8 text-sm leading-relaxed text-muted">
-            <p className="font-semibold text-ink">아직 입력된 단지가 없습니다.</p>
+            <p className="font-semibold text-ink">직접 잰 단지는 아직 없습니다.</p>
             <p className="mt-2">
-              지도에서 잰 값을 <code className="text-ink">data/locations.csv</code>에 한 줄씩 추가하고 다시 배포하면 여기에 나타납니다.
+              단지별 입지 점수는{" "}
+              <Link href="/notice" className="text-brand underline">
+                분양 공고
+              </Link>
+              에서 단지를 누르면 자동으로 나옵니다.
+            </p>
+            <p className="mt-2">
+              직접 잰 값을 <code className="text-ink">data/locations.csv</code>에 한 줄씩 추가하고 다시 배포하면 여기에 나타납니다.
               단지명과 지역을 <code className="text-ink">complexes.csv</code>와 똑같이 적으면 단지 비교 화면에도 입지 점수가 붙습니다.
             </p>
           </div>
