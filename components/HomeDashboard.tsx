@@ -18,6 +18,7 @@ import { judge, VERDICT_ORDER, type Verdict } from "@/lib/judge";
 import { parseMyScore, readMyScoreRaw, subscribeMyScore } from "@/lib/myScore";
 import { useComplexes } from "@/lib/useComplexes";
 import SkeletonRows from "@/components/SkeletonRows";
+import CoupangBanner from "@/components/CoupangBanner";
 
 const TOP_N = 3; // 노려볼 단지·분양공고를 몇 개까지 보여줄지
 
@@ -48,6 +49,7 @@ export default function HomeDashboard({ fallback }: { fallback: Complex[] }) {
       <ScoreLine saved={saved} />
       <Targets hasScore={saved !== null} rows={rows} />
       <UpcomingNotices />
+      <CoupangBanner />
     </div>
   );
 }
