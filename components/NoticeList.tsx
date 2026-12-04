@@ -17,6 +17,7 @@ import CalendarButton from "@/components/CalendarButton";
 import FavoriteStar from "@/components/FavoriteStar";
 import { favoriteFromNotice } from "@/lib/meTypes";
 import ComplexThumb from "@/components/ComplexThumb";
+import LocationLive from "@/components/LocationLive";
 import NoticeSearch, { Highlight } from "@/components/NoticeSearch";
 import { buildersOf, makeQuery, matchNotice, type Match, type MatchField } from "@/lib/notice-search";
 import type { LocationBrief } from "@/components/CompareList";
@@ -524,7 +525,8 @@ function NoticeDetail({ n, location }: { n: Notice; location: LocationBrief | un
               )}
             </td>
           </tr>
-          {location && (
+          {/* 입지 점수: 직접 잰 값(locations.csv)이 있으면 그것, 없으면 카카오 장소 데이터로 자동 측정 */}
+          {location ? (
             <tr className="border-b border-line">
               <td className="py-2.5 text-muted">입지 점수</td>
               <td className="py-2.5 text-right">
@@ -534,6 +536,8 @@ function NoticeDetail({ n, location }: { n: Notice; location: LocationBrief | un
                 </Link>
               </td>
             </tr>
+          ) : (
+            <LocationLive name={n.name} address={n.address} region={`${n.region} ${n.unit}`} />
           )}
           {n.regulations && Object.entries(n.regulations).some(([, on]) => on) && (
             <tr className="border-b border-line">

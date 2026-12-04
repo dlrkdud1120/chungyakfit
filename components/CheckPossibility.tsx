@@ -19,6 +19,7 @@ import Fold from "@/components/Fold";
 import { useMy } from "@/components/Providers";
 import { favoriteFromNotice } from "@/lib/meTypes";
 import ComplexThumb from "@/components/ComplexThumb";
+import LocationLive from "@/components/LocationLive";
 import { isShort, NO_CMPET, pickCmpet, rankText, rateShort, rateText, type CmpetRow } from "@/lib/competition";
 import { judge, VERDICT_ORDER, type Verdict } from "@/lib/judge";
 import { parseMyHome, readMyHomeRaw, saveMyHome, subscribeMyHome } from "@/lib/myHome";
@@ -570,6 +571,15 @@ function Result({
                     )
                   }
                 />
+          </tbody>
+        </table>
+      )}
+
+      {/* 입지 점수 (분양공고에서 고른 경우만. 판정에는 쓰지 않는 참고 정보) */}
+      {notice && (
+        <table className={`${target.houseTy ? "" : "mt-2 border-t border-line "}w-full text-sm`}>
+          <tbody>
+            <LocationLive name={notice.name} address={notice.address} region={`${notice.region} ${notice.unit}`} />
           </tbody>
         </table>
       )}
