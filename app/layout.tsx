@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { IBM_Plex_Sans_KR } from "next/font/google";
 import { Suspense } from "react";
 import Container from "@/components/Container";
 import { MigratePrompt } from "@/components/KakaoLogin";
@@ -6,6 +7,14 @@ import Providers from "@/components/Providers";
 import SiteNav from "@/components/SiteNav";
 import Toaster from "@/components/Toast";
 import "./globals.css";
+
+// 한글 웹폰트 (IBM Plex Sans KR). 빌드할 때 받아 우리 사이트에서 함께 내려줌. 글꼴 이름은 globals.css의 --font-sans에서 씀
+const plex = IBM_Plex_Sans_KR({
+  weight: ["400", "500", "600", "700"],
+  display: "swap",
+  preload: false, // 한글 글자 모음은 크기가 커서 미리 받지 않음
+  variable: "--font-plex",
+});
 
 export const metadata: Metadata = {
   title: "청약핏 — 내 가점으로 되는 단지 찾기",
@@ -26,14 +35,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     process.env.AUTH_KAKAO_SECRET
   );
   return (
-    <html lang="ko" className="h-full antialiased">
-      <head>
-        {/* 한글 웹폰트 (Pretendard) */}
-        <link
-          rel="stylesheet"
-          href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
-        />
-      </head>
+    <html lang="ko" className={`${plex.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col">
         {/* 로그인은 선택. Providers는 로그인 상태와 내 데이터를 모든 화면에 나눠 줍니다 */}
         <Providers enabled={loginReady}>
