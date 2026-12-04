@@ -4,7 +4,7 @@
  * 단지 좌표(lib/coords.ts) 주변을 카카오 로컬 API 카테고리 검색으로 그때그때 셉니다.
  *  - 지하철역(SW8): 가장 가까운 역까지 직선거리
  *  - 마트(MT1), 병원(HP8, 동물병원 제외), 학교(SC4, 초·중·고만): 반경 1km 안의 개수
- *  - 버스정류장: 카카오에 데이터가 없어 공공 API를 연결하기 전까지는 "데이터 없음"
+ *  - 버스정류장: 카카오에 데이터가 없어 공공데이터포털 API(서울시 정류소정보, 국토교통부 TAGO)로 반경 500m 안의 수
  *
  * 카카오 운영정책상 로컬 API 결과는 저장·캐시하지 않습니다 (cache: "no-store", 파일에 쓰지 않음).
  * 점수 계산은 lib/location.ts의 기준표(scoreLocation)를 그대로 씁니다.
@@ -68,6 +68,61 @@ async function nearestStation(lng: number, lat: number, key: string) {
   return { name: (d.place_name ?? "").trim() || null, distance: Math.round(m) };
 }
 
+// ───────────────────────── 버스정류장 (공공데이터포털) ─────────────────────────
+// 서울: 서울특별시 정류소정보조회 서비스 getStationByPos (응답에 dist(m)가 있음)
+// 그 밖(경기·인천 등): 국토교통부 TAGO 버스정류소정보 getCrdntPrxmtSttnList (반경 약 500m, 거리는 좌표로 직접 계산)
+// TAGO는 서울 정류장을 주지 않으므로(조회 결과 0건) 지역으로 나눠 부릅니다.
+// 키는 청약홈과 같은 공공데이터포털 인증키를 씁니다 (DATA_GO_KR_KEY가 따로 있으면 그것).
+const BUS_RADIUS = 500; // m (기준표: 반경 500m)
+const SEOUL_BUS = "http://ws.bus.go.kr/api/rest/stationinfo/getStationByPos";
+const TAGO_BUS = "https://apis.data.go.kr/1613000/BusSttnInfoInqireService/getCrdntPrxmtSttnList";
+
+function meters(lat1: number, lng1: number, lat2: number, lng2: number): number {
+  const r = (x: number) => (x * Math.PI) / 180;
+  const h = Math.sin(r(lat2 - lat1) / 2) ** 2 + Math.cos(r(lat1)) * Math.cos(r(lat2)) * Math.sin(r(lng2 - lng1) / 2) ** 2;
+  return 2 * 6371000 * Math.asin(Math.sqrt(h));
+}
+
+async function getJson(url: string): Promise<unknown> {
+  const res = await fetch(url, { cache: "no-store", signal: AbortSignal.timeout(8000) });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const text = await res.text();
+  try {
+    return JSON.parse(text);
+  } catch {
+    // 인증키 오류 등은 XML로 옴
+    throw new Error(/SERVICE_KEY|SERVICE KEY|등록되지 않은/i.test(text) ? "인증키가 아직 승인되지 않았습니다" : "응답을 읽지 못했습니다");
+  }
+}
+
+type BusResult = { count: number; source: string } | { count: null; reason: string };
+
+async function countBusStops(lat: number, lng: number, region: string): Promise<BusResult> {
+  const key = process.env.DATA_GO_KR_KEY ?? process.env.APPLYHOME_API_KEY;
+  if (!key) return { count: null, reason: "공공데이터포털 인증키가 설정되지 않았습니다" };
+  try {
+    if (region.trim().startsWith("서울")) {
+      const q = new URLSearchParams({ serviceKey: key, tmX: String(lng), tmY: String(lat), radius: String(BUS_RADIUS), resultType: "json" });
+      const j = (await getJson(`${SEOUL_BUS}?${q}`)) as { msgHeader?: { headerCd?: string; headerMsg?: string }; msgBody?: { itemList?: { dist?: string }[] | null } };
+      const cd = j.msgHeader?.headerCd;
+      if (cd !== "0" && cd !== "4") throw new Error(j.msgHeader?.headerMsg ?? "서울 정류소 API 오류"); // 4: 결과 없음
+      const list = j.msgBody?.itemList ?? [];
+      return { count: list.filter((s) => Number(s.dist) <= BUS_RADIUS).length, source: "서울특별시 정류소정보조회 서비스" };
+    }
+    const q = new URLSearchParams({ serviceKey: key, gpsLati: String(lat), gpsLong: String(lng), numOfRows: "200", _type: "json" });
+    const j = (await getJson(`${TAGO_BUS}?${q}`)) as {
+      response?: { header?: { resultCode?: string; resultMsg?: string }; body?: { items?: { item?: unknown } | "" } };
+    };
+    if (j.response?.header?.resultCode !== "00") throw new Error(j.response?.header?.resultMsg ?? "TAGO API 오류");
+    const raw = typeof j.response.body?.items === "object" ? j.response.body.items.item : undefined;
+    const items = (raw ? ([] as unknown[]).concat(raw) : []) as { gpslati?: number; gpslong?: number }[];
+    const n = items.filter((s) => Number.isFinite(Number(s.gpslati)) && meters(lat, lng, Number(s.gpslati), Number(s.gpslong)) <= BUS_RADIUS).length;
+    return { count: n, source: "국토교통부 TAGO 버스정류소정보" };
+  } catch (e) {
+    return { count: null, reason: e instanceof Error && e.name !== "TimeoutError" ? e.message : "응답이 늦어 받지 못했습니다" };
+  }
+}
+
 const isAnimal = (p: Place) => (p.category_name ?? "").includes("동물병원");
 const isK12 = (p: Place) => /초등학교|중학교|고등학교/.test(p.category_name ?? "");
 
@@ -80,17 +135,18 @@ export async function measureLocation(name: string, address: string, region: str
 
   try {
     const { lat, lng } = coord;
-    const [station, marts, hospitals, schools] = await Promise.all([
+    const [station, marts, hospitals, schools, bus] = await Promise.all([
       nearestStation(lng, lat, key),
       countAround("MT1", lng, lat, key, () => true),
       countAround("HP8", lng, lat, key, (p) => !isAnimal(p)),
       countAround("SC4", lng, lat, key, isK12),
+      countBusStops(lat, lng, region),
     ]);
 
     const input: LocationInput = {
       stationName: station?.name ?? null,
       stationDistance: station?.distance ?? null,
-      busStops: null, // 공공 버스정류소 API 연결 전
+      busStops: bus.count,
       marts: marts.count,
       hospitals: hospitals.count,
       schools: schools.count,
@@ -100,7 +156,9 @@ export async function measureLocation(name: string, address: string, region: str
       `위치: ${coord.from === "manual" ? "직접 확인한 좌표" : coord.from === "kakao-address" ? "공고 주소" : "단지명 검색"} 기준 한 점에서 잰 직선거리입니다 (단지 정문 기준이 아님).`,
       "지하철역·마트·병원·학교: 카카오맵 장소 데이터로 조회할 때마다 새로 셉니다.",
       "병원은 동물병원을 빼고, 학교는 초·중·고등학교만 셉니다.",
-      `${CRITERIA.bus.title}: 공공 버스정류소 데이터를 아직 연결하지 않아 비어 있습니다.`,
+      bus.count !== null
+        ? `버스정류장: 공공데이터포털 ${bus.source} 기준, 길 건너편 정류장도 따로 셉니다.`
+        : `${CRITERIA.bus.title}: 공공 버스정류소 데이터를 받지 못해 비어 있습니다 (${bus.reason}).`,
     ];
     if (!station) notes.push("20km 안에서 지하철역을 찾지 못했습니다.");
     for (const [label, r] of [["마트", marts], ["병원", hospitals], ["학교", schools]] as const) {
