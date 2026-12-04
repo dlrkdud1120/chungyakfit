@@ -11,7 +11,7 @@
   --color-ok: #2e9e6a; /* 판정: 안정 */
   --color-bad: #d9534f; /* 판정: 어려움 */
   --color-paper: #ffffff; /* 페이지 바탕(흰색) */
-  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --font-sans: var(--font-plex), "IBM Plex Sans KR", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
 }
 
 body {
