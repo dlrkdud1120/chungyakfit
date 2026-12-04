@@ -54,9 +54,9 @@ export default function CoupangBanner() {
   const banner = BANNERS[wide === false ? "narrow" : "wide"];
 
   return (
-    <aside ref={box} aria-label="광고" data-banner={wide === null ? undefined : wide ? "wide" : "narrow"} className="border-t border-line pt-4">
+    <aside ref={box} aria-label="광고" data-banner={wide === null ? undefined : wide ? "wide" : "narrow"} className="border-t border-line pt-4 text-center">
       <p className="mb-2 text-xs text-muted">광고</p>
-      <div className="overflow-hidden" style={{ maxWidth: banner.width, height: banner.height }}>
+      <div className="mx-auto overflow-hidden" style={{ maxWidth: banner.width, height: banner.height }}>
         {live && wide !== null ? (
           <iframe
             key={banner.src}
