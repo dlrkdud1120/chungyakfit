@@ -303,7 +303,7 @@ function Dialog({
           if (dx <= -SWIPE_PX) go(index + 1);
           else if (dx >= SWIPE_PX) go(index - 1);
         }}
-        className="relative flex max-h-[min(560px,calc(100dvh-32px))] w-full max-w-[420px] flex-col overflow-hidden rounded-lg bg-[#FAF8F3] shadow-xl outline-none"
+        className="relative flex max-h-[min(560px,calc(100dvh-32px))] w-full max-w-[420px] flex-col overflow-hidden rounded-lg bg-white shadow-xl outline-none"
       >
         {/* 머리줄: 모든 장 같은 모양 (앱 아이콘 + 청약핏 / 장 번호 / 닫기) */}
         <div className="flex shrink-0 items-center gap-2 px-5 pt-4 pb-1">
