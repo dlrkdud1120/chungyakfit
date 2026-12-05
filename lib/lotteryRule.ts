@@ -35,9 +35,16 @@ type Input = {
   remndr?: boolean; // 무순위·잔여세대
 };
 
+/** 국민주택(공공분양) 공고인지. 일반공급을 가점이 아니라 저축총액 순으로 뽑으므로 가점 판정을 하지 않음 */
+export const isPublicSupply = (supplyKind: string | null | undefined) => !!supplyKind && supplyKind.includes("국민");
+
+/** 공공분양 공고에 가점 판정 대신 보여줄 한 줄 */
+export const PUBLIC_SUPPLY_NOTE =
+  "공공분양(국민주택)은 가점제가 아니라, 1순위 안에서 무주택 3년 이상이면서 청약통장 저축총액(40㎡ 이하는 납입 횟수)이 많은 순서로 뽑아요. 그래서 가점 판정을 하지 않아요.";
+
 export function lotteryRule({ supplyKind, regulations, area, remndr }: Input): LotteryRule | null {
   if (remndr) return { kind: "none", text: "무순위·잔여세대는 가점 없이 추첨으로만 뽑아요.", basis: "무순위·잔여세대 공고" };
-  if (supplyKind.includes("국민")) {
+  if (isPublicSupply(supplyKind)) {
     return {
       kind: "none",
       text: "국민주택은 가점·추첨이 아니라, 1순위 안에서 무주택 3년 이상이면서 저축총액(40㎡ 이하는 납입 횟수)이 많은 순서로 뽑아요.",

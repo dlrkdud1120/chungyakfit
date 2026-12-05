@@ -20,7 +20,7 @@ import { useMy } from "@/components/Providers";
 import { favoriteFromNotice } from "@/lib/meTypes";
 import ComplexThumb from "@/components/ComplexThumb";
 import LocationLive from "@/components/LocationLive";
-import { lotteryRule, ruleText, type LotteryRule } from "@/lib/lotteryRule";
+import { isPublicSupply, lotteryRule, PUBLIC_SUPPLY_NOTE, ruleText, type LotteryRule } from "@/lib/lotteryRule";
 import { isShort, NO_CMPET, pickCmpet, rankText, rateShort, rateText, type CmpetRow } from "@/lib/competition";
 import { judge, STABLE_LABEL, STABLE_MARGIN, VERDICT_ORDER, type Verdict } from "@/lib/judge";
 import { parseMyHome, readMyHomeRaw, saveMyHome, subscribeMyHome } from "@/lib/myHome";
@@ -487,8 +487,10 @@ function Result({
     </div>
   );
   if (!target) return null;
-  // 가점이나 거주지가 없으면 일반공급 판정 대신 안내 한 줄 + 특별공급 정보만 (특별공급은 가점과 상관없음)
-  if (myScore === null || !hasHome) {
+  // 공공분양(국민주택)은 가점제가 아니므로 판정하지 않음
+  const isPublic = !!notice && isPublicSupply(notice.supplyKind);
+  // 가점이나 거주지가 없거나 공공분양이면 일반공급 판정 대신 안내 한 줄 + 특별공급 정보만 (특별공급은 가점과 상관없음)
+  if (myScore === null || !hasHome || isPublic) {
     return (
       <div>
         {head()}
@@ -498,7 +500,9 @@ function Result({
           </div>
         )}
         <p className="mt-4 border-l-4 border-line py-1 pl-3 text-sm text-muted">
-          {myScore === null ? (
+          {isPublic ? (
+            PUBLIC_SUPPLY_NOTE
+          ) : myScore === null ? (
             <>
               일반공급 가점제 판정은 내 가점이 있어야 볼 수 있어요.{" "}
               <Link href="/score" className="text-brand underline">
