@@ -109,6 +109,25 @@ async function main() {
     .sort((a, b) => b.gap - a.gap)
     .slice(0, 10);
 
+  // 4) 안정 기준에 여유를 두면? (안정선 = 예측 평균 + k점, 도전선은 그대로 예측 최저)
+  //    앱 판정(lib/judge.ts)은 바꾸지 않고 여기서만 계산해 비교합니다. k=0이 지금 앱 기준.
+  const MARGINS = [0, 1, 2, 3, 4, 5, 6, 8];
+  const variants = MARGINS.map((k) => {
+    const t3 = emptyTally();
+    let edgeWin = 0;
+    for (const t of targets) {
+      const stable = t.stats.avg + k;
+      for (let s = S_MIN; s <= S_MAX; s++) {
+        const v: Verdict = s >= stable ? "안정" : s >= t.stats.min ? "도전" : "어려움";
+        t3[v].n++;
+        t3[v].win += s >= t.row.min! ? 1 : 0;
+      }
+      if (Math.ceil(stable) >= t.row.min!) edgeWin++; // 안정선에 딱 걸친 점수
+    }
+    const judged = VERDICTS.reduce((a, v) => a + t3[v].n, 0);
+    return { k, t3, edgeWin, stableShare: t3.안정.n / judged };
+  });
+
   const complexes = new Set(targets.map((t) => t.row.no)).size;
   const tallyRows = (label: string, t: Tally) =>
     `| ${label} | ${VERDICTS.map((v) => `${pct(t[v].win, t[v].n)} (${t[v].n.toLocaleString()})`).join(" | ")} |`;
@@ -162,6 +181,20 @@ ${misses
       `| ${t.row.noticeDate} | ${t.row.name} ${t.row.houseTy.trim()} | ${t.row.sido} ${t.row.unit} | ${r1(t.stats.avg)} | ${t.row.min} | +${r1(gap)} |`,
   )
   .join("\n") || "| – | 없음 | | | | |"}
+
+## 4. 안정 기준에 여유를 두면 (비교용, 앱 판정은 그대로)
+
+안정선을 "비슷한 사례 평균 + k점"으로 올려 본 결과입니다. 도전선(비슷한 사례 최저)은 그대로 둡니다. k=0이 지금 앱 기준입니다.
+안정을 더 엄격하게 줄수록 안정 판정은 더 믿을 만해지지만, 안정으로 나오는 경우는 줄고 그만큼 도전으로 넘어갑니다.
+
+| 여유 k | 안정 당첨권 | 안정선에 딱 걸친 점수의 당첨권 | 도전 당첨권 | 어려움 당첨권 | 안정으로 나오는 비율 |
+| --- | --- | --- | --- | --- | --- |
+${variants
+  .map(
+    ({ k, t3, edgeWin, stableShare }) =>
+      `| ${k === 0 ? "0 (지금)" : `+${k}점`} | ${pct(t3.안정.win, t3.안정.n)} | ${pct(edgeWin, targets.length)} | ${pct(t3.도전.win, t3.도전.n)} | ${pct(t3.어려움.win, t3.어려움.n)} | ${(stableShare * 100).toFixed(1)}% |`,
+  )
+  .join("\n")}
 
 ## 한계
 
