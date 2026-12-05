@@ -479,6 +479,13 @@
       "source": "분양 홈페이지"
     },
     {
+      "name": "용인반도체클러스터 라온프라이빗 파크원",
+      "image": "https://yongin-raon.com/assets/images/main/overview-bg.jpg",
+      "homepage": "http://yongin-raon.com",
+      "checkedAt": "2026-12-05",
+      "source": "분양 홈페이지"
+    },
+    {
       "name": "운정 아이파크 시티",
       "image": "https://unjeong-iparkcity.com/images/complexplan_zoom.jpg",
       "homepage": "https://unjeong-iparkcity.com",
@@ -512,6 +519,20 @@
       "homepage": "https://uws.skview.co.kr",
       "checkedAt": "2026-11-24",
       "source": "분양 홈페이지"
+    },
+    {
+      "name": "의정부법조타운지구 S1블록 공공분양주택",
+      "image": "https://apply.lh.or.kr/upload/Files/upload_dec/2026/HSL/12/01/2026120169714753.jpg",
+      "homepage": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1027",
+      "checkedAt": "2026-12-05",
+      "source": "LH청약플러스"
+    },
+    {
+      "name": "의정부법조타운지구 S3블록 공공분양주택",
+      "image": "https://apply.lh.or.kr/upload/Files/upload_dec/2026/HSL/12/04/2026120469768093.jpg",
+      "homepage": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1027",
+      "checkedAt": "2026-12-05",
+      "source": "LH청약플러스"
     },
     {
       "name": "이천 중리지구 B3블록 금성백조 예미지",
@@ -570,6 +591,13 @@
       "source": "분양 홈페이지"
     },
     {
+      "name": "청계 노르웨이숲(13차)",
+      "image": "https://xn--989a62gh9h1mjj1f9xaj1y.com/assets/images/main/visual-bg-new-01.jpg",
+      "homepage": "https://청계노르웨이숲.com",
+      "checkedAt": "2026-12-05",
+      "source": "분양 홈페이지"
+    },
+    {
       "name": "청계 노르웨이숲(14차)",
       "image": "https://xn--989a62gh9h1mjj1f9xaj1y.com/assets/images/main/visual-bg-new-01.jpg",
       "homepage": "https://청계노르웨이숲.com",
@@ -581,6 +609,13 @@
       "image": "https://xn--950bx0l9xa587a4zb1e20bn04a.com/grand/images/mainVisual_bg.jpg?v=2",
       "homepage": "https://충정로역자이르네.com",
       "checkedAt": "2026-11-24",
+      "source": "분양 홈페이지"
+    },
+    {
+      "name": "충정로역자이르네(2차)",
+      "image": "https://xn--950bx0l9xa587a4zb1e20bn04a.com/grand/images/mainVisual_bg.jpg?v=2",
+      "homepage": "https://충정로역자이르네.com",
+      "checkedAt": "2026-12-05",
       "source": "분양 홈페이지"
     },
     {
@@ -944,6 +979,12 @@
       "checkedAt": "2026-11-24"
     },
     {
+      "name": "신천역 에피트(3차)",
+      "homepage": "http://halla-shincheon.co.kr/",
+      "reason": "홈페이지가 열리지 않음 (접속 실패·시간 초과) · 모집공고 PDF 이미지가 기준에 맞지 않음 (가장 큰 것 335×338: 가로 335px (600px 미만))",
+      "checkedAt": "2026-12-05"
+    },
+    {
       "name": "써밋 더힐",
       "homepage": "http://summitthehill.com/",
       "reason": "공용 홈페이지로 보임 (제목 \"SUMMIT THE HILL\"에 단지명이 없음) · 모집공고 PDF 이미지가 기준에 맞지 않음 (가장 큰 것 377×374: 가로 377px (600px 미만))",
@@ -1212,6 +1253,12 @@
       "homepage": "https://bb2-yemizi.com/",
       "reason": "홈페이지가 열리지 않음 (접속 실패·시간 초과) · 모집공고 PDF 이미지가 기준에 맞지 않음 (가장 큰 것 335×338: 가로 335px (600px 미만))",
       "checkedAt": "2026-11-24"
+    },
+    {
+      "name": "화성 송산 동원로얄듀크 포레(2차)",
+      "homepage": null,
+      "reason": "홈페이지 주소 없음 · 모집공고 PDF 앞쪽 5쪽에 이미지가 없음",
+      "checkedAt": "2026-12-05"
     },
     {
       "name": "힐스테이트 광명 11",
