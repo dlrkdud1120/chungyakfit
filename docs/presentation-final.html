@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>청약핏 제작 과정 — 따라 만들 수 있게</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --brand: #1F4E46;
+    --brand-soft: #E8EFED;
+    --accent: #F4A53F;
+    --accent-dark: #93560C;
+    --ink: #1B1F1E;
+    --muted: #66716E;
+    --line: #DCE3E1;
+    --safe: #23744A;
+    --try: #B5650A;
+    --hard: #C8453B;
+    --code-bg: #F5F7F6;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; background: #FFFFFF; }
+  body {
+    font-family: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    color: var(--ink);
+    overflow: hidden;
+    word-break: keep-all;
+  }
+
+  /* 1280×720 무대를 창 크기에 맞춰 키우고 줄임 */
+  #stage {
+    position: absolute; left: 50%; top: 50%;
+    width: 1280px; height: 720px;
+    transform-origin: center center;
+  }
+  .slide {
+    position: absolute; inset: 0;
+    padding: 64px 88px 72px;
+    display: none;
+    flex-direction: column;
+  }
+  .slide.on { display: flex; animation: fade .25s ease-out; }
+  @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .slide.on { animation: none; } }
+
+  .kicker { font-size: 15px; font-weight: 600; color: var(--accent-dark); letter-spacing: .02em; margin-bottom: 10px; }
+  h1 { font-size: 52px; line-height: 1.2; color: var(--brand); font-weight: 700; }
+  h2 {
+    font-size: 34px; line-height: 1.3; color: var(--brand); font-weight: 700;
+    padding-bottom: 16px; border-bottom: 2px solid var(--brand); margin-bottom: 28px;
+  }
+  p, li, td, th { font-size: 20px; line-height: 1.6; }
+  .lead { font-size: 24px; line-height: 1.6; color: var(--ink); }
+  .muted { color: var(--muted); }
+  .small { font-size: 16px; }
+  b, strong { font-weight: 600; }
+  .hl { color: var(--brand); font-weight: 600; }
+  .ac { color: var(--accent-dark); font-weight: 600; }
+  code, .mono { font-family: "D2Coding", Consolas, "Courier New", monospace; font-size: .9em; }
+  code { background: var(--code-bg); padding: 1px 6px; border-radius: 4px; }
+  pre {
+    background: var(--code-bg); border-left: 3px solid var(--brand);
+    padding: 14px 18px; font-size: 16px; line-height: 1.6; white-space: pre-wrap; border-radius: 0 6px 6px 0;
+  }
+  pre code { background: none; padding: 0; font-size: 16px; }
+
+  /* 행과 얇은 구분선 */
+  table { width: 100%; border-collapse: collapse; }
+  th { text-align: left; font-size: 15px; font-weight: 500; color: var(--muted); padding: 8px 12px 8px 0; border-bottom: 1px solid var(--line); }
+  td { padding: 11px 12px 11px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  tr.now td { background: #FFF6EA; }
+  .rows > div { display: grid; grid-template-columns: 210px 1fr; gap: 20px; padding: 13px 0; border-bottom: 1px solid var(--line); }
+  .rows > div:first-child { border-top: 1px solid var(--line); }
+  .rows dt, .rows .k { font-weight: 600; color: var(--brand); font-size: 20px; }
+
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+  .step-no { display: inline-block; min-width: 34px; height: 34px; line-height: 34px; text-align: center; border-radius: 50%; background: var(--brand); color: #fff; font-weight: 600; font-size: 17px; margin-right: 10px; }
+  .tag { display: inline-block; font-size: 14px; font-weight: 600; padding: 2px 10px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); margin-right: 6px; }
+  .tag.safe { color: var(--safe); border-color: var(--safe); }
+  .tag.try { color: var(--try); border-color: var(--try); }
+  .tag.hard { color: var(--hard); border-color: var(--hard); }
+  .note { margin-top: auto; padding-top: 14px; border-top: 1px solid var(--line); font-size: 16px; color: var(--muted); }
+  .prompt { border-left: 3px solid var(--accent); padding: 8px 16px; margin: 10px 0; font-size: 19px; background: #FFFBF4; }
+  .prompt .who { display: block; font-size: 13px; color: var(--accent-dark); font-weight: 600; margin-bottom: 2px; }
+  ul.check { list-style: none; }
+  ul.check li { padding: 7px 0 7px 30px; position: relative; border-bottom: 1px solid var(--line); }
+  ul.check li::before { content: "□"; position: absolute; left: 0; color: var(--brand); font-weight: 700; }
+  ol.flow { list-style: none; counter-reset: f; }
+  ol.flow li { counter-increment: f; padding: 9px 0 9px 46px; position: relative; border-bottom: 1px solid var(--line); }
+  ol.flow li::before { content: counter(f); position: absolute; left: 0; top: 10px; width: 30px; height: 30px; line-height: 30px; text-align: center; border-radius: 50%; border: 1.5px solid var(--brand); color: var(--brand); font-weight: 600; font-size: 15px; }
+
+  /* 구조도 */
+  .arch { display: grid; grid-template-columns: 1fr 70px 1.3fr 70px 1.2fr; align-items: center; margin-top: 6px; }
+  .box { border: 1.5px solid var(--brand); border-radius: 8px; padding: 14px 16px; }
+  .box h4 { font-size: 18px; color: var(--brand); margin-bottom: 6px; }
+  .box p, .box li { font-size: 15px; line-height: 1.55; }
+  .box ul { list-style: none; }
+  .box.soft { border-color: var(--line); }
+  .box.accent { border-color: var(--accent); }
+  .arrow { text-align: center; color: var(--muted); font-size: 26px; }
+  .stack { display: flex; flex-direction: column; gap: 12px; }
+
+  /* 진행 표시 */
+  #bar { position: fixed; left: 0; bottom: 0; height: 4px; background: var(--accent); transition: width .2s; }
+  #num { position: fixed; right: 18px; bottom: 12px; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  #hint { position: fixed; left: 18px; bottom: 12px; font-size: 13px; color: var(--muted); }
+  .nav-btn { position: fixed; top: 0; bottom: 0; width: 12%; cursor: pointer; background: transparent; border: 0; }
+  #prev { left: 0; } #next { right: 0; }
+
+  /* 인쇄(PDF로 저장)하면 모든 장을 차례로 */
+  @media print {
+    @page { size: 1280px 720px; margin: 0; }
+    body { overflow: visible; }
+    #stage { position: static; transform: none !important; width: auto; height: auto; }
+    .slide { position: relative; display: flex !important; width: 1280px; height: 720px; page-break-after: always; animation: none; }
+    #bar, #num, #hint, .nav-btn { display: none; }
+  }
+</style>
+</head>
+<body>
+<button class="nav-btn" id="prev" aria-label="이전 장"></button>
+<button class="nav-btn" id="next" aria-label="다음 장"></button>
+
+<main id="stage">
+
+<!-- 1. 표지 -->
+<section class="slide">
+  <div style="margin-top:110px">
+    <div class="kicker">부동산프롭테크 기말 프로젝트 · 제작 과정</div>
+    <h1>청약핏은 이렇게 만들었습니다<br><span style="color:var(--accent-dark)">— 여러분도 따라 만들 수 있게</span></h1>
+    <p class="lead" style="margin-top:28px">AI 코딩 도구 + 공공데이터 API + 무료 배포로,<br>코딩을 전공하지 않아도 실제로 돌아가는 서비스를 만드는 방법</p>
+  </div>
+  <div class="note">chungyakfit.vercel.app · 2026.11.10 첫 커밋 → 12.05 · ← → 키로 넘김</div>
+</section>
+
+<!-- 2. 오늘 순서 -->
+<section class="slide">
+  <h2>오늘 이야기할 순서</h2>
+  <div class="rows">
+    <div><span class="k">1. 왜 · 무엇이 다른가</span><span>청약핏이 기존 방법과 다른 점 4가지</span></div>
+    <div><span class="k">2. 전체 구조</span><span>화면 · 서버 · 데이터가 어떻게 이어지나</span></div>
+    <div><span class="k">3. 따라 하기 6단계</span><span>준비물부터 배포 · 자동화까지, 제가 실제로 한 순서 그대로</span></div>
+    <div><span class="k">4. 시행착오</span><span>막혔던 곳 3가지와 푼 방법</span></div>
+    <div><span class="k">5. 판정 기준 검증</span><span>"안정"이 정말 믿을 만한지 과거 데이터로 확인</span></div>
+    <div><span class="k">6. AI에게 일 시키는 요령</span><span>해 보니 효과 있던 6가지</span></div>
+  </div>
+</section>
+
+<!-- 3. 문제 -->
+<section class="slide">
+  <div class="kicker">1. 왜 만들었나</div>
+  <h2>가점은 계산했는데, "그래서 이 단지 되나요?"</h2>
+  <div class="cols">
+    <div>
+      <p class="lead">청약을 준비하면 보통 이렇게 합니다.</p>
+      <ol class="flow" style="margin-top:12px">
+        <li>가점 계산기로 내 점수를 구한다</li>
+        <li>청약홈에서 관심 지역의 <b>과거 당첨가점</b>을 단지마다 찾아본다</li>
+        <li>면적·지역(해당지역/기타지역)을 맞춰 가며 내 점수와 비교한다</li>
+        <li>머릿속으로 "될 것 같다 / 어렵다"를 판단한다</li>
+      </ol>
+    </div>
+    <div>
+      <p class="lead">청약핏은 <span class="hl">2~4번을 대신</span>합니다.</p>
+      <div class="rows" style="margin-top:12px">
+        <div><span class="k">입력</span><span>내 가점 + 관심 단지</span></div>
+        <div><span class="k">비교 대상</span><span>같은 지역 · 비슷한 면적대 · 최근 공고의 과거 당첨가점</span></div>
+        <div><span class="k">결과</span><span><span class="tag safe">안정</span><span class="tag try">도전</span><span class="tag hard">어려움</span> + 이유 한 문장</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. 차별성 -->
+<section class="slide">
+  <div class="kicker">1. 무엇이 다른가</div>
+  <h2>청약핏의 차별점 4가지</h2>
+  <div class="rows">
+    <div><span class="k">① 보여주기 → 판정</span><span>당첨가점을 나열하는 데서 멈추지 않고, <b>내 점수로</b> 안정·도전·어려움을 판정하고 근거 사례를 함께 보여줌</span></div>
+    <div><span class="k">② 검증한 기준</span><span>판정 기준(안정선 = 과거 평균 + 3점)을 감으로 정하지 않고 <b>과거 867개 주택형으로 되돌려 보며</b> 정함 → 5장에서 설명</span></div>
+    <div><span class="k">③ 지어내지 않는 숫자</span><span>모든 숫자는 청약홈 공공데이터 그대로. 없으면 <b>"데이터 없음"</b>으로 표시하고 판정하지 않음</span></div>
+    <div><span class="k">④ 개인정보 최소</span><span>로그인 없이 모든 기능 동작. 생년월일·혼인신고일·가족 구성은 <b>저장하지 않음</b> (로그인해도 계산된 점수만)</span></div>
+  </div>
+  <p class="small muted" style="margin-top:18px">그 밖에: 1년·3년 뒤 점수 · 부적격 위험 점검 · 지도 위 판정 색 · 입지 점수 자동 측정 · 매주 자동으로 만드는 청약 소식</p>
+</section>
+
+<!-- 5. 숫자로 보는 제작 -->
+<section class="slide">
+  <div class="kicker">1. 얼마나 걸렸나</div>
+  <h2>숫자로 본 제작 과정</h2>
+  <table>
+    <tr><th>항목</th><th class="n">값</th><th>설명</th></tr>
+    <tr><td>기간</td><td class="n">26일</td><td>2026.11.10 첫 커밋 → 12.05 (첫날 하루에 1~6단계 뼈대 완성)</td></tr>
+    <tr><td>커밋</td><td class="n">106개</td><td>작은 단위로 저장. 커밋 메시지는 전부 한국어로 "무엇을 바꿨나"</td></tr>
+    <tr><td>기능 브랜치 병합</td><td class="n">21번</td><td>기능마다 따로 만들어 확인한 뒤 main에 합침</td></tr>
+    <tr><td>화면</td><td class="n">10개</td><td>홈 · 지도 · 가점 계산 · 가능성 확인 · 단지 비교 · 입지 · 분양 공고 · 부적격 점검 · 마이페이지 · (점검용 관리 화면)</td></tr>
+    <tr><td>서버 API</td><td class="n">11개</td><td>청약홈 · 카카오 키를 숨기고 대신 불러주는 주소들</td></tr>
+    <tr><td>코드</td><td class="n">약 1.6만 줄</td><td>TypeScript. 제가 직접 친 줄보다 AI에게 <b>설명하고 확인한</b> 시간이 훨씬 많음</td></tr>
+  </table>
+</section>
+
+<!-- 6. 전체 구조 -->
+<section class="slide">
+  <div class="kicker">2. 전체 구조</div>
+  <h2>화면 · 서버 · 데이터는 이렇게 이어집니다</h2>
+  <div class="arch">
+    <div class="box">
+      <h4>브라우저 (사용자)</h4>
+      <ul><li>Next.js 화면</li><li>내 점수 → 이 브라우저에만 저장</li><li>카카오맵 지도</li></ul>
+    </div>
+    <div class="arrow">⇄</div>
+    <div class="box accent">
+      <h4>Vercel 서버 (Next.js API)</h4>
+      <ul><li><b>API 키는 여기에만</b> (환경변수)</li><li>청약홈 응답을 이어 붙이고 캐시</li><li>판정에 쓸 "비슷한 사례" 계산</li></ul>
+    </div>
+    <div class="arrow">⇄</div>
+    <div class="stack">
+      <div class="box soft"><h4>공공데이터포털 · 청약홈 API</h4><p>분양정보 · 경쟁률 · 당첨가점</p></div>
+      <div class="box soft"><h4>카카오 API</h4><p>좌표 · 지도 · 주변 시설 · 로그인</p></div>
+      <div class="box soft"><h4>Supabase (선택)</h4><p>로그인한 사람의 점수 기록 · 관심 공고</p></div>
+    </div>
+  </div>
+  <div class="cols" style="margin-top:26px; gap:24px">
+    <div class="box soft"><h4>GitHub → Vercel</h4><p>코드를 GitHub에 올리면 Vercel이 자동으로 배포. 브랜치마다 미리보기 주소가 생김</p></div>
+    <div class="box soft"><h4>GitHub Actions (자동 작업)</h4><p>매주 월 06시 청약 소식 데이터 · 매일 07시 새 공고 조감도 → PR로 올라오면 확인 후 병합</p></div>
+  </div>
+</section>
+
+<!-- 7. 준비물 -->
+<section class="slide">
+  <div class="kicker">3. 따라 하기 · 0단계</div>
+  <h2>준비물 — 계정 6개와 프로그램 2개</h2>
+  <div class="cols">
+    <div>
+      <p class="hl" style="margin-bottom:6px">계정</p>
+      <ul class="check">
+        <li><b>GitHub</b> — 코드 보관</li>
+        <li><b>Vercel</b> — 배포 (GitHub 계정으로 가입, 무료 Hobby)</li>
+        <li><b>공공데이터포털</b> — 청약홈 API <b>활용신청 2개</b><br><span class="small muted">분양정보 조회 서비스 · 청약접수 경쟁률 및 특별공급 신청현황 조회 서비스</span></li>
+        <li><b>카카오디벨로퍼스</b> — 앱 등록 → REST 키 · JavaScript 키</li>
+        <li><b>Supabase</b> — 로그인 기능을 넣을 때만</li>
+        <li><b>AI 코딩 도구</b> — 저는 Claude Code (유료 요금제)</li>
+      </ul>
+    </div>
+    <div>
+      <p class="hl" style="margin-bottom:6px">프로그램</p>
+      <ul class="check">
+        <li><b>Node.js</b> (LTS) — 웹앱 실행</li>
+        <li><b>Git</b> — 버전 관리</li>
+      </ul>
+      <p class="hl" style="margin:22px 0 6px">시작 명령 세 줄</p>
+      <pre><code>npx create-next-app@latest chungyakfit
+cd chungyakfit
+npm run dev   # → http://localhost:3000</code></pre>
+      <p class="small muted" style="margin-top:10px">공공데이터 활용신청은 승인까지 시간이 걸릴 수 있으니 <b>제일 먼저</b> 신청해 두세요.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 8. 1단계 규칙 파일 -->
+<section class="slide">
+  <div class="kicker">3. 따라 하기 · 1단계</div>
+  <h2>코드보다 먼저 "규칙 파일"을 씁니다 (CLAUDE.md)</h2>
+  <div class="cols" style="grid-template-columns:1.1fr 1fr">
+    <div>
+      <p class="small muted" style="margin-bottom:6px">청약핏 CLAUDE.md 중 일부 (실제 파일)</p>
+      <pre><code>## 작업 규칙
+- 단지명, 가점, 분양가 같은 숫자를 지어내지 말 것.
+  데이터가 없으면 "데이터 없음"으로 표시.
+- 외부 API 필드 이름은 추측하지 말고
+  실제 응답을 먼저 확인.
+- API 키는 서버 쪽에서만, .env.local과
+  Vercel 환경변수로 관리.
+- 로그인 없이도 모든 기본 기능이 동작해야 함.
+- 작업이 끝나면 수정한 파일 목록과
+  바뀐 점을 짧게 설명.
+
+## 디자인 규칙
+- 메인 #1F4E46, 포인트 #F4A53F, 배경 흰색.
+- 한 화면 섹션 최대 3개, 자세한 정보는 접기.</code></pre>
+    </div>
+    <div>
+      <p class="lead">AI는 매번 대화를 새로 시작합니다.<br>규칙 파일은 <span class="hl">매번 처음에 읽히는 약속</span>입니다.</p>
+      <div class="rows" style="margin-top:18px">
+        <div style="grid-template-columns:120px 1fr"><span class="k">없을 때</span><span>그럴듯한 예시 숫자를 채워 넣음, 색이 화면마다 다름</span></div>
+        <div style="grid-template-columns:120px 1fr"><span class="k">있을 때</span><span>데이터 없으면 "데이터 없음", 화면 규칙이 통일됨</span></div>
+      </div>
+      <p class="small muted" style="margin-top:16px">팁: 처음부터 완벽하게 쓰지 말고, AI가 실수할 때마다 한 줄씩 추가하세요. 저도 11/23에 처음 만들고 계속 늘렸습니다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 9. 2단계 쪼개서 요청 -->
+<section class="slide">
+  <div class="kicker">3. 따라 하기 · 2단계</div>
+  <h2>기능을 작게 쪼개서, 한 번에 하나씩 시킵니다</h2>
+  <div class="cols">
+    <div>
+      <p class="small muted" style="margin-bottom:6px">첫날(11/10) 실제 커밋 순서</p>
+      <ol class="flow">
+        <li>청약 가점 계산기</li>
+        <li>단지 비교 판정 (예시 데이터 → 당일 실제 CSV로 재작업)</li>
+        <li>1년 · 3년 뒤 미래 점수와 판정 변화</li>
+        <li>추첨제 물량 안내</li>
+        <li>입지 점수와 공개 기준표</li>
+        <li>청약홈 API 연동 (서버 전용, 실패하면 CSV)</li>
+      </ol>
+    </div>
+    <div>
+      <p class="small muted" style="margin-bottom:6px">실제로 이렇게 말했습니다 (짧아도 됨)</p>
+      <div class="prompt"><span class="who">기능 요청</span>판정 기준 검증 시작해줘. 그리고 홈화면에서도 단지 옆에 조감도 썸네일이 뜨도록 해줘</div>
+      <div class="prompt"><span class="who">내가 아는 현장 지식 알려주기</span>보통 분양홈페이지 사업개요 탭에 조감도 사진이 있는 경우가 대부분이야</div>
+      <div class="prompt"><span class="who">결정은 내가</span>평균+3점으로</div>
+      <p class="small muted" style="margin-top:12px">AI가 코드를 쓰고, <b>무엇을 만들지 · 무엇이 맞는지는 내가</b> 정합니다. 청약 도메인 지식이 곧 경쟁력.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 10. 3단계 공공데이터 -->
+<section class="slide">
+  <div class="kicker">3. 따라 하기 · 3단계</div>
+  <h2>공공데이터 API 붙이기 — 키는 서버에, 응답은 먼저 눈으로</h2>
+  <ol class="flow">
+    <li><b>활용신청</b> → 마이페이지에서 인증키 확인 (분양정보 · 경쟁률/당첨가점, 같은 키 사용)</li>
+    <li>키를 프로젝트의 <code>.env.local</code>에 저장 — <b>GitHub에 올라가지 않는 파일</b>
+      <pre style="margin-top:6px"><code>APPLYHOME_API_KEY=발급받은_키</code></pre></li>
+    <li><b>실제 응답부터 확인</b>: AI에게 "필드 이름 추측하지 말고 몇 건 불러서 보여줘" → 청약핏은 <code>check-api.mjs</code>로 확인 후 코딩</li>
+    <li>화면이 아니라 <b>서버 API 주소</b>(<code>app/api/…/route.ts</code>)에서만 부르기 → 브라우저에 키가 노출되지 않음</li>
+    <li>실패 대비: API가 실패하면 예비 CSV로 보여주고, 응답은 캐시해서 같은 요청을 반복하지 않기</li>
+  </ol>
+  <div class="note">카카오 키도 같은 원칙: REST 키는 서버만, JavaScript 키(지도)는 브라우저용이라 카카오디벨로퍼스에 사이트 도메인을 등록</div>
+</section>
+
+<!-- 11. 4단계 배포 -->
+<section class="slide">
+  <div class="kicker">3. 따라 하기 · 4단계</div>
+  <h2>배포 — GitHub에 올리면 Vercel이 알아서</h2>
+  <div class="cols">
+    <ol class="flow">
+      <li>GitHub에 저장소 만들고 <code>git push</code></li>
+      <li>Vercel → Add New Project → 그 저장소 Import</li>
+      <li>Settings → Environment Variables에 <code>.env.local</code>의 키를 그대로 등록</li>
+      <li>Deploy → <code>프로젝트이름.vercel.app</code> 주소가 생김</li>
+      <li>카카오디벨로퍼스에 그 주소를 사이트 도메인 · 로그인 Redirect URI로 등록</li>
+    </ol>
+    <div>
+      <p class="hl" style="margin-bottom:8px">제가 걸려 넘어진 곳</p>
+      <div class="rows">
+        <div style="grid-template-columns:150px 1fr"><span class="k">환경변수 범위</span><span>Production에만 넣으면 <b>미리보기 주소에서는 API가 안 됨</b>. Preview에도 체크 (저는 이걸로 3번 다시 배포)</span></div>
+        <div style="grid-template-columns:150px 1fr"><span class="k">키 바꾼 뒤</span><span>환경변수를 고치면 <b>다시 배포</b>해야 반영됨</span></div>
+        <div style="grid-template-columns:150px 1fr"><span class="k">.env.local</span><span><code>.gitignore</code>에 들어 있는지 확인 — 키가 GitHub에 올라가면 안 됨</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 12. 5단계 안전하게 고치는 흐름 -->
+<section class="slide">
+  <div class="kicker">3. 따라 하기 · 5단계</div>
+  <h2>배포한 뒤에는 "브랜치 → 미리보기 → 병합"으로 안전하게</h2>
+  <div class="arch" style="grid-template-columns:1fr 46px 1fr 46px 1fr 46px 1fr">
+    <div class="box"><h4>① 브랜치</h4><p><code>feature/judge-margin</code>처럼 기능마다 새 가지에서 작업</p></div>
+    <div class="arrow">→</div>
+    <div class="box"><h4>② 미리보기</h4><p>올리면 Vercel이 따로 주소를 줌. 실제 사이트는 그대로</p></div>
+    <div class="arrow">→</div>
+    <div class="box"><h4>③ 확인</h4><p>휴대폰 · PC로 눌러 보고, 이상하면 그 가지만 버리면 끝</p></div>
+    <div class="arrow">→</div>
+    <div class="box accent"><h4>④ 병합</h4><p>main에 합치면 실제 사이트 자동 배포 → <b>실제 주소에서 한 번 더 확인</b></p></div>
+  </div>
+  <p class="lead" style="margin-top:34px">AI에게는 이렇게 말하면 됩니다.</p>
+  <div class="prompt" style="margin-top:6px"><span class="who">작업 시작</span>main에서 새 브랜치 만들어서 작업하고, 끝나면 푸시해줘. 병합은 내가 말할 때만.</div>
+  <div class="prompt"><span class="who">확인 후</span>병합해줘</div>
+  <div class="note">청약핏은 이 흐름으로 기능 브랜치 21번을 병합했고, 실제 사이트가 깨진 채로 남은 적이 없습니다.</div>
+</section>
+
+<!-- 13. 6단계 자동화 -->
+<section class="slide">
+  <div class="kicker">3. 따라 하기 · 6단계</div>
+  <h2>반복 작업은 GitHub Actions에 맡깁니다</h2>
+  <table>
+    <tr><th>자동 작업</th><th>언제</th><th>하는 일</th><th>결과</th></tr>
+    <tr><td><b>주간 청약 소식</b></td><td>매주 월 06:00</td><td>청약홈에서 이번 주 공고를 모아 홈 팝업 카드 데이터 생성</td><td>PR</td></tr>
+    <tr><td><b>새 공고 조감도</b></td><td>매일 07:00</td><td>처음 보는 단지의 분양 홈페이지에서 대표 이미지 수집</td><td>PR</td></tr>
+  </table>
+  <div class="cols" style="margin-top:26px">
+    <div>
+      <p class="hl" style="margin-bottom:6px">설정 두 가지 (저장소 Settings)</p>
+      <ul class="check">
+        <li>Secrets → <code>APPLYHOME_API_KEY</code> 등록</li>
+        <li>Actions → "PR 만들기 허용" 체크</li>
+      </ul>
+    </div>
+    <div>
+      <p class="hl" style="margin-bottom:6px">왜 바로 반영하지 않고 PR로?</p>
+      <p>자동으로 모은 데이터가 틀릴 수 있어서, <b>사람이 미리보기를 보고 병합</b>합니다. 실패한 날은 PR을 만들지 않아 사이트는 그대로 동작합니다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 14. 시행착오 -->
+<section class="slide">
+  <div class="kicker">4. 시행착오</div>
+  <h2>막혔던 곳 3가지와 푼 방법</h2>
+  <table>
+    <tr><th style="width:23%">문제</th><th style="width:40%">원인</th><th>해결</th></tr>
+    <tr>
+      <td><b>공고가 갑자기 0건</b><br><span class="small muted">11/20, 12/01</span></td>
+      <td>공공 API가 가끔 빈 목록을 주는데, 그걸 그대로 캐시에 저장 → 1시간(당첨가점은 하루) 동안 "0건", 판정이 전부 사라짐</td>
+      <td>빈 응답은 저장하지 않고 다음 요청 때 다시 받기</td>
+    </tr>
+    <tr>
+      <td><b>미리보기에서만 API 실패</b><br><span class="small muted">11/24</span></td>
+      <td>Vercel 환경변수를 Production에만 넣음</td>
+      <td>Preview 범위에도 키 등록 후 다시 배포</td>
+    </tr>
+    <tr>
+      <td><b>조감도 대신 로고 · 전화번호 배너</b><br><span class="small muted">11/12 → 12/05, 방식 6번 변경</span></td>
+      <td>분양 홈페이지 대부분이 자바스크립트로 그려져 단순히 읽으면 진짜 이미지가 안 보임</td>
+      <td>실제 브라우저로 열어 이미지 수집 → 크기·비율·색 기준으로 고르기 → robots.txt 지키기 → "사업개요" 탭 먼저 → 그래도 없으면 직접 받은 이미지 · 카카오 지도</td>
+    </tr>
+  </table>
+  <div class="note">교훈: 실제 데이터는 늘 예상과 다르게 옵니다. "안 될 때 무엇을 보여줄지"를 처음부터 정해 두세요.</div>
+</section>
+
+<!-- 15. 판정 기준 검증 -->
+<section class="slide">
+  <div class="kicker">5. 판정 기준 검증</div>
+  <h2>"안정"이 정말 믿을 만한가? — 과거로 되돌려 확인</h2>
+  <div class="cols" style="grid-template-columns:0.9fr 1.1fr; gap:40px">
+    <div>
+      <ol class="flow">
+        <li>최근 2년 공고 중 당첨가점이 있는 <b>867개 주택형</b> (251개 단지)</li>
+        <li>각 공고 <b>전날까지</b> 나온 사례만으로 앱과 똑같이 판정 (미래 정보 안 씀)</li>
+        <li>가상의 점수 20~84점마다 판정 → 실제 최저 당첨가점과 비교</li>
+        <li>안정선 여유를 0~8점으로 바꿔 가며 비교</li>
+      </ol>
+      <p class="small muted" style="margin-top:10px">실행: <code>npm run verify-judge</code> → 결과 문서 자동 생성</p>
+    </div>
+    <div>
+      <table>
+        <tr><th>안정선</th><th class="n">안정의 실제 당첨권</th><th class="n">안정선에 딱 걸친 점수</th><th class="n">안정 비율</th></tr>
+        <tr><td>평균 그대로 (예전)</td><td class="n">89.9%</td><td class="n">67.7%</td><td class="n">44.2%</td></tr>
+        <tr><td>평균 + 1점</td><td class="n">90.7%</td><td class="n">69.7%</td><td class="n">42.6%</td></tr>
+        <tr><td>평균 + 2점</td><td class="n">91.5%</td><td class="n">72.2%</td><td class="n">41.1%</td></tr>
+        <tr class="now"><td><b>평균 + 3점 (지금)</b></td><td class="n"><b>92.2%</b></td><td class="n"><b>75.7%</b></td><td class="n">39.6%</td></tr>
+        <tr><td>평균 + 6점</td><td class="n">94.2%</td><td class="n">80.4%</td><td class="n">34.9%</td></tr>
+      </table>
+      <p class="small" style="margin-top:12px">여유를 크게 둘수록 안정은 더 믿을 만하지만, 안정으로 나오는 경우가 줄어듭니다. <b>+3점</b>에서 경계선 점수의 당첨권이 68% → 76%로 오르면서 안정 비율은 크게 줄지 않아 이 값으로 정했습니다.</p>
+    </div>
+  </div>
+  <div class="note">한계: 가점제 · 해당지역만 봄 (추첨제 · 특별공급 제외), 최저점 동점은 추첨이라 떨어질 수도 있음 → 앱에서도 "참고용"으로 안내</div>
+</section>
+
+<!-- 16. AI에게 일 시키는 요령 -->
+<section class="slide">
+  <div class="kicker">6. 따라 할 때 가장 중요한 것</div>
+  <h2>AI에게 일 시키는 요령 6가지</h2>
+  <div class="rows">
+    <div><span class="k">1. 규칙 파일 먼저</span><span>지켜야 할 원칙(숫자 지어내지 않기, 키는 서버에)을 CLAUDE.md에 적어 두기</span></div>
+    <div><span class="k">2. 한 번에 하나</span><span>"앱 만들어줘"가 아니라 "가점 계산기부터". 끝나면 확인하고 다음 기능</span></div>
+    <div><span class="k">3. 실제 응답 확인</span><span>API 필드는 추측 말고 불러서 보여 달라고 하기</span></div>
+    <div><span class="k">4. 현장 지식은 내가</span><span>"조감도는 사업개요 탭에 있어" 같은 한 문장이 AI의 몇 시간 시행착오를 줄임</span></div>
+    <div><span class="k">5. 브랜치로 안전하게</span><span>실제 사이트는 건드리지 않고 미리보기로 확인한 뒤 병합</span></div>
+    <div><span class="k">6. 바뀐 점 보고받기</span><span>"수정한 파일과 바뀐 점을 설명해줘" → 내가 이해한 만큼만 병합</span></div>
+  </div>
+</section>
+
+<!-- 17. 마무리 -->
+<section class="slide">
+  <div style="margin-top:120px">
+    <div class="kicker">정리</div>
+    <h1>필요한 건 코딩 실력보다<br><span style="color:var(--accent-dark)">"무엇이 맞는지 아는 것"</span></h1>
+    <p class="lead" style="margin-top:28px">공공데이터 + AI 코딩 도구 + 무료 배포로, 여러분의 부동산 아이디어도<br>한 달 안에 실제로 돌아가는 서비스가 될 수 있습니다.</p>
+  </div>
+  <div class="note">직접 써 보기: <b style="color:var(--brand)">chungyakfit.vercel.app</b> · 질문 받겠습니다</div>
+</section>
+
+</main>
+
+<div id="bar"></div>
+<div id="hint">← → 넘김 · F 전체화면</div>
+<div id="num"></div>
+
+<script>
+  const slides = [...document.querySelectorAll('.slide')];
+  const stage = document.getElementById('stage');
+  let i = Math.min(Math.max((parseInt(location.hash.slice(1)) || 1) - 1, 0), slides.length - 1);
+
+  function fit() {
+    const s = Math.min(window.innerWidth / 1280, window.innerHeight / 720);
+    stage.style.transform = `translate(-50%, -50%) scale(${s})`;
+  }
+  function show(n) {
+    i = Math.min(Math.max(n, 0), slides.length - 1);
+    slides.forEach((el, k) => el.classList.toggle('on', k === i));
+    document.getElementById('num').textContent = `${i + 1} / ${slides.length}`;
+    document.getElementById('bar').style.width = `${((i + 1) / slides.length) * 100}%`;
+    history.replaceState(null, '', `#${i + 1}`);
+  }
+  document.addEventListener('keydown', (e) => {
+    if (['ArrowRight', 'PageDown', ' ', 'Enter'].includes(e.key)) { e.preventDefault(); show(i + 1); }
+    else if (['ArrowLeft', 'PageUp', 'Backspace'].includes(e.key)) { e.preventDefault(); show(i - 1); }
+    else if (e.key === 'Home') show(0);
+    else if (e.key === 'End') show(slides.length - 1);
+    else if (e.key === 'f' || e.key === 'F') {
+      if (!document.fullscreenElement) document.documentElement.requestFullscreen?.(); else document.exitFullscreen?.();
+    }
+  });
+  document.getElementById('prev').onclick = () => show(i - 1);
+  document.getElementById('next').onclick = () => show(i + 1);
+  let tx = null;
+  document.addEventListener('touchstart', (e) => { tx = e.touches[0].clientX; }, { passive: true });
+  document.addEventListener('touchend', (e) => {
+    if (tx === null) return;
+    const dx = e.changedTouches[0].clientX - tx;
+    if (Math.abs(dx) > 50) show(i + (dx < 0 ? 1 : -1));
+    tx = null;
+  });
+  window.addEventListener('resize', fit);
+  fit(); show(i);
+</script>
+</body>
+</html>
