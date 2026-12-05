@@ -10,6 +10,7 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
+import ComplexThumb from "@/components/ComplexThumb";
 import Fold from "@/components/Fold";
 import type { Notice, NoticeResult } from "@/lib/applyhome";
 import { md, todayKST } from "@/lib/mySchedule";
@@ -355,7 +356,9 @@ function NoticeRows({ list, picks, table, statsFailed }: { list: Notice[]; picks
           return (
             <li key={n.houseManageNo} className="border-b border-line py-3">
               <div className="flex items-start justify-between gap-3">
-                <div className="min-w-0">
+                {/* 조감도 썸네일: 직접 넣은 이미지 > 자동 수집 > 위치 지도 (ComplexThumb 공용 규칙) */}
+                <ComplexThumb name={n.name} address={n.address} region={`${n.region} ${n.unit}`} />
+                <div className="min-w-0 flex-1">
                   <Link href={href} className="font-medium hover:underline">
                     {n.name}
                   </Link>
