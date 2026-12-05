@@ -12,7 +12,7 @@
 import type { Complex } from "./complexes";
 import { parseRate, pickCmpet, type CmpetRow } from "./competition";
 import { scheduleFromRaw, type NoticeSchedule } from "./calendar";
-import { parseSpecialRow, type SpecialRow } from "./specialSupply";
+import { parseSpecialRow, SPECIAL_KINDS, type SpecialKindId, type SpecialRow } from "./specialSupply";
 import { readRegulations, REGULATIONS, type RegulationFlags } from "./eligibility-check";
 import { areaOf, bandOf, groupByType, pickRow, shortSido, shortType, unitFromAddress, type Home, type PastRow } from "./similar";
 
@@ -135,7 +135,13 @@ export type NoticeType = {
   supply: number | null; // 일반공급
   special: number | null; // 특별공급
   topAmount: number | null; // 분양 최고가 (만원)
+  specialKinds?: Partial<Record<SpecialKindId, number | null>>; // 특별공급 유형별 배정 세대 (예전 주차 파일에는 없음)
 };
+
+/** 주택형 API 한 줄 → 특별공급 유형별 배정 세대 */
+function specialKindsOf(m: Raw): Partial<Record<SpecialKindId, number | null>> {
+  return Object.fromEntries(SPECIAL_KINDS.map((k) => [k.id, num(m[k.noticeField])]));
+}
 
 export type Notice = {
   houseManageNo: string;
@@ -221,6 +227,7 @@ export async function fetchNotices(): Promise<NoticeResult> {
           supply: num(m.SUPLY_HSHLDCO),
           special: num(m.SPSPLY_HSHLDCO),
           topAmount: num(m.LTTOT_TOP_AMOUNT),
+          specialKinds: specialKindsOf(m),
         }));
     } catch {
       typesLoaded = false;

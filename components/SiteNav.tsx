@@ -35,6 +35,13 @@ const MENU: Item[] = [
     icon: "➗",
   },
   {
+    href: "/special",
+    label: "특별공급",
+    desc: "신혼부부·생애최초 등 자격으로 지원할 공고",
+    tab: true,
+    icon: "👪",
+  },
+  {
     href: "/check",
     label: "가능성 확인",
     desc: "원하는 단지에 당첨될 수 있을지",
@@ -158,10 +165,10 @@ export default function SiteNav() {
         </div>
       )}
 
-      {/* ───── 모바일 하단 탭 (자주 쓰는 4개) ───── */}
+      {/* ───── 모바일 하단 탭 (자주 쓰는 5개) ───── */}
       <nav
         aria-label="하단 탭"
-        className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-4 border-t border-line bg-white pb-[env(safe-area-inset-bottom)] sm:hidden"
+        className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-5 border-t border-line bg-white pb-[env(safe-area-inset-bottom)] sm:hidden"
       >
         {MENU.filter((m) => m.tab).map((m) => {
           const active = pathname === m.href;

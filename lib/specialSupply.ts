@@ -9,6 +9,8 @@
  *   ETC_AREA_{유형}_CNT          기타지역 접수건수
  *   유형 코드: NWBB_NWBBSHR 신생아, NWWDS_NMTW 신혼부부, LFE_FRST 생애최초, MNYCH 다자녀,
  *             OPS 노부모(배정세대는 OLD_PARNTS_SUPORT_HSHLDCO), YGMN 청년
+ * 분양정보 주택형 API(getAPTLttotPblancMdl)는 접수 전 공고에도 유형별 배정 세대를 주며, 이름이 조금 다릅니다 (noticeField)
+ *   NWBB_HSHLDCO 신생아, NWWDS_HSHLDCO 신혼부부, LFE_FRST_HSHLDCO 생애최초 … (실제 응답 확인, 2026.12.05)
  *   기관추천·이전기관은 기관의 추천을 받아야 해서 여기서는 다루지 않습니다.
  *
  * 특별공급은 가점제처럼 공개된 당첨 커트라인이 없어서 "판정" 대신 비슷한 과거 단지의 경쟁률만 보여줍니다.
@@ -21,6 +23,7 @@ export const SPECIAL_KINDS = [
     label: "신생아",
     code: "NWBB_NWBBSHR",
     supplyField: "NWBB_NWBBSHR_HSHLDCO",
+    noticeField: "NWBB_HSHLDCO",
     hint: "어린 자녀(신생아)가 있는 무주택 가구",
   },
   {
@@ -28,6 +31,7 @@ export const SPECIAL_KINDS = [
     label: "신혼부부",
     code: "NWWDS_NMTW",
     supplyField: "NWWDS_NMTW_HSHLDCO",
+    noticeField: "NWWDS_HSHLDCO",
     hint: "혼인 기간이 짧은 무주택 부부",
   },
   {
@@ -35,6 +39,7 @@ export const SPECIAL_KINDS = [
     label: "생애최초",
     code: "LFE_FRST",
     supplyField: "LFE_FRST_HSHLDCO",
+    noticeField: "LFE_FRST_HSHLDCO",
     hint: "세대원 모두 집을 가져 본 적 없는 경우",
   },
   {
@@ -42,6 +47,7 @@ export const SPECIAL_KINDS = [
     label: "다자녀",
     code: "MNYCH",
     supplyField: "MNYCH_HSHLDCO",
+    noticeField: "MNYCH_HSHLDCO",
     hint: "미성년 자녀가 여럿인 무주택 가구",
   },
   {
@@ -49,6 +55,7 @@ export const SPECIAL_KINDS = [
     label: "노부모 부양",
     code: "OPS",
     supplyField: "OLD_PARNTS_SUPORT_HSHLDCO",
+    noticeField: "OLD_PARNTS_SUPORT_HSHLDCO",
     hint: "만 65세 이상 부모님을 모시는 무주택 세대주",
   },
   {
@@ -56,6 +63,7 @@ export const SPECIAL_KINDS = [
     label: "청년",
     code: "YGMN",
     supplyField: "YGMN_HSHLDCO",
+    noticeField: "YGMN_HSHLDCO",
     hint: "주로 공공분양에만 있는 유형",
   },
 ] as const;
@@ -175,3 +183,125 @@ export function specialRateText(r: number | null): string {
 
 /** 내가 해당한다고 고른 특별공급 유형 (브라우저에만 저장, 원래 입력값이 아니라 유형 이름만) */
 export const SPECIAL_PICK_KEY = "chungyakfit:specialKinds";
+
+// ───────────────────────── 특별공급 탭: 지역·면적대별 경쟁률 통계 ─────────────────────────
+
+/** 한 유형의 과거 경쟁률 통계 (접수가 있었던 공고·주택형 중 그 유형 배정이 있던 곳) */
+export type KindStat = { cases: number; rate: number | null; short: number };
+export type KindStats = Record<SpecialKindId, KindStat>;
+/** statKey(시·도, 시·군·구 또는 "", 면적대) → 유형별 통계 */
+export type StatTable = Record<string, KindStats>;
+
+export const statKey = (sido: string, unit: string, band: string) =>
+  `${sido}|${unit.replace(/\s+/g, "")}|${band}`;
+
+/** 비교 사례가 이보다 적으면 시·군·구 대신 시·도 전체 통계를 씀 (가점 판정의 SIMILAR_RULES.minCases와 같은 값) */
+export const SPECIAL_MIN_CASES = 3;
+
+function statOf(rows: SpecialRow[]): KindStats {
+  const out = {} as KindStats;
+  for (const k of SPECIAL_KINDS) {
+    const rates = rows
+      .map((r) => rateOf(r.kinds[k.id]))
+      .filter((r): r is number => r !== null);
+    out[k.id] = {
+      cases: rates.length,
+      rate: rates.length ? Math.round(median(rates) * 10) / 10 : null,
+      short: rates.filter((r) => r < 1).length,
+    };
+  }
+  return out;
+}
+
+/** 과거 공고·주택형(접수 있었던 것만)을 시·군·구별, 시·도별로 묶어 통계 */
+export function buildStats(
+  items: { sido: string; unit: string; band: string; row: SpecialRow }[],
+): StatTable {
+  const groups = new Map<string, SpecialRow[]>();
+  for (const it of items) {
+    if (!hasApplications(it.row)) continue;
+    for (const key of [
+      statKey(it.sido, it.unit, it.band),
+      statKey(it.sido, "", it.band),
+    ]) {
+      const g = groups.get(key);
+      if (g) g.push(it.row);
+      else groups.set(key, [it.row]);
+    }
+  }
+  return Object.fromEntries(
+    [...groups].map(([key, rows]) => [key, statOf(rows)]),
+  );
+}
+
+/** 같은 시·군·구 사례가 충분하면 그 통계, 아니면 시·도 전체 통계 */
+export function statFor(
+  table: StatTable,
+  sido: string,
+  unit: string,
+  band: string,
+  kind: SpecialKindId,
+): { stat: KindStat; level: "unit" | "sido" } | null {
+  const u = table[statKey(sido, unit, band)]?.[kind];
+  if (u && u.cases >= SPECIAL_MIN_CASES) return { stat: u, level: "unit" };
+  const s = table[statKey(sido, "", band)]?.[kind];
+  if (s && s.cases > 0) return { stat: s, level: "sido" };
+  return null;
+}
+
+// ───────────────────────── 특별공급 탭: 내 유형 고르기 ─────────────────────────
+
+/**
+ * 간단 질문 (답은 화면에서만 쓰고 저장하지 않음. 결과 유형 이름만 저장)
+ * 소득·자산·청약통장 조건은 공고마다 달라 묻지 않고 "공고문 확인"으로 안내합니다.
+ */
+export type SpecialQuiz = {
+  homeless: boolean | null; // 지금 세대원 모두 무주택
+  married: "no" | "recent" | "old" | null; // 미혼 / 혼인 7년 이내 / 7년 넘음
+  baby: boolean | null; // 만 2세 이하 자녀(임신 포함)
+  minors: number | null; // 미성년 자녀 수
+  neverOwned: boolean | null; // 세대원 모두 집을 가져 본 적 없음
+  parents: boolean | null; // 만 65세 이상 부모님을 3년 이상 같은 주민등록에서 모심
+};
+
+export const EMPTY_QUIZ: SpecialQuiz = {
+  homeless: null,
+  married: null,
+  baby: null,
+  minors: null,
+  neverOwned: null,
+  parents: null,
+};
+
+/** 답으로 "해당할 수 있는" 유형 (확정이 아님. 자격 세부 조건은 공고문) */
+export function kindsFromQuiz(q: SpecialQuiz): SpecialKindId[] {
+  if (q.homeless !== true) return [];
+  const out: SpecialKindId[] = [];
+  if (q.baby) out.push("newborn");
+  if (q.married === "recent") out.push("newlywed");
+  if (q.neverOwned) out.push("first");
+  if ((q.minors ?? 0) >= 2) out.push("multichild");
+  if (q.parents) out.push("parents");
+  return out;
+}
+
+/** 저장된 내 유형 읽기 (브라우저에서만) */
+export function readSpecialPicks(): SpecialKindId[] {
+  try {
+    const v = JSON.parse(localStorage.getItem(SPECIAL_PICK_KEY) ?? "[]");
+    const ids = SPECIAL_KINDS.map((k) => k.id) as string[];
+    return Array.isArray(v)
+      ? (v.filter((x) => ids.includes(x)) as SpecialKindId[])
+      : [];
+  } catch {
+    return [];
+  }
+}
+
+export function saveSpecialPicks(ids: SpecialKindId[]) {
+  try {
+    localStorage.setItem(SPECIAL_PICK_KEY, JSON.stringify(ids));
+  } catch {
+    // 저장이 막혀도 화면은 동작
+  }
+}

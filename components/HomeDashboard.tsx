@@ -103,7 +103,13 @@ function Targets({ hasScore, rows }: { hasScore: boolean; rows: Row[] }) {
       {!hasScore ? (
         <Empty>가점을 계산하면 안정·도전 단지를 골라 드려요.</Empty>
       ) : picks.length === 0 ? (
-        <Empty>지금 점수로 안정·도전인 단지가 없습니다. 추첨제 물량은 단지 비교에서 확인해 보세요.</Empty>
+        <Empty>
+          지금 점수로 안정·도전인 단지가 없습니다. 신혼부부·생애최초 같은 자격이 있다면{" "}
+          <Link href="/special" className="text-brand underline underline-offset-2">
+            특별공급으로 넣을 공고
+          </Link>
+          를 먼저 보세요. 추첨제 물량은 단지 비교에서 확인할 수 있어요.
+        </Empty>
       ) : (
         <table className="w-full text-sm">
           <thead>

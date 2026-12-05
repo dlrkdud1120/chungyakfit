@@ -7,27 +7,17 @@
  * 계산은 lib/specialSupply.ts, 데이터는 /api/similar?special=1
  */
 
+import Link from "next/link";
 import { useState } from "react";
 import Fold from "@/components/Fold";
 import {
   SPECIAL_KINDS,
-  SPECIAL_PICK_KEY,
+  readSpecialPicks,
+  saveSpecialPicks,
   specialRateText,
   type SpecialKindId,
   type SpecialSummary,
 } from "@/lib/specialSupply";
-
-function readPicks(): SpecialKindId[] {
-  try {
-    const v = JSON.parse(localStorage.getItem(SPECIAL_PICK_KEY) ?? "[]");
-    const ids = SPECIAL_KINDS.map((k) => k.id) as string[];
-    return Array.isArray(v)
-      ? (v.filter((x) => ids.includes(x)) as SpecialKindId[])
-      : [];
-  } catch {
-    return [];
-  }
-}
 
 type Props = {
   summary: SpecialSummary | null | undefined;
@@ -59,15 +49,13 @@ function Body({
   // 이 주택형의 특별공급 현황이 청약홈에 아직 없으면(접수 전 공고 등) 그 칸을 숨김
   const hasTarget =
     picked && SPECIAL_KINDS.some((k) => summary[k.id].supply !== null);
-  const [picks, setPicks] = useState<SpecialKindId[]>(readPicks);
+  const [picks, setPicks] = useState<SpecialKindId[]>(readSpecialPicks);
   const toggle = (id: SpecialKindId) => {
     const next = picks.includes(id)
       ? picks.filter((p) => p !== id)
       : [...picks, id];
     setPicks(next);
-    try {
-      localStorage.setItem(SPECIAL_PICK_KEY, JSON.stringify(next));
-    } catch {}
+    saveSpecialPicks(next);
   };
   const kinds = [...SPECIAL_KINDS].sort(
     (a, b) => Number(picks.includes(b.id)) - Number(picks.includes(a.id)),
@@ -77,7 +65,10 @@ function Body({
     <>
       <p className="py-2 text-sm leading-relaxed">
         특별공급은 가점이 아니라 <b>자격</b>으로 따로 지원해요. 나에게 해당하는
-        유형을 누르면 위로 올려 보여 드려요.
+        유형을 누르면 위로 올려 보여 드려요.{" "}
+        <Link href="/special" className="whitespace-nowrap text-brand underline underline-offset-2">
+          내 유형 찾기 · 다른 공고 보기
+        </Link>
       </p>
       <table className="w-full text-[13px] tabular-nums">
         <thead>
