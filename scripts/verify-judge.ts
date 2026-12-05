@@ -3,7 +3,7 @@
  *
  * 실행:  npm run verify-judge
  *
- * 앱의 판정 기준(lib/judge.ts: 평균 이상 안정, 최저 이상 도전, 최저 미만 어려움)이 실제로 맞았는지 봅니다.
+ * 앱의 판정 기준(lib/judge.ts: 평균+STABLE_MARGIN 이상 안정, 최저 이상 도전, 최저 미만 어려움)이 실제로 맞았는지 봅니다.
  * 판정 로직과 비슷한 사례 고르기(lib/similar.ts)는 그대로 가져다 쓰고, 아무것도 바꾸지 않습니다.
  *
  * 방법
@@ -24,7 +24,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { loadEnv } from "./image-targets";
 import { fetchHistory } from "../lib/applyhome";
-import { judge, VERDICTS, type Verdict } from "../lib/judge";
+import { judge, STABLE_LABEL, STABLE_MARGIN, VERDICTS, type Verdict } from "../lib/judge";
 import { bandLabel, findSimilar, groupByType, SIMILAR_RULES, type BandId, type PastRow } from "../lib/similar";
 
 const OUT = path.join(process.cwd(), "docs", "judge-verification.md");
@@ -98,19 +98,19 @@ async function main() {
   const errAvg = targets.map((t) => t.stats.avg - t.row.avg!);
   const mean = (xs: number[]) => xs.reduce((a, b) => a + b, 0) / xs.length;
   const mae = (xs: number[]) => mean(xs.map(Math.abs));
-  const stableLineOk = targets.filter((t) => t.stats.avg >= t.row.min!).length; // 안정선에 딱 걸친 사람도 당첨권이었나
+  const stableLineOk = targets.filter((t) => Math.ceil(t.stats.avg + STABLE_MARGIN) >= t.row.min!).length; // 안정선에 딱 걸친 사람도 당첨권이었나
   const challengeLineOk = targets.filter((t) => t.stats.min >= t.row.min!).length; // 도전선에 딱 걸친 사람
   const within3 = targets.filter((t) => Math.abs(t.stats.min - t.row.min!) <= 3).length;
 
   // 3) 가장 크게 빗나간 사례 (안정선이 실제 최저보다 낮았던 = 안정이라 했는데 떨어졌을 곳)
   const misses = targets
-    .map((t) => ({ t, gap: t.row.min! - t.stats.avg }))
+    .map((t) => ({ t, gap: t.row.min! - (t.stats.avg + STABLE_MARGIN) }))
     .filter((x) => x.gap > 0)
     .sort((a, b) => b.gap - a.gap)
     .slice(0, 10);
 
   // 4) 안정 기준에 여유를 두면? (안정선 = 예측 평균 + k점, 도전선은 그대로 예측 최저)
-  //    앱 판정(lib/judge.ts)은 바꾸지 않고 여기서만 계산해 비교합니다. k=0이 지금 앱 기준.
+  //    여기서만 계산해 비교합니다. k=STABLE_MARGIN이 지금 앱 기준.
   const MARGINS = [0, 1, 2, 3, 4, 5, 6, 8];
   const variants = MARGINS.map((k) => {
     const t3 = emptyTally();
@@ -135,7 +135,7 @@ async function main() {
   const md = `# 판정 기준 검증 (과거 당첨가점으로 되돌려 보기)
 
 만든 날: ${today} · 데이터: 청약홈 분양정보·당첨가점 API (받은 시각 ${h.fetchedAt.slice(0, 16).replace("T", " ")} UTC)
-실행: \`npm run verify-judge\` (scripts/verify-judge.ts). 판정 로직(lib/judge.ts)과 사례 고르기(lib/similar.ts)는 앱과 똑같이 쓰고 바꾸지 않았습니다.
+실행: \`npm run verify-judge\` (scripts/verify-judge.ts). 판정 로직(lib/judge.ts, 지금 안정선 = ${STABLE_LABEL})과 사례 고르기(lib/similar.ts)를 앱과 똑같이 씁니다.
 
 ## 무엇을 했나
 
@@ -168,23 +168,23 @@ ${Object.keys(bySido)
 | 예측 평균 − 실제 평균 (평균 오차) | ${r1(mean(errAvg))}점 |
 | 예측 평균과 실제 평균의 차이 (절댓값 평균) | ${r1(mae(errAvg))}점 |
 | 예측 최저가 실제 최저와 ±3점 안 | ${pct(within3, targets.length)} |
-| 안정선(예측 평균)에 딱 걸친 점수가 실제 당첨권 | ${pct(stableLineOk, targets.length)} |
+| 안정선(예측 ${STABLE_LABEL})에 딱 걸친 점수가 실제 당첨권 | ${pct(stableLineOk, targets.length)} |
 | 도전선(예측 최저)에 딱 걸친 점수가 실제 당첨권 | ${pct(challengeLineOk, targets.length)} |
 
 ## 3. 크게 빗나간 사례 (안정이라 했는데 실제 최저가 더 높았던 곳, 상위 10)
 
-| 공고일 | 단지 · 주택형 | 지역 | 예측 평균(안정선) | 실제 최저 | 차이 |
+| 공고일 | 단지 · 주택형 | 지역 | 안정선(예측 ${STABLE_LABEL}) | 실제 최저 | 차이 |
 | --- | --- | --- | --- | --- | --- |
 ${misses
   .map(
     ({ t, gap }) =>
-      `| ${t.row.noticeDate} | ${t.row.name} ${t.row.houseTy.trim()} | ${t.row.sido} ${t.row.unit} | ${r1(t.stats.avg)} | ${t.row.min} | +${r1(gap)} |`,
+      `| ${t.row.noticeDate} | ${t.row.name} ${t.row.houseTy.trim()} | ${t.row.sido} ${t.row.unit} | ${r1(t.stats.avg + STABLE_MARGIN)} | ${t.row.min} | +${r1(gap)} |`,
   )
   .join("\n") || "| – | 없음 | | | | |"}
 
-## 4. 안정 기준에 여유를 두면 (비교용, 앱 판정은 그대로)
+## 4. 안정 기준에 여유를 두면 (이 비교로 앱 기준을 정함)
 
-안정선을 "비슷한 사례 평균 + k점"으로 올려 본 결과입니다. 도전선(비슷한 사례 최저)은 그대로 둡니다. k=0이 지금 앱 기준입니다.
+안정선을 "비슷한 사례 평균 + k점"으로 올려 본 결과입니다. 도전선(비슷한 사례 최저)은 그대로 둡니다. k=0은 예전 기준(평균 그대로), k=${STABLE_MARGIN}이 지금 앱 기준(${STABLE_LABEL})입니다.
 안정을 더 엄격하게 줄수록 안정 판정은 더 믿을 만해지지만, 안정으로 나오는 경우는 줄고 그만큼 도전으로 넘어갑니다.
 
 | 여유 k | 안정 당첨권 | 안정선에 딱 걸친 점수의 당첨권 | 도전 당첨권 | 어려움 당첨권 | 안정으로 나오는 비율 |
@@ -192,7 +192,7 @@ ${misses
 ${variants
   .map(
     ({ k, t3, edgeWin, stableShare }) =>
-      `| ${k === 0 ? "0 (지금)" : `+${k}점`} | ${pct(t3.안정.win, t3.안정.n)} | ${pct(edgeWin, targets.length)} | ${pct(t3.도전.win, t3.도전.n)} | ${pct(t3.어려움.win, t3.어려움.n)} | ${(stableShare * 100).toFixed(1)}% |`,
+      `| ${k === 0 ? "0 (예전)" : `+${k}점`}${k === STABLE_MARGIN && k > 0 ? " (지금)" : ""} | ${pct(t3.안정.win, t3.안정.n)} | ${pct(edgeWin, targets.length)} | ${pct(t3.도전.win, t3.도전.n)} | ${pct(t3.어려움.win, t3.어려움.n)} | ${(stableShare * 100).toFixed(1)}% |`,
   )
   .join("\n")}
 

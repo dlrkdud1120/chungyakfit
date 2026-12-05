@@ -13,7 +13,7 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import type { Complex, ComplexData, HouseType } from "@/lib/complexes";
-import { judge, VERDICT_ORDER, VERDICTS, type Judgement, type Verdict } from "@/lib/judge";
+import { judge, STABLE_MARGIN, VERDICT_ORDER, VERDICTS, type Judgement, type Verdict } from "@/lib/judge";
 import { parseMyScore, readMyScoreRaw, subscribeMyScore, type SavedFuture } from "@/lib/myScore";
 import { FUTURE_ASSUMPTIONS } from "@/lib/score";
 import { hasManyHard, lotteryRatio, percent, recommendLotteryTypes, type JudgedRow } from "@/lib/lottery";
@@ -380,7 +380,7 @@ export default function CompareList({
           <Fold label="판정 기준과 추첨제 안내 보기">
             {myScore !== null && <LotteryGuide rows={regionRows} />}
             <p className="mt-3 text-xs leading-relaxed text-muted">
-              {NOTE} 판정 기준: 안정 = 내 점수 ≥ 과거 평균, 도전 = 과거 최저 ≤ 내 점수 &lt; 평균, 어려움 = 내 점수 &lt; 과거 최저. 최저나
+              {NOTE} 판정 기준: 안정 = 내 점수 ≥ 과거 평균 + {STABLE_MARGIN}점, 도전 = 과거 최저 ≤ 내 점수 &lt; 평균 + {STABLE_MARGIN}점, 어려움 = 내 점수 &lt; 과거 최저. 최저나
               평균이 비어 있는 주택형은 &ldquo;데이터 없음&rdquo;으로 판정하지 않습니다. 당첨 가점 출처: 청약홈 &gt; 청약일정 및 통계 &gt;
               당첨가점.
             </p>
