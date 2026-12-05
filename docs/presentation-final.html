@@ -151,7 +151,7 @@
     <div><span class="k">2. 시스템 구조</span><span>화면 · 서버 · 데이터 연결</span></div>
     <div><span class="k">3. 제작 단계</span><span>준비물부터 배포 · 자동화까지 6단계</span></div>
     <div><span class="k">4. 시행착오</span><span>문제 3가지와 해결</span></div>
-    <div><span class="k">5. 판정 기준 검증</span><span>과거 당첨가점으로 판정 기준 확인</span></div>
+    <div><span class="k">5. 검증 · 개선</span><span>과거 당첨가점으로 판정 기준 확인, 중간보고 이후 특별공급 탭 추가</span></div>
     <div><span class="k">6. AI 활용 요령</span><span>효과 있던 방법 6가지</span></div>
   </div>
 </section>
@@ -474,7 +474,7 @@ npm run dev   # → http://localhost:3000</code></pre>
 
 <!-- 15. 판정 기준 검증 -->
 <section class="slide">
-  <div class="kicker">5. 판정 기준 검증</div>
+  <div class="kicker">5. 검증 · 개선</div>
   <h2>판정 기준 검증</h2>
   <div class="cols" style="grid-template-columns:0.9fr 1.1fr; gap:40px">
     <div>
@@ -499,6 +499,37 @@ npm run dev   # → http://localhost:3000</code></pre>
     </div>
   </div>
   <div class="note">한계: 가점제 · 해당지역만 봄 (추첨제 · 특별공급 제외), 최저점 동점은 추첨이라 떨어질 수도 있음 → 앱에서도 "참고용"으로 안내</div>
+</section>
+
+<!-- 15-1. 중간보고 이후 개선 (특별공급 탭) -->
+<section class="slide">
+  <div class="kicker">5. 검증 · 개선</div>
+  <h2>중간보고 이후 개선</h2>
+  <div class="cols" style="grid-template-columns:1fr 1fr; gap:44px">
+    <div>
+      <p class="lead">"처음 쓰는 사용자라면 <span class="hl">계속 쓸까?</span>"</p>
+      <div class="rows" style="margin-top:14px; font-size:18px">
+        <div style="grid-template-columns:120px 1fr"><span class="k">주 사용자</span><span>20~30대 → 가점이 낮을 수밖에 없음</span></div>
+        <div style="grid-template-columns:120px 1fr"><span class="k">기존 판정</span><span>일반공급 <b>가점제만</b> → 결과가 계속 <span class="tag hard">어려움</span></span></div>
+        <div style="grid-template-columns:120px 1fr"><span class="k">예상 반응</span><span>"이 앱 자꾸 나한테 안 된다고만 하네" → 떠남</span></div>
+        <div style="grid-template-columns:120px 1fr"><span class="k">실제 길</span><span>신혼부부 · 생애최초 · 신생아 같은 <b>특별공급</b>과 추첨제</span></div>
+      </div>
+    </div>
+    <div>
+      <p class="lead">그래서 <span class="hl">특별공급 탭</span>을 추가</p>
+      <ol class="flow" style="margin-top:14px">
+        <li>질문 몇 개로 <b>해당할 수 있는 유형</b> 고르기 (답은 저장 안 함)</li>
+        <li>접수 앞둔 공고 중 <b>내 유형에 배정된 세대</b>가 있는 곳만</li>
+        <li>같은 지역 · 면적대의 그 유형 <b>지난 2년 경쟁률</b>과 미달 횟수</li>
+      </ol>
+      <table style="margin-top:16px">
+        <tr><th>최근 2년 · 전용 60~85㎡</th><th class="n">서울 경쟁률</th><th class="n">경기 미달 / 전체</th></tr>
+        <tr><td>신혼부부</td><td class="n">12.4 : 1</td><td class="n"><b>337 / 494</b></td></tr>
+        <tr><td>생애최초</td><td class="n">13.8 : 1</td><td class="n"><b>278 / 470</b></td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="note">데이터: 청약홈 특별공급 신청현황 API (2026.12.05 기준, 주택형별 전체 접수 ÷ 배정 세대). 특별공급은 당첨 커트라인이 공개되지 않아 판정 대신 경쟁률만 보여 주고, 소득 · 자산 기준은 공고문 확인으로 안내</div>
 </section>
 
 <!-- 16. AI에게 일 시키는 요령 -->
