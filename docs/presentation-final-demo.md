@@ -2,7 +2,7 @@
 
 > 발표 자료 없이 https://chungyakfit.vercel.app 를 띄워 놓고 하나씩 눌러 보며 진행.
 > [ ] 안은 화면 동작, 시간은 누적. 말은 대본 그대로 외우기보다 **굵은 글씨 한 줄**만 기억해도 됨.
-> ② 제작 과정 설명은 `docs/presentation-final.html` (브라우저로 열고 ← → 키로 넘김).
+> ② 제작 과정 설명은 `docs/presentation-final.html` (브라우저로 열고 ← → 키로 넘김), 대본은 `docs/presentation-final-process.md`.
 
 ---
 
