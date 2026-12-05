@@ -384,6 +384,26 @@ npm run dev   # → http://localhost:3000</code></pre>
   </div>
 </section>
 
+<!-- 11-1. 휴대폰 설치 영상 -->
+<section class="slide">
+  <div class="kicker">3. 제작 단계 · 4단계</div>
+  <h2>휴대폰 설치 · 로그인</h2>
+  <div style="display:grid; grid-template-columns:1fr 250px; gap:56px; margin-right:90px; min-height:0; flex:1">
+    <div>
+      <p class="lead" style="margin-bottom:18px">앱스토어 없이, 배포 주소만 있으면 휴대폰 홈 화면에 앱처럼 깔 수 있습니다.</p>
+      <ol class="flow">
+        <li>받은 링크를 눌러 청약핏 열기</li>
+        <li>브라우저 메뉴 → 공유 → 더 보기 → <b>홈 화면에 추가</b></li>
+        <li>홈 화면에 생긴 청약핏 아이콘으로 실행</li>
+        <li>(선택) 카카오톡으로 로그인 → 다시 청약핏으로 돌아옴</li>
+      </ol>
+      <div class="note" style="margin-top:22px">아이콘 · 이름은 <code>app/manifest.ts</code> 한 파일로 정합니다. 로그인하지 않아도 모든 기본 기능이 됩니다.</div>
+    </div>
+    <video src="media/install.mp4" controls playsinline preload="metadata"
+      style="height:100%; max-height:520px; width:auto; justify-self:end; background:#000; border-radius:8px"></video>
+  </div>
+</section>
+
 <!-- 12. 5단계 안전하게 고치는 흐름 -->
 <section class="slide">
   <div class="kicker">3. 제작 단계 · 5단계</div>
@@ -520,6 +540,7 @@ npm run dev   # → http://localhost:3000</code></pre>
   function show(n) {
     i = Math.min(Math.max(n, 0), slides.length - 1);
     slides.forEach((el, k) => el.classList.toggle('on', k === i));
+    document.querySelectorAll('video').forEach((v) => { if (!slides[i].contains(v)) v.pause(); });
     document.getElementById('num').textContent = `${i + 1} / ${slides.length}`;
     document.getElementById('bar').style.width = `${((i + 1) / slides.length) * 100}%`;
     history.replaceState(null, '', `#${i + 1}`);
