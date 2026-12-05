@@ -4,7 +4,7 @@
  * 당첨 가능성 확인 화면 (앱의 핵심 기능) — 고르기 → 결과 두 화면
  *  1단계(/check): 단지와 주택형 고르기. 내 가점과 거주지는 저장값을 한 줄로 보여주고 "수정"을 눌러야 입력칸이 열림
  *  2단계(/check?…&view=result): 판정 요약, 점수 위치 막대, 경쟁률, 다음에 할 수 있는 것.
- *     숫자 행과 과거 사례 표는 "판정 근거 자세히 보기"로 접어 둠
+ *     숫자 행과 과거 사례 표는 "판정 근거 자세히 보기"로, 특별공급 유형별 경쟁률은 "특별공급 가능성 보기"로 접어 둠
  * 판정은 비슷한 과거 사례(/api/similar)와 lib/judge.ts를 그대로 씁니다.
  */
 
@@ -26,6 +26,8 @@ import { judge, STABLE_LABEL, STABLE_MARGIN, VERDICT_ORDER, type Verdict } from 
 import { parseMyHome, readMyHomeRaw, saveMyHome, subscribeMyHome } from "@/lib/myHome";
 import { parseMyScore, readMyScoreRaw, subscribeMyScore, type SavedFuture } from "@/lib/myScore";
 import SkeletonRows from "@/components/SkeletonRows";
+import SpecialSupplyFold from "@/components/SpecialSupplyFold";
+import type { SpecialSummary } from "@/lib/specialSupply";
 import {
   areaOf,
   bandLabel,
@@ -43,7 +45,7 @@ import {
 type Mode = "notice" | "manual";
 type Target = { sido: string; unit: string; band: BandId; exclude?: string; houseTy?: string; label: string };
 type SimilarResponse =
-  | { ok: true; result: SimilarResult; targetCmpet?: CmpetRow[] | null; fetchedAt: string; totalRows: number }
+  | { ok: true; result: SimilarResult; targetCmpet?: CmpetRow[] | null; special?: SpecialSummary | null; fetchedAt: string; totalRows: number }
   | { ok: false; reason: string };
 
 export default function CheckPossibility() {
@@ -147,6 +149,7 @@ export default function CheckPossibility() {
           ...(resideOverride ? { reside: resideOverride } : {}),
           ...(target.exclude ? { exclude: target.exclude } : {}),
           ...(target.exclude && target.houseTy ? { houseTy: target.houseTy } : {}),
+          special: "1",
         }).toString()
       : null;
   const [similar, setSimilar] = useState<{ key: string; data: SimilarResponse } | null>(null);
@@ -591,8 +594,11 @@ function Result({
         <NextSteps verdict={judgement.verdict} my={myScore} stats={stats} future={future} target={target} notice={notice} cases={result.cases} />
       )}
 
+      {/* 특별공급 유형별 배정·경쟁률 (참고 정보, 판정에는 쓰지 않음) */}
+      <SpecialSupplyFold summary={data.special} hasTarget={!!(target.exclude && target.houseTy)} fetchedAt={data.fetchedAt} />
+
       {/* 숫자 행 전체와 과거 사례 표는 접어 둠 */}
-      <Fold label="판정 근거 자세히 보기" className="mt-6">
+      <Fold label="판정 근거 자세히 보기" className="mt-0">
         {notice && (
           <div className="border-b border-line py-3">
             <ComplexThumb name={notice.name} address={notice.address} region={`${notice.region} ${notice.unit}`} size="lg" />
@@ -833,7 +839,14 @@ function NextSteps({
         {notice?.url ? <ExtLink href={notice.url}>청약홈 공고문 보기</ExtLink> : <InLink href="/notice">분양 공고 보기</InLink>}
       </>,
     );
-    // 2) 미래 점수로 언제 도전이 되는지
+    // 2) 특별공급 (가점과 별도로 자격으로 지원)
+    items.push(
+      <>
+        신혼부부 · 생애최초 · 신생아 같은 <b>특별공급</b> 자격이 되면 가점과 상관없이 따로 지원할 수 있어요. 아래 &lsquo;특별공급 가능성
+        보기&rsquo;에서 유형별 경쟁률을 확인하세요.
+      </>,
+    );
+    // 3) 미래 점수로 언제 도전이 되는지
     if (future && future.length > 0) {
       const better = future
         .map((f) => ({ f, j: judge(f.total, stats) }))

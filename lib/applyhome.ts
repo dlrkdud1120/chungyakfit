@@ -3,7 +3,7 @@
  *
  * 공공데이터포털 두 서비스를 씁니다. 같은 인증키(APPLYHOME_API_KEY)로 부르지만 활용신청은 각각 필요합니다.
  *   ApplyhomeInfoDetailSvc  분양정보 — 공고(getAPTLttotPblancDetail), 주택형별 공급(getAPTLttotPblancMdl)
- *   ApplyhomeInfoCmpetRtSvc 경쟁률   — 당첨가점(getAptLttotPblancScore)
+ *   ApplyhomeInfoCmpetRtSvc 경쟁률   — 당첨가점(getAptLttotPblancScore), 경쟁률(getAPTLttotPblancCmpet), 특별공급 신청현황(getAPTSpsplyReqstStus)
  * 당첨가점에는 지역이 없어서, 주택관리번호(HOUSE_MANAGE_NO)로 분양정보와 이어 붙여 지역·공고일을 알아냅니다.
  *
  * 이 파일은 app/api/ 아래 Route Handler(서버)에서만 불러야 합니다. 화면 컴포넌트에서는 타입만 가져다 씁니다.
@@ -12,6 +12,7 @@
 import type { Complex } from "./complexes";
 import { parseRate, pickCmpet, type CmpetRow } from "./competition";
 import { scheduleFromRaw, type NoticeSchedule } from "./calendar";
+import { parseSpecialRow, type SpecialRow } from "./specialSupply";
 import { readRegulations, REGULATIONS, type RegulationFlags } from "./eligibility-check";
 import { areaOf, bandOf, groupByType, pickRow, shortSido, shortType, unitFromAddress, type Home, type PastRow } from "./similar";
 
@@ -469,6 +470,37 @@ export async function fetchHistory(yearsBack: number): Promise<HistoryResult> {
 
 /** 경쟁률 묶음 열쇠: 주택관리번호|주택형 (두 API의 HOUSE_TY 표기가 같음) */
 export const cmpetKey = (no: string, houseTy: string) => `${no.trim()}|${houseTy.trim()}`;
+
+// ───────────────────────── 2-1. 특별공급 신청현황 ─────────────────────────
+
+let specialMemo: { at: number; map: Map<string, SpecialRow> } | null = null;
+
+/**
+ * 최근 N년 공고의 특별공급 유형별 배정 세대·접수 건수 (getAPTSpsplyReqstStus)
+ * "주택관리번호|주택형" → SpecialRow. 실패하면 null (가점 판정 화면은 그대로 보이게)
+ */
+export async function fetchSpecialSupply(yearsBack: number): Promise<Map<string, SpecialRow> | null> {
+  if (specialMemo && Date.now() - specialMemo.at < MEMO_MS) return specialMemo.map;
+  try {
+    const sinceYear = daysAgo(Math.ceil(yearsBack * 365.25) + 31).slice(0, 4);
+    const path = `${CMPET}/getAPTSpsplyReqstStus`;
+    const raw = await getAll(path, { "cond[HOUSE_MANAGE_NO::GTE]": `${sinceYear}000000` }, NOTICE_SETTINGS.historyCacheSec).catch((e) => {
+      if (e instanceof NoDataError) return getAll(path, {}, NOTICE_SETTINGS.historyCacheSec);
+      throw e;
+    });
+    if (raw.length === 0) return null; // 빈 응답은 기억해 두지 않음
+    const map = new Map<string, SpecialRow>();
+    for (const r of raw) {
+      const no = str(r.HOUSE_MANAGE_NO);
+      const ty = str(r.HOUSE_TY);
+      if (no && ty) map.set(cmpetKey(no, ty), parseSpecialRow(r));
+    }
+    specialMemo = { at: Date.now(), map };
+    return map;
+  } catch {
+    return null;
+  }
+}
 
 // ───────────────────────── 3. 단지 비교용 목록 ─────────────────────────
 

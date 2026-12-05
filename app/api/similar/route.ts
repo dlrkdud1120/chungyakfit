@@ -7,12 +7,14 @@
  *   reside(선택) : 거주 구분을 직접 고른 경우 (해당지역/기타경기/기타지역)
  *   exclude(선택) : 원하는 단지 자신의 주택관리번호 (이미 결과가 있어도 사례에서 뺌)
  *   houseTy(선택) : 원하는 단지의 주택형 (084.9800A). exclude와 함께 주면 그 주택형의 경쟁률(targetCmpet)도 돌려줌
+ *   special(선택) : 1이면 특별공급 유형별 배정 세대·경쟁률 요약(special)도 돌려줌 (lib/specialSupply.ts)
  * 내 가점은 서버로 보내지 않습니다. 판정은 화면에서 lib/judge.ts로 합니다.
  */
 
 import { connection } from "next/server";
-import { cmpetKey, fetchHistory } from "@/lib/applyhome";
+import { cmpetKey, fetchHistory, fetchSpecialSupply } from "@/lib/applyhome";
 import { findSimilar, shortSido, SIMILAR_RULES, type BandId, type Reside } from "@/lib/similar";
+import { summarizeSpecial, type SpecialSummary } from "@/lib/specialSupply";
 
 const BANDS = SIMILAR_RULES.bands.map((b) => b.id) as string[];
 const RESIDES: Reside[] = ["해당지역", "기타경기", "기타지역"];
@@ -47,8 +49,19 @@ export async function GET(req: Request) {
   const houseTy = q.get("houseTy");
   const targetCmpet = exclude && houseTy ? (history.cmpet[cmpetKey(exclude, houseTy)] ?? null) : null;
 
+  // 특별공급 유형별 배정·경쟁률 (special=1일 때만. 실패해도 가점 판정은 그대로)
+  let special: SpecialSummary | null = null;
+  if (q.get("special") === "1") {
+    const sp = await fetchSpecialSupply(SIMILAR_RULES.yearsBack);
+    if (sp) {
+      const targetRow = exclude && houseTy ? (sp.get(cmpetKey(exclude, houseTy)) ?? null) : null;
+      const cases = result.cases.map((c) => sp.get(cmpetKey(c.no, c.houseTy))).filter((r) => r !== undefined);
+      special = summarizeSpecial(targetRow, cases);
+    }
+  }
+
   return Response.json(
-    { ok: true, result, targetCmpet, fetchedAt: history.fetchedAt, totalRows: history.rows.length },
+    { ok: true, result, targetCmpet, special, fetchedAt: history.fetchedAt, totalRows: history.rows.length },
     { headers: { "Cache-Control": "s-maxage=3600, stale-while-revalidate=600" } },
   );
 }
