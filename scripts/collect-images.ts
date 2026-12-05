@@ -7,6 +7,7 @@
  *        npm run collect-images -- --new-only --nos=2026000560,…   (주간 자동화용) 이 공고 중 처음 보는 단지만
  *        npm run collect-images -- --scope=current   최근 분양 공고만 (기본은 무순위·지난 공고까지 모두)
  *        npm run collect-images -- --no-pdf          입주자모집공고 PDF는 건너뜀
+ *        npm run collect-images -- --failed-only     지금 이미지를 못 찾은(지도인) 단지만 다시 확인
  *
  * 하는 일
  *  1) 청약홈 분양정보에서 공고 목록과 홈페이지 주소를 받음 (.env.local의 APPLYHOME_API_KEY 사용)
@@ -14,7 +15,7 @@
  *     실제로 불러온 이미지(img 태그, CSS 배경, 네트워크로 받은 이미지)를 모음
  *  3) lib/image-pick.ts 기준으로 거름: 크기 → 복잡도(entropy) → 한 가지 색 비율 → 넓이가 가장 큰 것
  *  3-1) 홈페이지 주소가 LH·SH·GH 공용 사이트인 공공분양은 그 기관의 해당 공고 페이지에서 찾음 (lib/public-source.ts)
- *  2-1) 첫 화면에서 "조감도", "투시도", "단지정보", "단지배치", "단지안내", "location", "complex" 링크를 최대 3개까지 따라가 같은 방법으로 모음
+ *  2-1) 첫 화면에서 "사업개요"(먼저), "조감도", "투시도", "단지정보", "단지배치", "단지안내", "location", "complex" 링크를 최대 3개까지 따라가 같은 방법으로 모음
  *  4) 확신이 있는 단지만 data/auto-images.json에 { 단지명, 이미지 주소, 홈페이지 주소, 확인 날짜 }로 적음
  *     1단계 기준으로 못 찾으면 2단계(가로 600px, 비율 1.1~2.5)로 다시 고르고 review(확인 필요)로 표시
  *  5) 그래도 없으면 청약홈 공고에 첨부된 입주자모집공고 PDF 앞쪽 5쪽의 이미지를 같은 기준으로 골라
@@ -78,6 +79,7 @@ const ONLY = args.find((a) => a.startsWith("--only="))?.slice(7) ?? "";
 const NOS = new Set((args.find((a) => a.startsWith("--nos="))?.slice(6) ?? "").split(",").filter(Boolean));
 const NEW_ONLY = args.includes("--new-only");
 const NO_PDF = args.includes("--no-pdf");
+const FAILED_ONLY = args.includes("--failed-only");
 // 공고 번호를 주면 기본은 최근 분양 공고만 봄 (매일 자동화는 --scope=all을 같이 줘서 무순위까지)
 const SCOPE = args.find((a) => a.startsWith("--scope="))?.slice(8) ?? (NOS.size ? "current" : "all");
 const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Seoul" }).format(new Date());
@@ -148,12 +150,16 @@ const IN_PAGE = `(() => {
 type Dom = { title: string; urls: string[]; links: { href: string; text: string }[] };
 
 /** 안쪽 페이지로 따라갈 링크: 글자나 주소에 이 낱말이 들어간 같은 사이트 링크 */
-const INNER_WORDS = /조감도|투시도|단지\s*정보|단지\s*배치|단지\s*안내|location|complex/i;
+const INNER_WORDS = /사업\s*개요|overview|조감도|투시도|단지\s*정보|단지\s*배치|단지\s*안내|location|complex/i;
+// 분양 홈페이지는 대부분 "사업개요" 탭에 조감도가 있어서 이 링크를 먼저 따라감
+const FIRST_WORDS = /사업\s*개요|overview|조감도/i;
 
 function innerLinks(dom: Dom, home: URL, robots: string): string[] {
   const seen = new Set<string>([home.href.replace(/#.*$/, "")]);
   const out: string[] = [];
-  for (const { href, text } of dom.links) {
+  const hit = (l: { href: string; text: string }) => FIRST_WORDS.test(l.text) || FIRST_WORDS.test(l.href);
+  const ordered = [...dom.links.filter(hit), ...dom.links.filter((l) => !hit(l))];
+  for (const { href, text } of ordered) {
     let u: URL;
     try {
       u = new URL(href);
@@ -667,6 +673,7 @@ async function main() {
     if (ONLY && !t.name.includes(ONLY)) continue;
     if (NOS.size && !NOS.has(t.no)) continue;
     if (NEW_ONLY && (items.has(key) || skipped.has(key))) continue;
+    if (FAILED_ONLY && items.has(key)) continue;
     if (manualKeys.has(key) || overrides.has(key)) {
       untouched += 1; // 직접 넣은 조감도나 직접 지정이 먼저라 자동 이미지가 필요 없음
       continue;
@@ -674,7 +681,7 @@ async function main() {
     const agency = agencyOf(t.homepage);
     const skippedBefore = skipped.get(key);
     const skippedFresh = fresh(skippedBefore?.checkedAt) && (!agency || skippedBefore?.agency === agency.key);
-    if (!ALL && !ONLY && (fresh(items.get(key)?.checkedAt) || skippedFresh)) continue;
+    if (!ALL && !ONLY && !FAILED_ONLY && (fresh(items.get(key)?.checkedAt) || skippedFresh)) continue;
     if (agency) {
       publics.push({ name: t.name, agency });
       continue;
