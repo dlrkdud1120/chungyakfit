@@ -25,7 +25,8 @@ import { useMy } from "@/components/Providers";
 import { useNoticeVerdict, useNoticeVerdicts, VERDICT_COLOR } from "@/components/useNoticeVerdict";
 import type { Verdict } from "@/lib/judge";
 import { noticeCategory, noticeStatus, type Category, type Status } from "@/lib/map-items";
-import { shortSido } from "@/lib/similar";
+import { areaOf, shortSido, shortType } from "@/lib/similar";
+import { LOTTERY_RULE_SOURCE, lotteryRule, noHomeFirst, ruleText } from "@/lib/lotteryRule";
 import { scheduleEvents } from "@/lib/calendar";
 import { locationKey } from "@/lib/location";
 import { ddayText, md, nextEvent, todayKST } from "@/lib/mySchedule";
@@ -619,7 +620,50 @@ function NoticeDetail({ n, location }: { n: Notice; location: LocationBrief | un
           </tbody>
         </table>
       )}
+
+      <LotteryGuide n={n} />
     </div>
+  );
+}
+
+/** 가점제·추첨제 제도상 비율 (면적대별 한 줄씩). 실제 세대수는 공고문에 있음 */
+function LotteryGuide({ n }: { n: Notice }) {
+  const sido = shortSido(n.region);
+  // 같은 규칙이 나오는 면적대끼리 묶음 (60㎡ 이하 / 60~85㎡ / 85㎡ 초과)
+  const bands = new Map<string, { types: string[]; text: string }>();
+  for (const t of n.types) {
+    const r = lotteryRule({ supplyKind: n.supplyKind, regulations: n.regulations, sido, area: areaOf(t.type), remndr: n.remndr });
+    if (!r) continue;
+    const g = bands.get(r.basis) ?? { types: [], text: ruleText(r) };
+    g.types.push(shortType(t.type));
+    bands.set(r.basis, g);
+  }
+  if (bands.size === 0) return null;
+  const single = n.remndr || n.supplyKind.includes("국민");
+  return (
+    <>
+      <h3 className="mt-6 border-b-2 border-brand pb-2 text-sm font-semibold text-brand">가점제·추첨제 (제도상 비율)</h3>
+      <table className="w-full text-[13px]">
+        <tbody>
+          {[...bands.entries()].slice(0, single ? 1 : undefined).map(([basis, g]) => (
+            <tr key={basis} className="border-b border-line align-top">
+              {!single && (
+                <td className="w-[42%] py-1.5 pr-2 text-muted">
+                  {basis.split(" · ")[1]}
+                  <div className="text-xs">{g.types.join(", ")}</div>
+                </td>
+              )}
+              <td className="py-1.5">{g.text}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <ul className="mt-2 space-y-0.5 text-xs leading-relaxed text-muted">
+        {!single && <li>· 1순위에서 경쟁이 있을 때의 비율이에요. 실제 가점제·추첨제 세대수는 모집공고문에 있어요.</li>}
+        {!single && noHomeFirst(sido, n.regulations) && <li>· 추첨 물량의 75%는 무주택자에게 먼저 돌아가고, 나머지는 무주택자와 1주택자가 함께 추첨해요.</li>}
+        <li>· 근거: {LOTTERY_RULE_SOURCE}</li>
+      </ul>
+    </>
   );
 }
 

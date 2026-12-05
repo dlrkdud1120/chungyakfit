@@ -20,6 +20,7 @@ import { useMy } from "@/components/Providers";
 import { favoriteFromNotice } from "@/lib/meTypes";
 import ComplexThumb from "@/components/ComplexThumb";
 import LocationLive from "@/components/LocationLive";
+import { lotteryRule, ruleText, type LotteryRule } from "@/lib/lotteryRule";
 import { isShort, NO_CMPET, pickCmpet, rankText, rateShort, rateText, type CmpetRow } from "@/lib/competition";
 import { judge, VERDICT_ORDER, type Verdict } from "@/lib/judge";
 import { parseMyHome, readMyHomeRaw, saveMyHome, subscribeMyHome } from "@/lib/myHome";
@@ -809,13 +810,24 @@ function NextSteps({
 
   if (verdict === "어려움") {
     // 1) 같은 단지의 추첨제 물량
-    const bigTypes = notice?.types.filter((t) => (areaOf(t.type) ?? 0) > 85).map((t) => shortType(t.type)) ?? [];
+    // 제도상 비율(lib/lotteryRule.ts)로 이 주택형과, 같은 단지에서 추첨 비율이 가장 높은 주택형을 알려줌
+    const ruleOf = (houseTy: string) =>
+      notice ? lotteryRule({ supplyKind: notice.supplyKind, regulations: notice.regulations, sido: target.sido, area: areaOf(houseTy), remndr: notice.remndr }) : null;
+    const mine = target.houseTy ? ruleOf(target.houseTy) : null;
+    const best = (notice?.types ?? [])
+      .map((t) => ({ t, r: ruleOf(t.type) }))
+      .filter((x): x is { t: (typeof x)["t"]; r: Extract<LotteryRule, { kind: "ratio" }> } => x.r?.kind === "ratio")
+      .sort((a, b) => b.r.lottery - a.r.lottery)[0];
     items.push(
       <>
         가점만으로는 어려우니 <b>추첨제 물량</b>을 노려볼 수 있어요.{" "}
-        {bigTypes.length > 0
-          ? `이 단지의 전용 85㎡ 초과 주택형(${bigTypes.join(", ")})은 추첨제 비율이 높은 편이에요. `
-          : "주택형별 추첨제 세대수는 청약홈 데이터에 없어 공고문에서 확인해야 해요. "}
+        {mine && <>이 주택형은 제도상 {ruleText(mine)}{mine.kind === "ratio" ? "이에요" : ""}. </>}
+        {best && mine?.kind === "ratio" && best.r.lottery > mine.lottery && (
+          <>
+            같은 단지에서는 {shortType(best.t.type)}(추첨 {best.r.lottery}%)이 추첨 비율이 가장 높아요.{" "}
+          </>
+        )}
+        {!mine && "주택형별 추첨제 세대수는 청약홈 데이터에 없어 공고문에서 확인해야 해요. "}
         {notice?.url ? <ExtLink href={notice.url}>청약홈 공고문 보기</ExtLink> : <InLink href="/notice">분양 공고 보기</InLink>}
       </>,
     );
