@@ -73,6 +73,12 @@
   td { padding: 11px 12px 11px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
   td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
   tr.now td { background: #FFF6EA; }
+  table.cmp td, table.cmp th { font-size: 15.5px; line-height: 1.4; padding: 7px 10px 7px 0; }
+  table.cmp th.me { color: var(--brand); font-weight: 700; }
+  table.cmp td.me { color: var(--brand); background: var(--brand-soft); padding-left: 10px; }
+  table.cmp th.me { padding-left: 10px; }
+  table.cmp tr.key td { background: #FFF6EA; }
+  table.cmp tr.key td.me { background: #F6EBD6; }
   .rows > div { display: grid; grid-template-columns: 210px 1fr; gap: 20px; padding: 13px 0; border-bottom: 1px solid var(--line); }
   .rows > div:first-child { border-top: 1px solid var(--line); }
   .rows dt, .rows .k { font-weight: 600; color: var(--brand); font-size: 20px; }
@@ -180,12 +186,32 @@
   <div class="kicker">1. 무엇이 다른가</div>
   <h2>청약핏의 차별점 4가지</h2>
   <div class="rows">
-    <div><span class="k">① 보여주기 → 판정</span><span>당첨가점을 나열하는 데서 멈추지 않고, <b>내 점수로</b> 안정·도전·어려움을 판정하고 근거 사례를 함께 보여줌</span></div>
-    <div><span class="k">② 검증한 기준</span><span>판정 기준(안정선 = 과거 평균 + 3점)을 감으로 정하지 않고 <b>과거 867개 주택형으로 되돌려 보며</b> 정함 → 5장에서 설명</span></div>
-    <div><span class="k">③ 지어내지 않는 숫자</span><span>모든 숫자는 청약홈 공공데이터 그대로. 없으면 <b>"데이터 없음"</b>으로 표시하고 판정하지 않음</span></div>
-    <div><span class="k">④ 개인정보 최소</span><span>로그인 없이 모든 기능 동작. 생년월일·혼인신고일·가족 구성은 <b>저장하지 않음</b> (로그인해도 계산된 점수만)</span></div>
+    <div><span class="k">① 앞으로 넣을 단지 판정</span><span>지금 접수하는 <b>관심 단지</b>를 같은 지역·비슷한 면적대의 최근 사례로 안정·도전·어려움 판정. 다른 서비스는 대개 <b>이미 끝난 단지</b>의 당첨가점을 보여줌</span></div>
+    <div><span class="k">② 검증한 기준 공개</span><span>판정 기준(안정선 = 과거 평균 + 3점)을 <b>과거 867개 주택형으로 되돌려 보며</b> 정하고 결과를 공개 → 5장</span></div>
+    <div><span class="k">③ 시간이 지나면?</span><span>무주택기간·통장 기간이 늘어난 <b>1년·3년 뒤 점수</b>로 판정이 어떻게 바뀌는지까지</span></div>
+    <div><span class="k">④ 숫자 · 개인정보 원칙</span><span>숫자는 청약홈 공공데이터 그대로, 없으면 "데이터 없음". 생년월일·가족 구성은 <b>저장하지 않고</b> 로그인 없이 동작</span></div>
   </div>
-  <p class="small muted" style="margin-top:18px">그 밖에: 1년·3년 뒤 점수 · 부적격 위험 점검 · 지도 위 판정 색 · 입지 점수 자동 측정 · 매주 자동으로 만드는 청약 소식</p>
+  <p class="small muted" style="margin-top:18px">반대로 가점 계산 · 경쟁률 · 당첨가점 조회 · 자격 진단은 다른 서비스에도 있음 → 다음 장 비교표</p>
+</section>
+
+<!-- 4-2. 다른 서비스와 비교 -->
+<section class="slide" style="padding-top:48px">
+  <div class="kicker">1. 다른 청약 서비스와 비교</div>
+  <h2 style="margin-bottom:14px">무엇이 같고 무엇이 다른가</h2>
+  <table class="cmp">
+    <tr><th style="width:24%">기능</th><th class="me">청약핏</th><th>청약홈 (공식)</th><th>직방 · 호갱노노 분양 메뉴</th><th>아파트스쿱 (웹)</th></tr>
+    <tr><td>가점 계산</td><td class="me">○ 1·3년 뒤 점수까지</td><td>○ 청약가점계산기</td><td>△ 추가 계획 발표 (2025.8)</td><td>○</td></tr>
+    <tr><td>공고 · 일정 · 경쟁률</td><td class="me">○</td><td>○ 캘린더 · 경쟁률</td><td>○ 무순위 전용 목록</td><td>○ 경쟁률 히스토리</td></tr>
+    <tr><td>과거 당첨가점 보기</td><td class="me">○</td><td>○</td><td>○ 호갱노노 분양결과</td><td>○</td></tr>
+    <tr><td>내 가점으로 판단</td><td class="me">○ 안정 · 도전 · 어려움</td><td>–</td><td>–</td><td>○ 당첨 가능했던 과거 단지 · 확률 %</td></tr>
+    <tr class="key"><td><b>지금 공고 난 관심 단지 판정</b></td><td class="me"><b>○ 비슷한 과거 사례로</b></td><td>–</td><td>–</td><td>–</td></tr>
+    <tr class="key"><td><b>판정 기준 검증 결과 공개</b></td><td class="me"><b>○ 867개 주택형</b></td><td>–</td><td>–</td><td>– "참고 지표"로 안내</td></tr>
+    <tr><td>지도</td><td class="me">○ 점 색 = 내 판정</td><td>–</td><td>○ 주변 교통 · 편의시설</td><td>–</td></tr>
+    <tr><td>자격 · 부적격 점검</td><td class="me">○ 부적격 위험 점검</td><td>○ 청약자격진단 (공식)</td><td>–</td><td>–</td></tr>
+    <tr><td>시세 · 실거래</td><td class="me">– 없음</td><td>–</td><td>○ 강점</td><td>○ 실거래 분석</td></tr>
+    <tr><td>청약 신청</td><td class="me">– 청약홈에서</td><td>○ 유일한 신청 창구</td><td>→ 청약홈 연결</td><td>–</td></tr>
+  </table>
+  <p class="small muted" style="margin-top:10px">○ 있음 · △ 계획만 확인 · – 확인한 화면 · 공개 자료에서 찾지 못함. 2026.12.05 각 서비스 공식 페이지 · 보도자료로 확인 (앱 안 기능은 바뀔 수 있음)</p>
 </section>
 
 <!-- 5. 숫자로 보는 제작 -->
