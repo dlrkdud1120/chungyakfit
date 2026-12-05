@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>청약핏 제작 과정 — 따라 만들 수 있게</title>
+<title>청약핏 제작 과정</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -136,8 +136,8 @@
 <!-- 1. 표지 -->
 <section class="slide">
   <div style="margin-top:110px">
-    <div class="kicker">부동산프롭테크 기말 프로젝트 · 제작 과정</div>
-    <h1>청약핏은 이렇게 만들었습니다<br><span style="color:var(--accent-dark)">— 여러분도 따라 만들 수 있게</span></h1>
+    <div class="kicker">부동산프롭테크 기말 프로젝트</div>
+    <h1>청약핏 제작 과정</h1>
     <p class="lead" style="margin-top:28px">AI 코딩 도구 + 공공데이터 API + 무료 배포로,<br>코딩을 전공하지 않아도 실제로 돌아가는 서비스를 만드는 방법</p>
   </div>
   <div class="note">chungyakfit.vercel.app · 2026.11.10 첫 커밋 → 12.05 · ← → 키로 넘김</div>
@@ -145,21 +145,21 @@
 
 <!-- 2. 오늘 순서 -->
 <section class="slide">
-  <h2>오늘 이야기할 순서</h2>
+  <h2>목차</h2>
   <div class="rows">
-    <div><span class="k">1. 왜 · 무엇이 다른가</span><span>청약핏이 기존 방법과 다른 점 4가지</span></div>
-    <div><span class="k">2. 전체 구조</span><span>화면 · 서버 · 데이터가 어떻게 이어지나</span></div>
-    <div><span class="k">3. 따라 하기 6단계</span><span>준비물부터 배포 · 자동화까지, 제가 실제로 한 순서 그대로</span></div>
-    <div><span class="k">4. 시행착오</span><span>막혔던 곳 3가지와 푼 방법</span></div>
-    <div><span class="k">5. 판정 기준 검증</span><span>"안정"이 정말 믿을 만한지 과거 데이터로 확인</span></div>
-    <div><span class="k">6. AI에게 일 시키는 요령</span><span>해 보니 효과 있던 6가지</span></div>
+    <div><span class="k">1. 배경 · 차별성</span><span>개발 배경, 차별성, 타 서비스 비교, 제작 규모</span></div>
+    <div><span class="k">2. 시스템 구조</span><span>화면 · 서버 · 데이터 연결</span></div>
+    <div><span class="k">3. 제작 단계</span><span>준비물부터 배포 · 자동화까지 6단계</span></div>
+    <div><span class="k">4. 시행착오</span><span>문제 3가지와 해결</span></div>
+    <div><span class="k">5. 판정 기준 검증</span><span>과거 당첨가점으로 판정 기준 확인</span></div>
+    <div><span class="k">6. AI 활용 요령</span><span>효과 있던 방법 6가지</span></div>
   </div>
 </section>
 
 <!-- 3. 문제 -->
 <section class="slide">
-  <div class="kicker">1. 왜 만들었나</div>
-  <h2>가점은 계산했는데, "그래서 이 단지 되나요?"</h2>
+  <div class="kicker">1. 배경 · 차별성</div>
+  <h2>개발 배경</h2>
   <div class="cols">
     <div>
       <p class="lead">청약을 준비하면 보통 이렇게 합니다.</p>
@@ -183,8 +183,8 @@
 
 <!-- 4. 차별성 -->
 <section class="slide">
-  <div class="kicker">1. 무엇이 다른가</div>
-  <h2>청약핏의 차별점 4가지</h2>
+  <div class="kicker">1. 배경 · 차별성</div>
+  <h2>차별성</h2>
   <div class="rows">
     <div><span class="k">① 앞으로 넣을 단지 판정</span><span>지금 접수하는 <b>관심 단지</b>를 같은 지역·비슷한 면적대의 최근 사례로 안정·도전·어려움 판정. 다른 서비스는 대개 <b>이미 끝난 단지</b>의 당첨가점을 보여줌</span></div>
     <div><span class="k">② 검증한 기준 공개</span><span>판정 기준(안정선 = 과거 평균 + 3점)을 <b>과거 867개 주택형으로 되돌려 보며</b> 정하고 결과를 공개 → 5장</span></div>
@@ -196,8 +196,8 @@
 
 <!-- 4-2. 다른 서비스와 비교 -->
 <section class="slide" style="padding-top:48px">
-  <div class="kicker">1. 다른 청약 서비스와 비교</div>
-  <h2 style="margin-bottom:14px">무엇이 같고 무엇이 다른가</h2>
+  <div class="kicker">1. 배경 · 차별성</div>
+  <h2 style="margin-bottom:14px">타 서비스 비교</h2>
   <table class="cmp">
     <tr><th style="width:24%">기능</th><th class="me">청약핏</th><th>청약홈 (공식)</th><th>직방 · 호갱노노 분양 메뉴</th><th>아파트스쿱 (웹)</th></tr>
     <tr><td>가점 계산</td><td class="me">○ 1·3년 뒤 점수까지</td><td>○ 청약가점계산기</td><td>△ 추가 계획 발표 (2025.8)</td><td>○</td></tr>
@@ -216,8 +216,8 @@
 
 <!-- 5. 숫자로 보는 제작 -->
 <section class="slide">
-  <div class="kicker">1. 얼마나 걸렸나</div>
-  <h2>숫자로 본 제작 과정</h2>
+  <div class="kicker">1. 배경 · 차별성</div>
+  <h2>제작 규모</h2>
   <table>
     <tr><th>항목</th><th class="n">값</th><th>설명</th></tr>
     <tr><td>기간</td><td class="n">26일</td><td>2026.11.10 첫 커밋 → 12.05 (첫날 하루에 1~6단계 뼈대 완성)</td></tr>
@@ -231,8 +231,8 @@
 
 <!-- 6. 전체 구조 -->
 <section class="slide">
-  <div class="kicker">2. 전체 구조</div>
-  <h2>화면 · 서버 · 데이터는 이렇게 이어집니다</h2>
+  <div class="kicker">2. 시스템 구조</div>
+  <h2>시스템 구조</h2>
   <div class="arch">
     <div class="box">
       <h4>브라우저 (사용자)</h4>
@@ -258,8 +258,8 @@
 
 <!-- 7. 준비물 -->
 <section class="slide">
-  <div class="kicker">3. 따라 하기 · 0단계</div>
-  <h2>준비물 — 계정 6개와 프로그램 2개</h2>
+  <div class="kicker">3. 제작 단계 · 0단계</div>
+  <h2>준비물</h2>
   <div class="cols">
     <div>
       <p class="hl" style="margin-bottom:6px">계정</p>
@@ -289,8 +289,8 @@ npm run dev   # → http://localhost:3000</code></pre>
 
 <!-- 8. 1단계 규칙 파일 -->
 <section class="slide">
-  <div class="kicker">3. 따라 하기 · 1단계</div>
-  <h2>코드보다 먼저 "규칙 파일"을 씁니다 (CLAUDE.md)</h2>
+  <div class="kicker">3. 제작 단계 · 1단계</div>
+  <h2>규칙 파일 작성 (CLAUDE.md)</h2>
   <div class="cols" style="grid-template-columns:1.1fr 1fr">
     <div>
       <p class="small muted" style="margin-bottom:6px">청약핏 CLAUDE.md 중 일부 (실제 파일)</p>
@@ -322,8 +322,8 @@ npm run dev   # → http://localhost:3000</code></pre>
 
 <!-- 9. 2단계 쪼개서 요청 -->
 <section class="slide">
-  <div class="kicker">3. 따라 하기 · 2단계</div>
-  <h2>기능을 작게 쪼개서, 한 번에 하나씩 시킵니다</h2>
+  <div class="kicker">3. 제작 단계 · 2단계</div>
+  <h2>기능 단위 개발</h2>
   <div class="cols">
     <div>
       <p class="small muted" style="margin-bottom:6px">첫날(11/10) 실제 커밋 순서</p>
@@ -348,8 +348,8 @@ npm run dev   # → http://localhost:3000</code></pre>
 
 <!-- 10. 3단계 공공데이터 -->
 <section class="slide">
-  <div class="kicker">3. 따라 하기 · 3단계</div>
-  <h2>공공데이터 API 붙이기 — 키는 서버에, 응답은 먼저 눈으로</h2>
+  <div class="kicker">3. 제작 단계 · 3단계</div>
+  <h2>공공데이터 API 연동</h2>
   <ol class="flow">
     <li><b>활용신청</b> → 마이페이지에서 인증키 확인 (분양정보 · 경쟁률/당첨가점, 같은 키 사용)</li>
     <li>키를 프로젝트의 <code>.env.local</code>에 저장 — <b>GitHub에 올라가지 않는 파일</b>
@@ -363,8 +363,8 @@ npm run dev   # → http://localhost:3000</code></pre>
 
 <!-- 11. 4단계 배포 -->
 <section class="slide">
-  <div class="kicker">3. 따라 하기 · 4단계</div>
-  <h2>배포 — GitHub에 올리면 Vercel이 알아서</h2>
+  <div class="kicker">3. 제작 단계 · 4단계</div>
+  <h2>배포</h2>
   <div class="cols">
     <ol class="flow">
       <li>GitHub에 저장소 만들고 <code>git push</code></li>
@@ -386,8 +386,8 @@ npm run dev   # → http://localhost:3000</code></pre>
 
 <!-- 12. 5단계 안전하게 고치는 흐름 -->
 <section class="slide">
-  <div class="kicker">3. 따라 하기 · 5단계</div>
-  <h2>배포한 뒤에는 "브랜치 → 미리보기 → 병합"으로 안전하게</h2>
+  <div class="kicker">3. 제작 단계 · 5단계</div>
+  <h2>수정 · 배포 흐름</h2>
   <div class="arch" style="grid-template-columns:1fr 46px 1fr 46px 1fr 46px 1fr">
     <div class="box"><h4>① 브랜치</h4><p><code>feature/judge-margin</code>처럼 기능마다 새 가지에서 작업</p></div>
     <div class="arrow">→</div>
@@ -405,8 +405,8 @@ npm run dev   # → http://localhost:3000</code></pre>
 
 <!-- 13. 6단계 자동화 -->
 <section class="slide">
-  <div class="kicker">3. 따라 하기 · 6단계</div>
-  <h2>반복 작업은 GitHub Actions에 맡깁니다</h2>
+  <div class="kicker">3. 제작 단계 · 6단계</div>
+  <h2>자동화 (GitHub Actions)</h2>
   <table>
     <tr><th>자동 작업</th><th>언제</th><th>하는 일</th><th>결과</th></tr>
     <tr><td><b>주간 청약 소식</b></td><td>매주 월 06:00</td><td>청약홈에서 이번 주 공고를 모아 홈 팝업 카드 데이터 생성</td><td>PR</td></tr>
@@ -430,7 +430,7 @@ npm run dev   # → http://localhost:3000</code></pre>
 <!-- 14. 시행착오 -->
 <section class="slide">
   <div class="kicker">4. 시행착오</div>
-  <h2>막혔던 곳 3가지와 푼 방법</h2>
+  <h2>시행착오와 해결</h2>
   <table>
     <tr><th style="width:23%">문제</th><th style="width:40%">원인</th><th>해결</th></tr>
     <tr>
@@ -455,7 +455,7 @@ npm run dev   # → http://localhost:3000</code></pre>
 <!-- 15. 판정 기준 검증 -->
 <section class="slide">
   <div class="kicker">5. 판정 기준 검증</div>
-  <h2>"안정"이 정말 믿을 만한가? — 과거로 되돌려 확인</h2>
+  <h2>판정 기준 검증</h2>
   <div class="cols" style="grid-template-columns:0.9fr 1.1fr; gap:40px">
     <div>
       <ol class="flow">
@@ -483,8 +483,8 @@ npm run dev   # → http://localhost:3000</code></pre>
 
 <!-- 16. AI에게 일 시키는 요령 -->
 <section class="slide">
-  <div class="kicker">6. 따라 할 때 가장 중요한 것</div>
-  <h2>AI에게 일 시키는 요령 6가지</h2>
+  <div class="kicker">6. AI 활용 요령</div>
+  <h2>AI 활용 요령</h2>
   <div class="rows">
     <div><span class="k">1. 규칙 파일 먼저</span><span>지켜야 할 원칙(숫자 지어내지 않기, 키는 서버에)을 CLAUDE.md에 적어 두기</span></div>
     <div><span class="k">2. 한 번에 하나</span><span>"앱 만들어줘"가 아니라 "가점 계산기부터". 끝나면 확인하고 다음 기능</span></div>
@@ -498,9 +498,9 @@ npm run dev   # → http://localhost:3000</code></pre>
 <!-- 17. 마무리 -->
 <section class="slide">
   <div style="margin-top:120px">
-    <div class="kicker">정리</div>
-    <h1>필요한 건 코딩 실력보다<br><span style="color:var(--accent-dark)">"무엇이 맞는지 아는 것"</span></h1>
-    <p class="lead" style="margin-top:28px">공공데이터 + AI 코딩 도구 + 무료 배포로, 여러분의 부동산 아이디어도<br>한 달 안에 실제로 돌아가는 서비스가 될 수 있습니다.</p>
+    <div class="kicker">마무리</div>
+    <h1>정리</h1>
+    <p class="lead" style="margin-top:28px">필요한 건 코딩 실력보다 무엇이 맞는지 아는 것.<br>공공데이터 + AI 코딩 도구 + 무료 배포로 부동산 아이디어를 한 달 안에 서비스로 만들 수 있습니다.</p>
   </div>
   <div class="note">직접 써 보기: <b style="color:var(--brand)">chungyakfit.vercel.app</b> · 질문 받겠습니다</div>
 </section>
