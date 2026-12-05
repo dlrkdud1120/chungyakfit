@@ -9,6 +9,8 @@ const nextConfig: NextConfig = {
     return [
       { source: "/notices", destination: "/notice", permanent: false },
       { source: "/possibility", destination: "/check", permanent: false },
+      // 기말 발표 자료 (public/presentation/index.html)
+      { source: "/presentation", destination: "/presentation/index.html", permanent: false },
     ];
   },
   partialPrefetching: true,

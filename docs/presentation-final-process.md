@@ -1,6 +1,8 @@
 # 청약핏 기말 발표 ② 제작 과정 설명 (발표 대본)
 
-> 자료: `docs/presentation-final.html` (브라우저로 열고 ← → 키로 넘김, F 전체화면). `docs/media` 폴더가 같은 곳에 있어야 13장 영상이 나옴.
+> 공유 링크 — 발표 자료: https://chungyakfit.vercel.app/presentation · 시연 대본: https://github.com/dlrkdud1120/chungyakfit/blob/main/docs/presentation-final-demo.md · 제작 과정 대본: https://github.com/dlrkdud1120/chungyakfit/blob/main/docs/presentation-final-process.md
+
+> 자료: https://chungyakfit.vercel.app/presentation (← → 키로 넘김, F 전체화면). 원본 파일은 `public/presentation/index.html`, 13장 영상은 같은 폴더의 `media/install.mp4`.
 > 목표 시간 약 9분. [ ] 안은 화면 동작, 괄호 시간은 그 장에 쓸 시간. **굵은 글씨 한 줄**만 기억해도 됨.
 > 기능 시연(①, `docs/presentation-final-demo.md`) 바로 뒤에 이어서 합니다.
 
@@ -158,6 +160,6 @@ AI에게는 '새 브랜치에서 작업하고 끝나면 푸시해 줘, 병합은
 
 | 할 일 | 이유 |
 |---|---|
-| `presentation-final.html`과 `media` 폴더를 같은 위치에 두고 13장 영상 재생 확인 | 파일만 옮기면 영상이 안 나옴 |
+| 발표 자료 주소에서 13장 영상 재생 확인 (파일로 내려받아 열 때는 `index.html`과 `media` 폴더를 같은 위치에) | 파일만 옮기면 영상이 안 나옴 |
 | 18장 수치와 그날 특별공급 탭의 '유형별 경쟁률' 비교 | 수치는 2026.12.05 기준이라 조금 달라질 수 있음 |
 | 브라우저 전체 화면(F) 한 번 눌러 보기 | 강의실 화면 비율에 맞게 자동으로 커짐 |
