@@ -452,9 +452,9 @@ npm run dev   # → http://localhost:3000</code></pre>
   <table>
     <tr><th style="width:23%">문제</th><th style="width:40%">원인</th><th>해결</th></tr>
     <tr>
-      <td><b>공고가 갑자기 0건</b><br><span class="small muted">11/20, 12/01</span></td>
-      <td>공공 API가 가끔 빈 목록을 주는데, 그걸 그대로 캐시에 저장 → 1시간(당첨가점은 하루) 동안 "0건", 판정이 전부 사라짐</td>
-      <td>빈 응답은 저장하지 않고 다음 요청 때 다시 받기</td>
+      <td><b>고칠 때마다 압축 파일 · 검은 창</b><br><span class="small muted">개발 초반 (배포 전)</span></td>
+      <td>채팅형 Claude로 만들며 GitHub · Vercel을 연결하지 않음 → 코드를 압축 파일로 저장하고, 검은 창(터미널)에 <code>npm run dev</code>를 쳐서 localhost로 확인하는 일을 매번 반복</td>
+      <td>Claude Code에서 GitHub · Vercel 연결 → 말하면 자동으로 푸시 · 배포, 브랜치마다 미리보기 주소. <b>처음부터 연결했으면 초반이 훨씬 수월했음</b></td>
     </tr>
     <tr>
       <td><b>미리보기에서만 API 실패</b><br><span class="small muted">11/24</span></td>
@@ -467,7 +467,7 @@ npm run dev   # → http://localhost:3000</code></pre>
       <td>실제 브라우저로 열어 이미지 수집 → 크기·비율·색 기준으로 고르기 → robots.txt 지키기 → "사업개요" 탭 먼저 → 그래도 없으면 직접 받은 이미지 · 카카오 지도</td>
     </tr>
   </table>
-  <div class="note">교훈: 실제 데이터는 늘 예상과 다르게 옵니다. "안 될 때 무엇을 보여줄지"를 처음부터 정해 두세요.</div>
+  <div class="note">교훈: GitHub · Vercel 연결은 기능보다 먼저, 처음부터 해 두세요. 그리고 실제 데이터는 늘 예상과 다르게 오니 "안 될 때 무엇을 보여줄지"를 정해 두세요.</div>
 </section>
 
 <!-- 15. 판정 기준 검증 -->
