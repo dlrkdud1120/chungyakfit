@@ -9,6 +9,7 @@
 import { useEffect, useState, useSyncExternalStore } from "react";
 import type { Notice } from "@/lib/applyhome";
 import { judge, type Verdict } from "@/lib/judge";
+import { isPublicSupply } from "@/lib/lotteryRule";
 import { favoriteFromNotice } from "@/lib/meTypes";
 import { parseMyHome, readMyHomeRaw, subscribeMyHome } from "@/lib/myHome";
 import { parseMyScore, readMyScoreRaw, subscribeMyScore } from "@/lib/myScore";
@@ -44,7 +45,7 @@ export function useNoticeVerdict(n: Notice, enabled: boolean): NoticeVerdict {
   const fav = favoriteFromNotice(n);
   const area = fav.houseTy ? areaOf(fav.houseTy) : null;
   const qs =
-    score !== null && home.sido && area !== null && fav.sido && fav.unit
+    score !== null && home.sido && area !== null && fav.sido && fav.unit && !isPublicSupply(n.supplyKind)
       ? new URLSearchParams({ sido: fav.sido, unit: fav.unit, band: bandOf(area), homeSido: home.sido, homeUnit: home.unit, exclude: n.houseManageNo }).toString()
       : null;
 
@@ -59,6 +60,7 @@ export function useNoticeVerdict(n: Notice, enabled: boolean): NoticeVerdict {
   }, [qs, enabled]);
 
   if (n.kind !== "APT" || area === null) return { status: "none", text: "판정 대상 아님" };
+  if (isPublicSupply(n.supplyKind)) return { status: "none", text: "공공분양(가점제 아님)" };
   if (score === null) return { status: "none", text: "점수 필요" };
   if (!home.sido) return { status: "none", text: "거주지 필요" };
   if (!qs || !got || got.qs !== qs) return { status: "loading" };
@@ -110,7 +112,7 @@ export function useNoticeVerdicts(notices: Notice[], enabled: boolean): Verdicts
 
 /** 한 건짜리와 같은 /api/similar 조건 (판정할 수 없는 공고는 null) */
 function queryFor(n: Notice, home: { sido: string; unit: string }): string | null {
-  if (n.kind !== "APT" || !home.sido) return null;
+  if (n.kind !== "APT" || isPublicSupply(n.supplyKind) || !home.sido) return null;
   const fav = favoriteFromNotice(n);
   const area = fav.houseTy ? areaOf(fav.houseTy) : null;
   if (area === null || !fav.sido || !fav.unit) return null;

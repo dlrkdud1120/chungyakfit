@@ -15,6 +15,7 @@ import type { Complex } from "./complexes";
 import { growthStage } from "./growth";
 import type { Verdict } from "./judge";
 import { lotteryRatio, percent } from "./lottery";
+import { isPublicSupply } from "./lotteryRule";
 import { favoriteFromNotice, type Favorite } from "./meTypes";
 import type { MyHome } from "./myHome";
 import type { SavedScore } from "./myScore";
@@ -174,10 +175,10 @@ export function noticesReceivingThisWeek(notices: Notice[], today: string): Noti
 
 /**
  * 판정에 쓰는 /api/similar 주소 조건 (분양 공고 목록의 판정과 같은 조건)
- * 판정할 수 없는 공고(APT가 아님, 주택형 없음, 거주지 없음)는 null
+ * 판정할 수 없는 공고(APT가 아님, 공공분양, 주택형 없음, 거주지 없음)는 null
  */
 export function similarQuery(n: Notice, home: MyHome): string | null {
-  if (n.kind !== "APT" || !home.sido) return null;
+  if (n.kind !== "APT" || isPublicSupply(n.supplyKind) || !home.sido) return null;
   const fav = favoriteFromNotice(n);
   const area = fav.houseTy ? areaOf(fav.houseTy) : null;
   if (area === null || !fav.sido || !fav.unit) return null;

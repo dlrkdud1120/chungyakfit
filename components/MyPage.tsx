@@ -19,6 +19,7 @@ import { useMy } from "@/components/Providers";
 import { downloadIcsMany, scheduleEvents } from "@/lib/calendar";
 import { growthStage } from "@/lib/growth";
 import { judge, type Verdict } from "@/lib/judge";
+import { isPublicSupply } from "@/lib/lotteryRule";
 import type { Favorite, MeData, ScoreRecord } from "@/lib/meTypes";
 import { parseMyHome, readMyHomeRaw, subscribeMyHome, type MyHome } from "@/lib/myHome";
 import { addDays, ddayText, md, nextEvent, todayKST, type Upcoming } from "@/lib/mySchedule";
@@ -254,7 +255,16 @@ function useVerdicts(favorites: Favorite[], score: number | null, home: MyHome):
         ? { verdict: j.verdict, basis: `${shortType(f.houseTy)} 비슷한 사례 ${res.result.cases.length}건 기준` }
         : { verdict: null, basis: "비슷한 과거 사례가 부족해요" };
     };
-    Promise.all(favorites.map(async (f) => [f.no, await one(f)] as const)).then((list) => {
+    // 관심 공고 중 공공분양(국민주택)은 가점제가 아니라 판정하지 않음 (지금 공고 목록에서 확인)
+    const publicNos: Promise<Set<string>> = favorites.length
+      ? fetch("/api/notices")
+          .then((r) => r.json() as Promise<{ notices?: { houseManageNo: string; supplyKind: string }[] }>)
+          .then((j) => new Set((j.notices ?? []).filter((n) => isPublicSupply(n.supplyKind)).map((n) => n.houseManageNo)))
+          .catch(() => new Set<string>())
+      : Promise.resolve(new Set<string>());
+    const judgeOne = async (f: Favorite): Promise<Judged> =>
+      (await publicNos).has(f.no) ? { verdict: null, basis: "공공분양은 가점제가 아니라 판정하지 않아요" } : one(f);
+    Promise.all(favorites.map(async (f) => [f.no, await judgeOne(f)] as const)).then((list) => {
       if (alive) setDone({ key, map: Object.fromEntries(list) });
     });
     return () => {
