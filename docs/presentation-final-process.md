@@ -1,6 +1,6 @@
 # 청약핏 기말 발표 ② 제작 과정 설명 (발표 대본)
 
-> 공유 링크 — 발표 자료: https://chungyakfit.vercel.app/presentation · 시연 대본: https://github.com/dlrkdud1120/chungyakfit/blob/main/docs/presentation-final-demo.md · 제작 과정 대본: https://github.com/dlrkdud1120/chungyakfit/blob/main/docs/presentation-final-process.md
+> 공유 링크 — 발표 자료: https://chungyakfit.vercel.app/presentation · 시연 대본: https://chungyakfit.vercel.app/presentation/demo.html · 제작 과정 대본: https://chungyakfit.vercel.app/presentation/process.html
 
 > 자료: https://chungyakfit.vercel.app/presentation (← → 키로 넘김, F 전체화면). 원본 파일은 `public/presentation/index.html`, 13장 영상은 같은 폴더의 `media/install.mp4`.
 > 목표 시간 약 9분. [ ] 안은 화면 동작, 괄호 시간은 그 장에 쓸 시간. **굵은 글씨 한 줄**만 기억해도 됨.
