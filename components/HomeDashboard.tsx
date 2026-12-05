@@ -18,6 +18,7 @@ import { judge, VERDICT_ORDER, type Verdict } from "@/lib/judge";
 import { parseMyScore, readMyScoreRaw, subscribeMyScore } from "@/lib/myScore";
 import { useComplexes } from "@/lib/useComplexes";
 import SkeletonRows from "@/components/SkeletonRows";
+import ComplexThumb from "@/components/ComplexThumb";
 import CoupangBanner from "@/components/CoupangBanner";
 
 const TOP_N = 3; // 노려볼 단지·분양공고를 몇 개까지 보여줄지
@@ -116,11 +117,16 @@ function Targets({ hasScore, rows }: { hasScore: boolean; rows: Row[] }) {
             {picks.map((r) => (
               <tr key={`${r.complex.id}-${r.type.type}`} className="border-b border-line">
                 <td className="py-2.5 pr-2">
-                  <Link href={`/compare?${new URLSearchParams({ id: r.complex.id, t: r.type.type })}`} className="hover:underline">
-                    <span className="font-medium">{r.complex.name}</span> <span className="text-muted">{r.type.type}</span>
-                  </Link>
-                  <div className="text-xs text-muted">
-                    {r.complex.sido} {r.complex.sigungu}
+                  <div className="flex items-center gap-3">
+                    <ComplexThumb name={r.complex.name} address={r.complex.address} region={`${r.complex.sido} ${r.complex.sigungu}`} />
+                    <div className="min-w-0">
+                      <Link href={`/compare?${new URLSearchParams({ id: r.complex.id, t: r.type.type })}`} className="hover:underline">
+                        <span className="font-medium">{r.complex.name}</span> <span className="text-muted">{r.type.type}</span>
+                      </Link>
+                      <div className="text-xs text-muted">
+                        {r.complex.sido} {r.complex.sigungu}
+                      </div>
+                    </div>
                   </div>
                 </td>
                 <td className="py-2.5 text-right tabular-nums">{r.type.avg !== null ? `${fmt(r.type.avg)}점` : "–"}</td>
@@ -192,7 +198,7 @@ function UpcomingNotices() {
     <Section title="다가오는 분양공고" href="/notice">
       {/* 로그인한 사용자: 내 관심 공고의 다음 일정 한 줄 */}
       <MyNextEvent />
-      {state.status === "loading" && <SkeletonRows label="청약홈에서 공고를 불러오는 중" rows={3} thumb={false} />}
+      {state.status === "loading" && <SkeletonRows label="청약홈에서 공고를 불러오는 중" rows={3} />}
       {state.status === "fail" && <Empty>공고를 불러오지 못했습니다. ({state.reason})</Empty>}
       {state.status === "ok" &&
         (state.list.length === 0 ? (
@@ -209,11 +215,16 @@ function UpcomingNotices() {
               {state.list.map((n) => (
                 <tr key={n.houseManageNo || n.name} className="border-b border-line">
                   <td className="py-2.5 pr-2">
-                    <Link href={`/notice?no=${encodeURIComponent(n.houseManageNo)}`} className="font-medium hover:underline">
-                      {n.name}
-                    </Link>
-                    <div className="text-xs text-muted">
-                      {n.region} {n.unit}
+                    <div className="flex items-center gap-3">
+                      <ComplexThumb name={n.name} address={n.address} region={`${n.region} ${n.unit}`} />
+                      <div className="min-w-0">
+                        <Link href={`/notice?no=${encodeURIComponent(n.houseManageNo)}`} className="font-medium hover:underline">
+                          {n.name}
+                        </Link>
+                        <div className="text-xs text-muted">
+                          {n.region} {n.unit}
+                        </div>
+                      </div>
                     </div>
                   </td>
                   <td className="py-2.5 text-right whitespace-nowrap tabular-nums">

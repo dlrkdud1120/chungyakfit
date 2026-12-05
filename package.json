@@ -10,7 +10,8 @@
     "collect-images": "tsx scripts/collect-images.ts",
     "daily-images": "tsx scripts/daily-images.ts",
     "missing-images": "tsx scripts/missing-images.ts",
-    "add-images": "tsx scripts/add-images.ts"
+    "add-images": "tsx scripts/add-images.ts",
+    "verify-judge": "tsx scripts/verify-judge.ts"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.119.0",
