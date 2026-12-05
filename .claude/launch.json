@@ -10,7 +10,7 @@
     {
       "name": "docs",
       "runtimeExecutable": "node",
-      "runtimeArgs": ["-e", "require('http').createServer((q,r)=>{const p=require('path').join('docs',decodeURIComponent(q.url.split('?')[0])==='/'?'presentation-final.html':decodeURIComponent(q.url.split('?')[0]));require('fs').readFile(p,(e,d)=>{if(e){r.writeHead(404);return r.end()}r.writeHead(200,{'Content-Type':p.endsWith('.html')?'text/html; charset=utf-8':p.endsWith('.mp4')?'video/mp4':'text/plain; charset=utf-8'});r.end(d)})}).listen(4173)"],
+      "runtimeArgs": ["-e", "require('http').createServer((q,r)=>{const p=require('path').join('public/presentation',decodeURIComponent(q.url.split('?')[0])==='/'?'index.html':decodeURIComponent(q.url.split('?')[0]));require('fs').readFile(p,(e,d)=>{if(e){r.writeHead(404);return r.end()}r.writeHead(200,{'Content-Type':p.endsWith('.html')?'text/html; charset=utf-8':p.endsWith('.mp4')?'video/mp4':'text/plain; charset=utf-8'});r.end(d)})}).listen(4173)"],
       "port": 4173
     }
   ]
