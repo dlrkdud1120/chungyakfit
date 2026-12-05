@@ -22,7 +22,7 @@ import ComplexThumb from "@/components/ComplexThumb";
 import LocationLive from "@/components/LocationLive";
 import { lotteryRule, ruleText, type LotteryRule } from "@/lib/lotteryRule";
 import { isShort, NO_CMPET, pickCmpet, rankText, rateShort, rateText, type CmpetRow } from "@/lib/competition";
-import { judge, VERDICT_ORDER, type Verdict } from "@/lib/judge";
+import { judge, STABLE_LABEL, STABLE_MARGIN, VERDICT_ORDER, type Verdict } from "@/lib/judge";
 import { parseMyHome, readMyHomeRaw, saveMyHome, subscribeMyHome } from "@/lib/myHome";
 import { parseMyScore, readMyScoreRaw, subscribeMyScore, type SavedFuture } from "@/lib/myScore";
 import SkeletonRows from "@/components/SkeletonRows";
@@ -435,9 +435,10 @@ const TONE: Record<Verdict, { line: string; text: string }> = {
 /** 판정을 한 문장으로 풀기 (판정 자체는 lib/judge.ts가 정함) */
 function verdictSentence(verdict: Verdict, my: number, s: Stats): string {
   if (verdict === "어려움") return `비슷한 사례의 최저 당첨 가점보다 ${fmt(round1(s.min - my))}점 낮아요`;
-  if (verdict === "도전") return `최저 당첨 가점은 넘지만 평균보다 ${fmt(round1(s.avg - my))}점 낮아요`;
-  const diff = round1(my - s.avg);
-  return diff === 0 ? "비슷한 사례 평균과 같아요" : `비슷한 사례 평균보다 ${fmt(diff)}점 높아요`;
+  const line = s.avg + STABLE_MARGIN; // 안정선 (lib/judge.ts)
+  if (verdict === "도전") return `최저 당첨 가점은 넘지만 안정선(${STABLE_LABEL})보다 ${fmt(round1(line - my))}점 낮아요`;
+  const diff = round1(my - line);
+  return diff === 0 ? `안정선(${STABLE_LABEL})과 같아요` : `안정선(${STABLE_LABEL})보다 ${fmt(diff)}점 높아요`;
 }
 
 function Result({
@@ -684,7 +685,7 @@ function Result({
           <li>· 경쟁률은 1순위 내 거주 구분 기준(없으면 1순위 해당지역)이고, 판정에는 쓰지 않는 참고 정보예요. – 는 경쟁률 정보 없음.</li>
           <li>· 해당지역 범위와 우선공급 비율은 공고마다 다릅니다. 정확한 구분은 입주자모집공고에서 확인하세요.</li>
           <li>· 출처: 한국부동산원 청약홈 당첨가점·경쟁률·분양정보 API ({dot(data.fetchedAt.slice(0, 10))} 기준).</li>
-          <li>· 판정 방식(안정·도전·어려움)은 단지 비교와 같습니다. 평균·최저는 위 숫자의 중간값을 씁니다.</li>
+          <li>· 판정 방식(안정·도전·어려움)은 단지 비교와 같습니다. 평균·최저는 위 숫자의 중간값을 쓰고, 안정선은 평균에 {STABLE_MARGIN}점을 더한 값이에요 (과거 당첨가점으로 검증해 정함).</li>
           <li>· 과거 결과는 다음 분양을 보장하지 않습니다. 분양가, 입지, 공급 물량, 규제가 달라지면 커트라인도 달라집니다.</li>
         </ul>
       </Fold>
@@ -692,43 +693,44 @@ function Result({
   );
 }
 
-/** 0점부터 사례 최고 당첨 가점보다 조금 높은 곳까지, 최저 미만(회색)·최저~평균(주황)·평균 이상(초록) */
+/** 0점부터 사례 최고 당첨 가점보다 조금 높은 곳까지, 최저 미만(회색)·최저~안정선(주황)·안정선 이상(초록). 안정선 = 평균 + STABLE_MARGIN */
 function PositionBar({ my, stats }: { my: number; stats: Stats }) {
   const hi = Math.ceil((Math.max(stats.max, my) + 3) / 5) * 5;
   const pos = (n: number) => Math.min(Math.max(n / hi, 0), 1) * 100;
   const pMin = pos(stats.min);
-  const pAvg = pos(stats.avg);
+  const stable = stats.avg + STABLE_MARGIN;
+  const pAvg = pos(stable);
   const pMy = pos(my);
   // 최저·평균 눈금이 가까우면 글자를 두 줄로 나눠 겹치지 않게
   const twoRows = pAvg - pMin < 22;
   // 다음 기준선까지 남은 점수 (표시용 뺄셈만, 판정은 judge.ts 결과 그대로)
-  const gap = my < stats.min ? { to: stats.min, name: "최저" } : my < stats.avg ? { to: stats.avg, name: "평균" } : null;
-  const gapText = gap ? `${gap.name}까지 ${fmt(round1(gap.to - my))}점` : `평균보다 ${fmt(round1(my - stats.avg))}점 위`;
+  const gap = my < stats.min ? { to: stats.min, name: "최저" } : my < stable ? { to: stable, name: "안정선" } : null;
+  const gapText = gap ? `${gap.name}까지 ${fmt(round1(gap.to - my))}점` : `안정선보다 ${fmt(round1(my - stable))}점 위`;
 
   return (
     <div
       className="mt-4 mb-2"
       role="img"
-      aria-label={`최저 ${fmt(stats.min)}점, 평균 ${fmt(stats.avg)}점, 내 점수 ${fmt(my)}점, ${gapText}`}
+      aria-label={`최저 ${fmt(stats.min)}점, 안정선(${STABLE_LABEL}) ${fmt(stable)}점, 내 점수 ${fmt(my)}점, ${gapText}`}
     >
       <div className={`relative text-[11px] text-muted tabular-nums ${twoRows ? "h-8" : "h-4"}`}>
         <TickLabel pos={pMin} side="end" top={0}>
           최저 {fmt(stats.min)}
         </TickLabel>
         <TickLabel pos={pAvg} side="start" top={twoRows ? 16 : 0}>
-          평균 {fmt(stats.avg)}
+          안정선 {fmt(stable)}
         </TickLabel>
       </div>
       <div className="relative h-1.5">
         <span className="absolute bottom-0 h-1.5 w-px bg-muted" style={{ left: `${pMin}%` }} />
         <span className="absolute bottom-0 h-1.5 w-px bg-muted" style={{ left: `${pAvg}%` }} />
       </div>
-      {/* 배경 구간(최저 미만·최저~평균·평균 이상)은 옅게, 그 위에 내 점수 막대를 0점부터 겹쳐 그림 */}
+      {/* 배경 구간(최저 미만·최저~안정선·안정선 이상)은 옅게, 그 위에 내 점수 막대를 0점부터 겹쳐 그림 */}
       <div className="relative h-3 overflow-hidden rounded-sm bg-line">
         <div className="absolute inset-y-0 bg-accent/45" style={{ left: `${pMin}%`, width: `${pAvg - pMin}%` }} />
         <div className="absolute inset-y-0 right-0 bg-ok/45" style={{ left: `${pAvg}%` }} />
         <div className="bar-grow absolute inset-y-[3px] left-0 rounded-[1px] bg-ink" style={{ width: `${pMy}%` }} />
-        {/* 다음 기준까지 모자란 만큼 (어려움 → 최저, 도전 → 평균). 넘었으면 표시 안 함 */}
+        {/* 다음 기준까지 모자란 만큼 (어려움 → 최저, 도전 → 안정선). 넘었으면 표시 안 함 */}
         {gap && (
           <div
             className="absolute inset-y-[3px] border-y border-r border-dashed border-ink/60"
@@ -861,8 +863,8 @@ function NextSteps({
   }
 
   if (verdict === "도전") {
-    // 같은 비교 기준의 과거 사례 중 내 점수가 평균 이상(=안정)인 곳
-    const safe = cases.filter((c) => c.avg !== null && my >= c.avg).slice(0, 3);
+    // 같은 비교 기준의 과거 사례 중 내 점수가 안정선(평균 + STABLE_MARGIN) 이상(=안정)인 곳
+    const safe = cases.filter((c) => c.avg !== null && my >= c.avg + STABLE_MARGIN).slice(0, 3);
     const compareHref = `/compare?${new URLSearchParams({ sido: target.sido, verdict: "안정" })}`;
     items.push(
       safe.length > 0 ? (

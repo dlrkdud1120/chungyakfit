@@ -2,9 +2,11 @@
  * 당첨 가능성 판정 규칙
  *
  * 판정 기준을 바꾸고 싶으면 이 파일만 고치면 됩니다.
- *   안정: 내 점수 ≥ 과거 평균
- *   도전: 과거 최저 ≤ 내 점수 < 과거 평균
+ *   안정: 내 점수 ≥ 과거 평균 + 3점 (안정선)
+ *   도전: 과거 최저 ≤ 내 점수 < 안정선
  *   어려움: 내 점수 < 과거 최저
+ * 안정선 여유 3점은 과거 당첨가점 되돌려 보기(docs/judge-verification.md 4번)로 정했습니다.
+ * 평균 그대로일 때 안정선에 딱 걸친 점수의 당첨권 비율이 68%였고, +3점이면 76%가 됩니다.
  * 기준값(최저·평균)이 하나라도 비어 있으면 "데이터 없음"으로 판정에서 뺍니다.
  */
 
@@ -18,7 +20,19 @@ export const THRESHOLDS = {
   challenge: "min", // 이 값 이상이면 도전
 } as const satisfies Record<string, keyof ScoreStats>;
 
+/** 안정선 = THRESHOLDS.stable 값 + 이 점수 (0이면 예전처럼 평균 그대로) */
+export const STABLE_MARGIN = 3;
+
 const LABEL: Record<keyof ScoreStats, string> = { min: "최저", avg: "평균", max: "최고" };
+
+/** 화면에 쓰는 안정선 이름: "평균+3점" */
+export const STABLE_LABEL = `${LABEL[THRESHOLDS.stable]}${STABLE_MARGIN ? `+${STABLE_MARGIN}점` : ""}`;
+
+/** 안정선 점수 (기준값이 없으면 null) */
+export function stableLineOf(stats: ScoreStats): number | null {
+  const v = stats[THRESHOLDS.stable];
+  return v === null ? null : v + STABLE_MARGIN;
+}
 
 export const VERDICTS: Verdict[] = ["안정", "도전", "어려움"];
 
@@ -29,11 +43,11 @@ export type Judgement = { verdict: Verdict; reason: string };
 
 /** 판정에 필요한 값이 없으면 null (= 데이터 없음) */
 export function judge(myScore: number, stats: ScoreStats): Judgement | null {
-  const stableLine = stats[THRESHOLDS.stable];
+  const stableLine = stableLineOf(stats);
   const challengeLine = stats[THRESHOLDS.challenge];
   if (stableLine === null || challengeLine === null) return null;
 
-  const s = LABEL[THRESHOLDS.stable];
+  const s = `안정선(${STABLE_LABEL})`;
   const c = LABEL[THRESHOLDS.challenge];
 
   if (myScore >= stableLine) {
