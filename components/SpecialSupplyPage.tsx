@@ -352,7 +352,7 @@ function NoticeRows({ list, picks, table, statsFailed }: { list: Notice[]; picks
         {rows.map(({ n, lines }) => {
           const sp = n.schedule.special!;
           const dday = Math.round((Date.parse(sp.start) - Date.parse(today)) / 86400000);
-          const href = `/check?${new URLSearchParams({ no: n.houseManageNo, type: lines[0].houseTy, view: "result" })}`;
+          const href = `/check?${new URLSearchParams({ no: n.houseManageNo, type: lines[0].houseTy, view: "result", from: "special" })}`;
           return (
             <li key={n.houseManageNo} className="border-b border-line py-3">
               <div className="flex items-start justify-between gap-3">
