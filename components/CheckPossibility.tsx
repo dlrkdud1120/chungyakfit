@@ -138,14 +138,14 @@ export default function CheckPossibility() {
   const reside = resideOverride ?? autoReside;
 
   // ── 3. 비슷한 사례 불러오기 (조건이 바뀔 때마다)
-  const query =
-    target && home.sido
-      ? new URLSearchParams({
+  // 거주지가 없어도 특별공급 정보는 볼 수 있게 단지 지역으로 대신 물어봄 (가점 판정은 거주지가 있어야 보여줌)
+  const query = target
+    ? new URLSearchParams({
           sido: target.sido,
           unit: target.unit,
           band: target.band,
-          homeSido: home.sido,
-          homeUnit: home.unit,
+          homeSido: home.sido || target.sido,
+          homeUnit: home.sido ? home.unit : target.unit,
           ...(resideOverride ? { reside: resideOverride } : {}),
           ...(target.exclude ? { exclude: target.exclude } : {}),
           ...(target.exclude && target.houseTy ? { houseTy: target.houseTy } : {}),
@@ -211,6 +211,7 @@ export default function CheckPossibility() {
           notice={mode === "notice" ? notice : null}
           selectedType={selectedType?.type ?? null}
           back={back}
+          fromSpecial={params.get("from") === "special"}
         />
       </div>
     );
@@ -455,6 +456,7 @@ function Result({
   notice,
   selectedType,
   back,
+  fromSpecial,
 }: {
   myScore: number | null;
   future: SavedFuture[] | null;
@@ -466,6 +468,7 @@ function Result({
   notice: Notice | null;
   selectedType: string | null;
   back: React.ReactNode; // "다른 단지 보기" 버튼
+  fromSpecial: boolean; // 특별공급 탭에서 들어온 경우 특별공급 접기를 펼친 채로 보여줌
 }) {
   // 맨 위: 고른 단지 이름과 "다른 단지 보기"
   const head = (basis?: string) => (
@@ -483,18 +486,44 @@ function Result({
       <Empty>{text}</Empty>
     </div>
   );
-  if (myScore === null) {
-    return note(
-      <>
-        먼저 내 가점이 필요해요.{" "}
-        <Link href="/score" className="text-brand underline">
-          가점 계산하기 →
-        </Link>
-      </>,
+  if (!target) return null;
+  // 가점이나 거주지가 없으면 일반공급 판정 대신 안내 한 줄 + 특별공급 정보만 (특별공급은 가점과 상관없음)
+  if (myScore === null || !hasHome) {
+    return (
+      <div>
+        {head()}
+        {notice && (
+          <div className="mt-3">
+            <ComplexThumb name={notice.name} address={notice.address} region={`${notice.region} ${notice.unit}`} size="wide" />
+          </div>
+        )}
+        <p className="mt-4 border-l-4 border-line py-1 pl-3 text-sm text-muted">
+          {myScore === null ? (
+            <>
+              일반공급 가점제 판정은 내 가점이 있어야 볼 수 있어요.{" "}
+              <Link href="/score" className="text-brand underline">
+                가점 계산하기 →
+              </Link>
+            </>
+          ) : (
+            "거주지 시·도를 고르면 일반공급 가점제 판정도 볼 수 있어요. 해당지역·기타지역에 따라 비교할 당첨 가점이 달라집니다."
+          )}
+        </p>
+        {waiting ? (
+          <Empty>청약홈에서 특별공급 신청현황을 찾는 중… (처음엔 몇 초 걸릴 수 있어요)</Empty>
+        ) : data && !data.ok ? (
+          <Empty>{`특별공급 정보를 불러오지 못했습니다. (${data.reason})`}</Empty>
+        ) : data ? (
+          <SpecialSupplyFold
+            summary={data.special}
+            hasTarget={!!(target.exclude && target.houseTy)}
+            fetchedAt={data.fetchedAt}
+            defaultOpen
+          />
+        ) : null}
+      </div>
     );
   }
-  if (!hasHome) return note("거주지 시·도를 골라 주세요. 해당지역·기타지역에 따라 비교할 당첨 가점이 달라집니다.");
-  if (!target) return null;
   if (waiting) return note("청약홈 과거 당첨 가점에서 비슷한 사례를 찾는 중… (처음엔 몇 초 걸릴 수 있어요)");
   if (!data) return null;
   if (!data.ok) return note(`과거 당첨 가점을 불러오지 못했습니다. (${data.reason})`);
@@ -595,7 +624,12 @@ function Result({
       )}
 
       {/* 특별공급 유형별 배정·경쟁률 (참고 정보, 판정에는 쓰지 않음) */}
-      <SpecialSupplyFold summary={data.special} hasTarget={!!(target.exclude && target.houseTy)} fetchedAt={data.fetchedAt} />
+      <SpecialSupplyFold
+        summary={data.special}
+        hasTarget={!!(target.exclude && target.houseTy)}
+        fetchedAt={data.fetchedAt}
+        defaultOpen={fromSpecial}
+      />
 
       {/* 숫자 행 전체와 과거 사례 표는 접어 둠 */}
       <Fold label="판정 근거 자세히 보기" className="mt-0">

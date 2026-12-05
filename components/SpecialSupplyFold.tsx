@@ -23,11 +23,12 @@ type Props = {
   summary: SpecialSummary | null | undefined;
   hasTarget: boolean; // 분양공고의 주택형을 고른 경우 (이 주택형 배정 세대를 보여줄 수 있음)
   fetchedAt: string;
+  defaultOpen?: boolean; // 처음부터 펼침 (특별공급 탭에서 들어왔거나 가점이 없을 때)
 };
 
 export default function SpecialSupplyFold(props: Props) {
   return (
-    <Fold label="특별공급 가능성 보기" className="mt-6">
+    <Fold label="특별공급 가능성 보기" className="mt-6" defaultOpen={props.defaultOpen}>
       {props.summary ? (
         <Body {...props} summary={props.summary} />
       ) : (
@@ -157,7 +158,7 @@ function Body({
           보수적으로 계산했어요.
         </li>
         <li>
-          · 비슷한 단지 = 위 가점 판정에 쓴 과거 사례와 같은 단지·주택형,
+          · 비슷한 단지 = 같은 지역·같은 면적대의 최근 과거 단지·주택형(가점 판정과 같은 사례),
           경쟁률은 그 중간값. 미달이면 자격만 맞으면 당첨될 수 있었다는
           뜻이에요.
         </li>
