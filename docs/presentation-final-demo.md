@@ -1,8 +1,10 @@
 # 청약핏 기말 발표 ① 기능 설명 5분 (시연 대본)
 
+> 공유 링크 — 발표 자료: https://chungyakfit.vercel.app/presentation · 시연 대본: https://github.com/dlrkdud1120/chungyakfit/blob/main/docs/presentation-final-demo.md · 제작 과정 대본: https://github.com/dlrkdud1120/chungyakfit/blob/main/docs/presentation-final-process.md
+
 > 발표 자료 없이 https://chungyakfit.vercel.app 를 띄워 놓고 하나씩 눌러 보며 진행.
 > [ ] 안은 화면 동작, 시간은 누적. 말은 대본 그대로 외우기보다 **굵은 글씨 한 줄**만 기억해도 됨.
-> ② 제작 과정 설명은 `docs/presentation-final.html` (브라우저로 열고 ← → 키로 넘김), 대본은 `docs/presentation-final-process.md`.
+> ② 제작 과정 설명은 `public/presentation/index.html` (https://chungyakfit.vercel.app/presentation 에서 열고 ← → 키로 넘김), 대본은 `docs/presentation-final-process.md`.
 
 ---
 
