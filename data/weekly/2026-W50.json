@@ -1,0 +1,4235 @@
+{
+  "_설명": "scripts/weekly-data.ts(GitHub Actions)가 매주 만드는 파일입니다. 직접 고치지 마세요. 홈 '이번 주 청약 소식' 팝업이 이 파일을 먼저 읽습니다.",
+  "week": "2026-W50",
+  "start": "2026-12-07",
+  "end": "2026-12-13",
+  "generatedAt": "2026-12-07T02:14:45.371Z",
+  "tipIndex": 0,
+  "notices": [
+    {
+      "houseManageNo": "2026000612",
+      "name": "용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)",
+      "region": "경기",
+      "unit": "용인시",
+      "address": "경기도 용인시 처인구 원삼면 용인 반도체 클러스터 일반산업단지 D1-2BL",
+      "kind": "APT",
+      "supplyKind": "민영",
+      "noticeDate": "2026-11-27",
+      "receiptStart": "2026-12-07",
+      "receiptEnd": "2026-12-10",
+      "winnerDate": "2026-12-16",
+      "overheated": false,
+      "schedule": {
+        "special": {
+          "start": "2026-12-07",
+          "end": "2026-12-08"
+        },
+        "rank1": {
+          "start": "2026-12-09",
+          "end": "2026-12-09"
+        },
+        "rank1Areas": [
+          "해당지역 12.9",
+          "기타지역 12.9"
+        ],
+        "rank2": {
+          "start": "2026-12-10",
+          "end": "2026-12-10"
+        },
+        "rank2Areas": [
+          "해당지역 12.10",
+          "기타지역 12.10"
+        ],
+        "winner": "2026-12-16",
+        "contract": "2026-12-28"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": true,
+        "정비사업": false,
+        "공공주택지구": false,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://용인동일하이빌파크밸리2단지.com",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000612&pblancNo=2026000612",
+      "builder": "(주)동일토건",
+      "developer": "(주)디케이이엔씨",
+      "types": [
+        {
+          "type": "059.9390A",
+          "supply": 36,
+          "special": 214,
+          "topAmount": 44300,
+          "specialKinds": {
+            "newborn": 25,
+            "newlywed": 38,
+            "first": 43,
+            "multichild": 25,
+            "parents": 8,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.8977B",
+          "supply": 16,
+          "special": 103,
+          "topAmount": 43200,
+          "specialKinds": {
+            "newborn": 12,
+            "newlywed": 18,
+            "first": 21,
+            "multichild": 12,
+            "parents": 4,
+            "youth": 0
+          }
+        },
+        {
+          "type": "071.8211B",
+          "supply": 14,
+          "special": 102,
+          "topAmount": 49500,
+          "specialKinds": {
+            "newborn": 12,
+            "newlywed": 18,
+            "first": 20,
+            "multichild": 12,
+            "parents": 4,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.7577A",
+          "supply": 23,
+          "special": 153,
+          "topAmount": 56800,
+          "specialKinds": {
+            "newborn": 18,
+            "newlywed": 27,
+            "first": 30,
+            "multichild": 18,
+            "parents": 6,
+            "youth": 0
+          }
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000611",
+      "name": "병점복합타운 주복1블록 공공분양",
+      "region": "경기",
+      "unit": "화성시",
+      "address": "경기도 화성시 병점구 병점동, 진안동 일원 병점복합타운 내 주복1블록",
+      "kind": "APT",
+      "supplyKind": "국민",
+      "noticeDate": "2026-11-26",
+      "receiptStart": "2026-12-07",
+      "receiptEnd": "2026-12-10",
+      "winnerDate": "2026-12-23",
+      "overheated": false,
+      "schedule": {
+        "special": null,
+        "rank1": {
+          "start": "2026-12-07",
+          "end": "2026-12-08"
+        },
+        "rank1Areas": [
+          "해당지역 12.7~12.8",
+          "기타지역 12.7~12.8"
+        ],
+        "rank2": {
+          "start": "2026-12-09",
+          "end": "2026-12-10"
+        },
+        "rank2Areas": [
+          "해당지역 12.9~12.10",
+          "기타지역 12.9~12.10"
+        ],
+        "winner": "2026-12-23",
+        "contract": "2027-03-09"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": true,
+        "정비사업": false,
+        "공공주택지구": false,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://apply.lh.or.kr",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611",
+      "builder": "(주)태왕이앤씨,우경건설(주), 토브디엔씨(주)",
+      "developer": "한국토지주택공사 경기남부지역본부",
+      "types": [
+        {
+          "type": "061.9800A",
+          "supply": 10,
+          "special": 26,
+          "topAmount": 50089,
+          "specialKinds": {
+            "newborn": 7,
+            "newlywed": 3,
+            "first": 6,
+            "multichild": 3,
+            "parents": 1,
+            "youth": 0
+          }
+        },
+        {
+          "type": "063.8300A",
+          "supply": 14,
+          "special": 40,
+          "topAmount": 51584,
+          "specialKinds": {
+            "newborn": 11,
+            "newlywed": 5,
+            "first": 8,
+            "multichild": 5,
+            "parents": 2,
+            "youth": 0
+          }
+        },
+        {
+          "type": "065.9900A",
+          "supply": 20,
+          "special": 58,
+          "topAmount": 53858,
+          "specialKinds": {
+            "newborn": 15,
+            "newlywed": 8,
+            "first": 11,
+            "multichild": 8,
+            "parents": 2,
+            "youth": 0
+          }
+        },
+        {
+          "type": "066.9700A",
+          "supply": 9,
+          "special": 29,
+          "topAmount": 54657,
+          "specialKinds": {
+            "newborn": 7,
+            "newlywed": 4,
+            "first": 6,
+            "multichild": 4,
+            "parents": 1,
+            "youth": 0
+          }
+        },
+        {
+          "type": "071.8800A",
+          "supply": 30,
+          "special": 89,
+          "topAmount": 58665,
+          "specialKinds": {
+            "newborn": 24,
+            "newlywed": 12,
+            "first": 18,
+            "multichild": 12,
+            "parents": 3,
+            "youth": 0
+          }
+        },
+        {
+          "type": "072.9800A",
+          "supply": 30,
+          "special": 90,
+          "topAmount": 59562,
+          "specialKinds": {
+            "newborn": 24,
+            "newlywed": 12,
+            "first": 18,
+            "multichild": 12,
+            "parents": 4,
+            "youth": 0
+          }
+        },
+        {
+          "type": "072.9800B",
+          "supply": 30,
+          "special": 90,
+          "topAmount": 59562,
+          "specialKinds": {
+            "newborn": 24,
+            "newlywed": 12,
+            "first": 18,
+            "multichild": 12,
+            "parents": 4,
+            "youth": 0
+          }
+        },
+        {
+          "type": "073.9900A",
+          "supply": 30,
+          "special": 89,
+          "topAmount": 60388,
+          "specialKinds": {
+            "newborn": 24,
+            "newlywed": 12,
+            "first": 18,
+            "multichild": 12,
+            "parents": 3,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.8100A",
+          "supply": 10,
+          "special": 32,
+          "topAmount": 69218,
+          "specialKinds": {
+            "newborn": 9,
+            "newlywed": 4,
+            "first": 6,
+            "multichild": 4,
+            "parents": 2,
+            "youth": 0
+          }
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000591",
+      "name": "소사 휴먼빌",
+      "region": "경기",
+      "unit": "부천시",
+      "address": "경기도 부천시 소사구 소사본동 277-30번지 일원",
+      "kind": "APT",
+      "supplyKind": "민영",
+      "noticeDate": "2026-11-20",
+      "receiptStart": "2026-11-30",
+      "receiptEnd": "2026-12-02",
+      "winnerDate": "2026-12-08",
+      "overheated": false,
+      "schedule": {
+        "special": {
+          "start": "2026-11-30",
+          "end": "2026-11-30"
+        },
+        "rank1": {
+          "start": "2026-12-01",
+          "end": "2026-12-01"
+        },
+        "rank1Areas": [
+          "해당지역 12.1",
+          "기타지역 12.1"
+        ],
+        "rank2": {
+          "start": "2026-12-02",
+          "end": "2026-12-02"
+        },
+        "rank2Areas": [
+          "해당지역 12.2",
+          "기타지역 12.2"
+        ],
+        "winner": "2026-12-08",
+        "contract": "2026-12-21"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": false,
+        "정비사업": false,
+        "공공주택지구": false,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://www.소사휴먼빌.com",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000591&pblancNo=2026000591",
+      "builder": "일신건영(주)",
+      "developer": "소사본동277의30번지일원가로주택정비사업조합",
+      "types": [
+        {
+          "type": "059.9906A",
+          "supply": 4,
+          "special": 5,
+          "topAmount": 55932,
+          "specialKinds": {
+            "newborn": 1,
+            "newlywed": 1,
+            "first": 1,
+            "multichild": 1,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.2735B",
+          "supply": 6,
+          "special": 6,
+          "topAmount": 54986,
+          "specialKinds": {
+            "newborn": 1,
+            "newlywed": 2,
+            "first": 1,
+            "multichild": 1,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.2599C",
+          "supply": 2,
+          "special": 0,
+          "topAmount": 55051,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.1615D",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 49355,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.5869A",
+          "supply": 4,
+          "special": 6,
+          "topAmount": 78256,
+          "specialKinds": {
+            "newborn": 1,
+            "newlywed": 2,
+            "first": 1,
+            "multichild": 1,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.6433B",
+          "supply": 4,
+          "special": 6,
+          "topAmount": 78307,
+          "specialKinds": {
+            "newborn": 1,
+            "newlywed": 2,
+            "first": 1,
+            "multichild": 1,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.9848C",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 78847,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000585",
+      "name": "고양 한신더휴 퍼스트원",
+      "region": "경기",
+      "unit": "고양시",
+      "address": "경기도 고양시 덕양구 행신동 173-1번지 일원",
+      "kind": "APT",
+      "supplyKind": "민영",
+      "noticeDate": "2026-11-19",
+      "receiptStart": "2026-11-30",
+      "receiptEnd": "2026-12-02",
+      "winnerDate": "2026-12-09",
+      "overheated": false,
+      "schedule": {
+        "special": {
+          "start": "2026-11-30",
+          "end": "2026-11-30"
+        },
+        "rank1": {
+          "start": "2026-12-01",
+          "end": "2026-12-01"
+        },
+        "rank1Areas": [
+          "해당지역 12.1",
+          "기타지역 12.1"
+        ],
+        "rank2": {
+          "start": "2026-12-02",
+          "end": "2026-12-02"
+        },
+        "rank2Areas": [
+          "해당지역 12.2",
+          "기타지역 12.2"
+        ],
+        "winner": "2026-12-09",
+        "contract": "2026-12-21"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": false,
+        "정비사업": true,
+        "공공주택지구": false,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://gy-thehue.com",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000585&pblancNo=2026000585",
+      "builder": "한신공영 주식회사",
+      "developer": "행신2의1구역재건축정비사업조합",
+      "types": [
+        {
+          "type": "059.8728",
+          "supply": 7,
+          "special": 19,
+          "topAmount": 64472,
+          "specialKinds": {
+            "newborn": 4,
+            "newlywed": 5,
+            "first": 3,
+            "multichild": 3,
+            "parents": 1,
+            "youth": 0
+          }
+        },
+        {
+          "type": "071.9348",
+          "supply": 21,
+          "special": 24,
+          "topAmount": 72944,
+          "specialKinds": {
+            "newborn": 4,
+            "newlywed": 6,
+            "first": 3,
+            "multichild": 4,
+            "parents": 2,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.9614",
+          "supply": 13,
+          "special": 18,
+          "topAmount": 84579,
+          "specialKinds": {
+            "newborn": 3,
+            "newlywed": 5,
+            "first": 2,
+            "multichild": 4,
+            "parents": 1,
+            "youth": 0
+          }
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000575",
+      "name": "왕숙 한신더휴 센텀(남양주 왕숙 A-17BL) 공공분양주택",
+      "region": "경기",
+      "unit": "남양주시",
+      "address": "경기도 남양주시 진건읍 진관리 일원 남양주 왕숙 공공주택지구 A-17BL",
+      "kind": "APT",
+      "supplyKind": "국민",
+      "noticeDate": "2026-11-19",
+      "receiptStart": "2026-11-30",
+      "receiptEnd": "2026-12-02",
+      "winnerDate": "2026-12-08",
+      "overheated": false,
+      "schedule": {
+        "special": {
+          "start": "2026-11-30",
+          "end": "2026-11-30"
+        },
+        "rank1": {
+          "start": "2026-12-01",
+          "end": "2026-12-01"
+        },
+        "rank1Areas": [
+          "해당지역 12.1",
+          "기타경기 12.1",
+          "기타지역 12.1"
+        ],
+        "rank2": {
+          "start": "2026-12-02",
+          "end": "2026-12-02"
+        },
+        "rank2Areas": [
+          "해당지역 12.2",
+          "기타경기 12.2",
+          "기타지역 12.2"
+        ],
+        "winner": "2026-12-08",
+        "contract": "2027-02-15"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": true,
+        "정비사업": false,
+        "공공주택지구": true,
+        "대규모택지개발지구": true,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://ws-thehue.com",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000575&pblancNo=2026000575",
+      "builder": "한신공영(주),쌍용건설(주),(주)대승글로벌,(주)고덕종합건설,(주)지아이",
+      "developer": "한신공영(주)",
+      "types": [
+        {
+          "type": "059.9600A",
+          "supply": 57,
+          "special": 184,
+          "topAmount": 60750,
+          "specialKinds": {
+            "newborn": 42,
+            "newlywed": 22,
+            "first": 33,
+            "multichild": 22,
+            "parents": 7,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.7100B",
+          "supply": 15,
+          "special": 48,
+          "topAmount": 60496,
+          "specialKinds": {
+            "newborn": 12,
+            "newlywed": 6,
+            "first": 9,
+            "multichild": 6,
+            "parents": 2,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.1400C",
+          "supply": 19,
+          "special": 56,
+          "topAmount": 59919,
+          "specialKinds": {
+            "newborn": 16,
+            "newlywed": 6,
+            "first": 12,
+            "multichild": 6,
+            "parents": 2,
+            "youth": 0
+          }
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000560",
+      "name": "해링턴 플레이스 문래",
+      "region": "서울",
+      "unit": "영등포구",
+      "address": "서울특별시 영등포구 문래동3가 27-1번지 일원",
+      "kind": "APT",
+      "supplyKind": "민영",
+      "noticeDate": "2026-11-13",
+      "receiptStart": "2026-11-23",
+      "receiptEnd": "2026-11-26",
+      "winnerDate": "2026-12-02",
+      "overheated": true,
+      "schedule": {
+        "special": {
+          "start": "2026-11-23",
+          "end": "2026-11-23"
+        },
+        "rank1": {
+          "start": "2026-11-24",
+          "end": "2026-11-25"
+        },
+        "rank1Areas": [
+          "해당지역 11.24",
+          "기타지역 11.25"
+        ],
+        "rank2": {
+          "start": "2026-11-26",
+          "end": "2026-11-26"
+        },
+        "rank2Areas": [
+          "해당지역 11.26",
+          "기타지역 11.26"
+        ],
+        "winner": "2026-12-02",
+        "contract": "2026-12-14"
+      },
+      "regulations": {
+        "투기과열지구": true,
+        "조정대상지역": true,
+        "분양가상한제": false,
+        "정비사업": false,
+        "공공주택지구": false,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://www.해링턴플레이스문래.com",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000560&pblancNo=2026000560",
+      "builder": "효성중공업 주식회사",
+      "developer": "우리자산신탁 주식회사",
+      "types": [
+        {
+          "type": "084.9409A",
+          "supply": 51,
+          "special": 59,
+          "topAmount": 182700,
+          "specialKinds": {
+            "newborn": 11,
+            "newlywed": 16,
+            "first": 7,
+            "multichild": 11,
+            "parents": 3,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.9708B",
+          "supply": 25,
+          "special": 29,
+          "topAmount": 178500,
+          "specialKinds": {
+            "newborn": 5,
+            "newlywed": 8,
+            "first": 4,
+            "multichild": 5,
+            "parents": 2,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.9894C",
+          "supply": 25,
+          "special": 29,
+          "topAmount": 177500,
+          "specialKinds": {
+            "newborn": 5,
+            "newlywed": 8,
+            "first": 4,
+            "multichild": 5,
+            "parents": 2,
+            "youth": 0
+          }
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000505",
+      "name": "경희궁 에피트",
+      "region": "서울",
+      "unit": "종로구",
+      "address": "서울특별시 종로구 교남동 28번지 일원",
+      "kind": "APT",
+      "supplyKind": "민영",
+      "noticeDate": "2026-11-13",
+      "receiptStart": "2026-11-25",
+      "receiptEnd": "2026-11-30",
+      "winnerDate": "2026-12-04",
+      "overheated": true,
+      "schedule": {
+        "special": {
+          "start": "2026-11-25",
+          "end": "2026-11-25"
+        },
+        "rank1": {
+          "start": "2026-11-26",
+          "end": "2026-11-27"
+        },
+        "rank1Areas": [
+          "해당지역 11.26",
+          "기타지역 11.27"
+        ],
+        "rank2": {
+          "start": "2026-11-30",
+          "end": "2026-11-30"
+        },
+        "rank2Areas": [
+          "해당지역 11.30",
+          "기타지역 11.30"
+        ],
+        "winner": "2026-12-04",
+        "contract": "2026-12-16"
+      },
+      "regulations": {
+        "투기과열지구": true,
+        "조정대상지역": true,
+        "분양가상한제": false,
+        "정비사업": true,
+        "공공주택지구": false,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://brand.hldni.com/gyeonghuigung/",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000505&pblancNo=2026000505",
+      "builder": "에이치엘디앤아이한라 주식회사",
+      "developer": "한국투자부동산신탁 주식회사",
+      "types": [
+        {
+          "type": "039.9342",
+          "supply": 5,
+          "special": 0,
+          "topAmount": 118241,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.9926",
+          "supply": 13,
+          "special": 18,
+          "topAmount": 189843,
+          "specialKinds": {
+            "newborn": 3,
+            "newlywed": 5,
+            "first": 1,
+            "multichild": 3,
+            "parents": 1,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.9794A",
+          "supply": 25,
+          "special": 28,
+          "topAmount": 257484,
+          "specialKinds": {
+            "newborn": 5,
+            "newlywed": 8,
+            "first": 4,
+            "multichild": 5,
+            "parents": 2,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.9940B",
+          "supply": 19,
+          "special": 26,
+          "topAmount": 251744,
+          "specialKinds": {
+            "newborn": 5,
+            "newlywed": 7,
+            "first": 4,
+            "multichild": 5,
+            "parents": 1,
+            "youth": 0
+          }
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000576",
+      "name": "아르뮤제자이",
+      "region": "경기",
+      "unit": "안산시",
+      "address": "경기도 안산시 상록구 성포동 586번지 일원",
+      "kind": "APT",
+      "supplyKind": "민영",
+      "noticeDate": "2026-11-12",
+      "receiptStart": "2026-11-23",
+      "receiptEnd": "2026-11-25",
+      "winnerDate": "2026-12-01",
+      "overheated": false,
+      "schedule": {
+        "special": {
+          "start": "2026-11-23",
+          "end": "2026-11-23"
+        },
+        "rank1": {
+          "start": "2026-11-24",
+          "end": "2026-11-24"
+        },
+        "rank1Areas": [
+          "해당지역 11.24",
+          "기타지역 11.24"
+        ],
+        "rank2": {
+          "start": "2026-11-25",
+          "end": "2026-11-25"
+        },
+        "rank2Areas": [
+          "해당지역 11.25",
+          "기타지역 11.25"
+        ],
+        "winner": "2026-12-01",
+        "contract": "2026-12-13"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": false,
+        "정비사업": false,
+        "공공주택지구": false,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://xi.co.kr/armusee",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000576&pblancNo=2026000576",
+      "builder": "지에스건설(주)",
+      "developer": "우리자산신탁 주식회사",
+      "types": [
+        {
+          "type": "084.8861A",
+          "supply": 82,
+          "special": 98,
+          "topAmount": 110500,
+          "specialKinds": {
+            "newborn": 18,
+            "newlywed": 27,
+            "first": 12,
+            "multichild": 18,
+            "parents": 5,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.9580B",
+          "supply": 43,
+          "special": 45,
+          "topAmount": 110500,
+          "specialKinds": {
+            "newborn": 8,
+            "newlywed": 13,
+            "first": 6,
+            "multichild": 8,
+            "parents": 2,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.8700C",
+          "supply": 42,
+          "special": 48,
+          "topAmount": 109900,
+          "specialKinds": {
+            "newborn": 9,
+            "newlywed": 13,
+            "first": 6,
+            "multichild": 9,
+            "parents": 2,
+            "youth": 0
+          }
+        },
+        {
+          "type": "099.9001A",
+          "supply": 157,
+          "special": 23,
+          "topAmount": 127200,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 18,
+            "parents": 5,
+            "youth": 0
+          }
+        },
+        {
+          "type": "099.9015B",
+          "supply": 237,
+          "special": 35,
+          "topAmount": 124200,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 27,
+            "parents": 8,
+            "youth": 0
+          }
+        },
+        {
+          "type": "104.8286",
+          "supply": 152,
+          "special": 22,
+          "topAmount": 140840,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 17,
+            "parents": 5,
+            "youth": 0
+          }
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000457",
+      "name": "부천대장 하우스토리 디센트(부천대장지구 A2BL) 공공분양주택",
+      "region": "경기",
+      "unit": "부천시",
+      "address": "경기도 부천시 오정구 대장동, 오정동, 원종동, 삼정동 일원 부천대장 공공주택지구 내 A2블록",
+      "kind": "APT",
+      "supplyKind": "국민",
+      "noticeDate": "2026-11-12",
+      "receiptStart": "2026-11-23",
+      "receiptEnd": "2026-11-25",
+      "winnerDate": "2026-12-01",
+      "overheated": false,
+      "schedule": {
+        "special": {
+          "start": "2026-11-23",
+          "end": "2026-11-23"
+        },
+        "rank1": {
+          "start": "2026-11-24",
+          "end": "2026-11-24"
+        },
+        "rank1Areas": [
+          "해당지역 11.24",
+          "기타경기 11.24",
+          "기타지역 11.24"
+        ],
+        "rank2": {
+          "start": "2026-11-25",
+          "end": "2026-11-25"
+        },
+        "rank2Areas": [
+          "해당지역 11.25",
+          "기타경기 11.25",
+          "기타지역 11.25"
+        ],
+        "winner": "2026-12-01",
+        "contract": "2027-01-25"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": true,
+        "정비사업": false,
+        "공공주택지구": true,
+        "대규모택지개발지구": true,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://www.부천대장하우스토리디센트.com",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000457&pblancNo=2026000457",
+      "builder": "남광토건(주), 중흥토건(주), (주)케이알산업, 극동건설(주), 씨앤씨종합건설(주)",
+      "developer": "남광토건 주식회사",
+      "types": [
+        {
+          "type": "059.7100A",
+          "supply": 37,
+          "special": 205,
+          "topAmount": 61345,
+          "specialKinds": {
+            "newborn": 49,
+            "newlywed": 24,
+            "first": 36,
+            "multichild": 24,
+            "parents": 12,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.9900B",
+          "supply": 18,
+          "special": 108,
+          "topAmount": 61520,
+          "specialKinds": {
+            "newborn": 25,
+            "newlywed": 13,
+            "first": 19,
+            "multichild": 13,
+            "parents": 6,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.9900C",
+          "supply": 3,
+          "special": 11,
+          "topAmount": 61515,
+          "specialKinds": {
+            "newborn": 3,
+            "newlywed": 1,
+            "first": 2,
+            "multichild": 1,
+            "parents": 1,
+            "youth": 0
+          }
+        },
+        {
+          "type": "074.9800A",
+          "supply": 8,
+          "special": 42,
+          "topAmount": 75423,
+          "specialKinds": {
+            "newborn": 10,
+            "newlywed": 5,
+            "first": 8,
+            "multichild": 5,
+            "parents": 2,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.9500A",
+          "supply": 16,
+          "special": 100,
+          "topAmount": 85406,
+          "specialKinds": {
+            "newborn": 23,
+            "newlywed": 12,
+            "first": 17,
+            "multichild": 12,
+            "parents": 6,
+            "youth": 0
+          }
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026820015",
+      "name": "시흥 거모 아테라(시흥거모 A-6BL) 신혼희망타운(공공분양)(본청약)",
+      "region": "경기",
+      "unit": "시흥시",
+      "address": "경기도 시흥시 거모지구 내 A-6블록",
+      "kind": "신혼희망타운",
+      "supplyKind": "국민",
+      "noticeDate": "2026-11-06",
+      "receiptStart": "2026-11-16",
+      "receiptEnd": "2026-11-27",
+      "winnerDate": "2026-12-08",
+      "overheated": false,
+      "schedule": {
+        "special": null,
+        "rank1": {
+          "start": "2026-11-16",
+          "end": "2026-11-26"
+        },
+        "rank1Areas": [
+          "해당지역 11.16~11.26",
+          "기타경기 11.16~11.26",
+          "기타지역 11.16~11.26"
+        ],
+        "rank2": {
+          "start": "2026-11-27",
+          "end": "2026-11-27"
+        },
+        "rank2Areas": [
+          "해당지역 11.27",
+          "기타경기 11.27",
+          "기타지역 11.27"
+        ],
+        "winner": "2026-12-08",
+        "contract": "2027-03-11"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": true,
+        "정비사업": false,
+        "공공주택지구": true,
+        "대규모택지개발지구": true,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://apply.lh.or.kr",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820015&pblancNo=2026820015",
+      "builder": "금호건설 주식회사",
+      "developer": "한국토지주택공사경기남부지역본부",
+      "types": [
+        {
+          "type": "055.0000A",
+          "supply": 0,
+          "special": 277,
+          "topAmount": 43390,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.0000A",
+          "supply": 0,
+          "special": 26,
+          "topAmount": 46436,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.0000B",
+          "supply": 0,
+          "special": 24,
+          "topAmount": 46359,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.0000C",
+          "supply": 0,
+          "special": 29,
+          "topAmount": 46328,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026820013",
+      "name": "안산신길2 A-6블록 신혼희망타운(공공분양)(본청약)",
+      "region": "경기",
+      "unit": "안산시",
+      "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 A-6블록",
+      "kind": "신혼희망타운",
+      "supplyKind": "국민",
+      "noticeDate": "2026-10-30",
+      "receiptStart": "2026-11-16",
+      "receiptEnd": "2026-11-24",
+      "winnerDate": "2026-12-04",
+      "overheated": false,
+      "schedule": {
+        "special": null,
+        "rank1": {
+          "start": "2026-11-16",
+          "end": "2026-11-23"
+        },
+        "rank1Areas": [
+          "해당지역 11.16~11.23",
+          "기타경기 11.16~11.23",
+          "기타지역 11.16~11.23"
+        ],
+        "rank2": {
+          "start": "2026-11-24",
+          "end": "2026-11-24"
+        },
+        "rank2Areas": [
+          "해당지역 11.24",
+          "기타경기 11.24",
+          "기타지역 11.24"
+        ],
+        "winner": "2026-12-04",
+        "contract": "2027-03-30"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": true,
+        "정비사업": false,
+        "공공주택지구": true,
+        "대규모택지개발지구": true,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://apply.lh.or.kr/",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820013&pblancNo=2026820013",
+      "builder": "동문건설(주), 남진건설 주식회사, 아라이앤씨 주식회사",
+      "developer": "한국토지주택공사 경기남부지역본부",
+      "types": [
+        {
+          "type": "055.0000A",
+          "supply": 0,
+          "special": 200,
+          "topAmount": 46658,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "055.0000B",
+          "supply": 0,
+          "special": 20,
+          "topAmount": 45692,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000533",
+      "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
+      "region": "경기",
+      "unit": "안산시",
+      "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
+      "kind": "APT",
+      "supplyKind": "국민",
+      "noticeDate": "2026-10-30",
+      "receiptStart": "2026-11-09",
+      "receiptEnd": "2026-11-18",
+      "winnerDate": "2026-11-30",
+      "overheated": false,
+      "schedule": {
+        "special": null,
+        "rank1": {
+          "start": "2026-11-09",
+          "end": "2026-11-17"
+        },
+        "rank1Areas": [
+          "해당지역 11.9~11.17",
+          "기타경기 11.9~11.17",
+          "기타지역 11.9~11.17"
+        ],
+        "rank2": {
+          "start": "2026-11-18",
+          "end": "2026-11-18"
+        },
+        "rank2Areas": [
+          "해당지역 11.18",
+          "기타경기 11.18",
+          "기타지역 11.18"
+        ],
+        "winner": "2026-11-30",
+        "contract": "2027-03-15"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": true,
+        "정비사업": false,
+        "공공주택지구": true,
+        "대규모택지개발지구": true,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://apply.lh.or.kr",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000533&pblancNo=2026000533",
+      "builder": "동부건설(주),㈜발해,㈜만훈,㈜동서",
+      "developer": "한국토지주택공사 경기남부지역본부",
+      "types": [
+        {
+          "type": "074.9400A",
+          "supply": 6,
+          "special": 22,
+          "topAmount": 51190,
+          "specialKinds": {
+            "newborn": 6,
+            "newlywed": 3,
+            "first": 5,
+            "multichild": 2,
+            "parents": 1,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.7100A",
+          "supply": 8,
+          "special": 26,
+          "topAmount": 59653,
+          "specialKinds": {
+            "newborn": 7,
+            "newlywed": 3,
+            "first": 5,
+            "multichild": 4,
+            "parents": 1,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.9800B",
+          "supply": 9,
+          "special": 25,
+          "topAmount": 58646,
+          "specialKinds": {
+            "newborn": 7,
+            "newlywed": 3,
+            "first": 5,
+            "multichild": 3,
+            "parents": 1,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.8700D",
+          "supply": 4,
+          "special": 15,
+          "topAmount": 59766,
+          "specialKinds": {
+            "newborn": 4,
+            "newlywed": 2,
+            "first": 3,
+            "multichild": 2,
+            "parents": 1,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.5300G",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 60116,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.4400H",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 60052,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.5400I",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 60123,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.9800J",
+          "supply": 1,
+          "special": 5,
+          "topAmount": 60969,
+          "specialKinds": {
+            "newborn": 1,
+            "newlywed": 1,
+            "first": 1,
+            "multichild": 1,
+            "parents": 0,
+            "youth": 0
+          }
+        }
+      ]
+    }
+  ],
+  "remndr": [
+    {
+      "houseManageNo": "2026930049",
+      "name": "e편한세상 시흥장현 퍼스트베뉴",
+      "region": "경기",
+      "unit": "시흥시",
+      "address": "경기도 시흥시 장현천로155(시흥장현 공공주택지구 B-10블록)",
+      "homepage": null,
+      "developer": "시흥도시공사",
+      "kind": "불법행위 재공급",
+      "noticeDate": "2026-12-02",
+      "receiptStart": "2026-12-07",
+      "receiptEnd": "2026-12-07",
+      "winnerDate": "2026-12-10",
+      "contractDate": "2027-01-19",
+      "supply": 1,
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930049&pblancNo=2026930049",
+      "types": [
+        {
+          "type": "084.9903C",
+          "supply": 0,
+          "special": 1,
+          "topAmount": 45700
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026910313",
+      "name": "아크메르 동탄 99",
+      "region": "경기",
+      "unit": "화성특례시",
+      "address": "경기도 화성특례시 동탄구 반송동 99번지[동탄(1) M1-2-2블록]",
+      "homepage": "https://아크메르동탄.kr",
+      "developer": "케이비부동산신탁(주)",
+      "kind": "무순위",
+      "noticeDate": "2026-12-02",
+      "receiptStart": "2026-12-07",
+      "receiptEnd": "2026-12-07",
+      "winnerDate": "2026-12-10",
+      "contractDate": "2026-12-12",
+      "supply": 371,
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910313&pblancNo=2026910313",
+      "types": [
+        {
+          "type": "084.9916A",
+          "supply": 289,
+          "special": 0,
+          "topAmount": 171420
+        },
+        {
+          "type": "099.9965A",
+          "supply": 76,
+          "special": 0,
+          "topAmount": 191440
+        },
+        {
+          "type": "148.9945E",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 316460
+        },
+        {
+          "type": "158.9937D",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 337600
+        },
+        {
+          "type": "162.9999C",
+          "supply": 4,
+          "special": 0,
+          "topAmount": 347450
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026910312",
+      "name": "아크메르 동탄 95",
+      "region": "경기",
+      "unit": "화성특례시",
+      "address": "경기도 화성특례시 동탄구 반송동 95번지[동탄(1) M1-1-2블록]",
+      "homepage": "https://아크메르동탄.kr",
+      "developer": "케이비부동산신탁(주)",
+      "kind": "무순위",
+      "noticeDate": "2026-12-02",
+      "receiptStart": "2026-12-07",
+      "receiptEnd": "2026-12-07",
+      "winnerDate": "2026-12-10",
+      "contractDate": "2026-12-12",
+      "supply": 182,
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910312&pblancNo=2026910312",
+      "types": [
+        {
+          "type": "084.9970C",
+          "supply": 110,
+          "special": 0,
+          "topAmount": 171210
+        },
+        {
+          "type": "084.9998F",
+          "supply": 68,
+          "special": 0,
+          "topAmount": 171530
+        },
+        {
+          "type": "184.9968B",
+          "supply": 2,
+          "special": 0,
+          "topAmount": 391150
+        },
+        {
+          "type": "188.9949A",
+          "supply": 2,
+          "special": 0,
+          "topAmount": 401320
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026910308",
+      "name": "화성 향남 롯데캐슬 시그니처",
+      "region": "경기",
+      "unit": "화성시",
+      "address": "경기도 화성시 만세구 향남읍 상신리 산 13-13 일원",
+      "homepage": "https://www.hwaseong-lottecastlesignature.com",
+      "developer": "신영부동산신탁 주식회사",
+      "kind": "무순위",
+      "noticeDate": "2026-12-02",
+      "receiptStart": "2026-12-08",
+      "receiptEnd": "2026-12-08",
+      "winnerDate": "2026-12-11",
+      "contractDate": "2026-12-12",
+      "supply": 37,
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910308&pblancNo=2026910308",
+      "types": [
+        {
+          "type": "084.4447D",
+          "supply": 37,
+          "special": 0,
+          "topAmount": 53900
+        }
+      ]
+    }
+  ],
+  "lastWeekRows": [
+    {
+      "no": "2026000576",
+      "name": "아르뮤제자이",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-11-12",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000576&pblancNo=2026000576",
+      "address": "경기도 안산시 상록구 성포동 586번지 일원",
+      "houseTy": "084.8861A",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 146,
+          "req": 145,
+          "rate": null,
+          "shortage": 1
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 146,
+          "req": 27,
+          "rate": 27,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 146,
+          "req": 18,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 146,
+          "req": 17,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000576",
+      "name": "아르뮤제자이",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-11-12",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000576&pblancNo=2026000576",
+      "address": "경기도 안산시 상록구 성포동 586번지 일원",
+      "houseTy": "084.8861A",
+      "band": "m",
+      "reside": "기타지역",
+      "min": 29,
+      "avg": 40.5,
+      "max": 56,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 146,
+          "req": 145,
+          "rate": null,
+          "shortage": 1
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 146,
+          "req": 27,
+          "rate": 27,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 146,
+          "req": 18,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 146,
+          "req": 17,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000576",
+      "name": "아르뮤제자이",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-11-12",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000576&pblancNo=2026000576",
+      "address": "경기도 안산시 상록구 성포동 586번지 일원",
+      "houseTy": "084.9580B",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 82,
+          "req": 39,
+          "rate": null,
+          "shortage": 43
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 82,
+          "req": 10,
+          "rate": null,
+          "shortage": 33
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 82,
+          "req": 5,
+          "rate": null,
+          "shortage": 28
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 82,
+          "req": 4,
+          "rate": null,
+          "shortage": 24
+        }
+      ]
+    },
+    {
+      "no": "2026000576",
+      "name": "아르뮤제자이",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-11-12",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000576&pblancNo=2026000576",
+      "address": "경기도 안산시 상록구 성포동 586번지 일원",
+      "houseTy": "084.9580B",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 82,
+          "req": 39,
+          "rate": null,
+          "shortage": 43
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 82,
+          "req": 10,
+          "rate": null,
+          "shortage": 33
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 82,
+          "req": 5,
+          "rate": null,
+          "shortage": 28
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 82,
+          "req": 4,
+          "rate": null,
+          "shortage": 24
+        }
+      ]
+    },
+    {
+      "no": "2026000576",
+      "name": "아르뮤제자이",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-11-12",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000576&pblancNo=2026000576",
+      "address": "경기도 안산시 상록구 성포동 586번지 일원",
+      "houseTy": "084.8700C",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 88,
+          "req": 10,
+          "rate": null,
+          "shortage": 78
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 88,
+          "req": 5,
+          "rate": null,
+          "shortage": 73
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 88,
+          "req": 3,
+          "rate": null,
+          "shortage": 70
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 88,
+          "req": 0,
+          "rate": null,
+          "shortage": 70
+        }
+      ]
+    },
+    {
+      "no": "2026000576",
+      "name": "아르뮤제자이",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-11-12",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000576&pblancNo=2026000576",
+      "address": "경기도 안산시 상록구 성포동 586번지 일원",
+      "houseTy": "084.8700C",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 88,
+          "req": 10,
+          "rate": null,
+          "shortage": 78
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 88,
+          "req": 5,
+          "rate": null,
+          "shortage": 73
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 88,
+          "req": 3,
+          "rate": null,
+          "shortage": 70
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 88,
+          "req": 0,
+          "rate": null,
+          "shortage": 70
+        }
+      ]
+    },
+    {
+      "no": "2026000576",
+      "name": "아르뮤제자이",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-11-12",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000576&pblancNo=2026000576",
+      "address": "경기도 안산시 상록구 성포동 586번지 일원",
+      "houseTy": "099.9001A",
+      "band": "l",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 179,
+          "req": 85,
+          "rate": null,
+          "shortage": 94
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 179,
+          "req": 6,
+          "rate": null,
+          "shortage": 88
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 179,
+          "req": 9,
+          "rate": null,
+          "shortage": 79
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 179,
+          "req": 4,
+          "rate": null,
+          "shortage": 75
+        }
+      ]
+    },
+    {
+      "no": "2026000576",
+      "name": "아르뮤제자이",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-11-12",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000576&pblancNo=2026000576",
+      "address": "경기도 안산시 상록구 성포동 586번지 일원",
+      "houseTy": "099.9001A",
+      "band": "l",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 179,
+          "req": 85,
+          "rate": null,
+          "shortage": 94
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 179,
+          "req": 6,
+          "rate": null,
+          "shortage": 88
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 179,
+          "req": 9,
+          "rate": null,
+          "shortage": 79
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 179,
+          "req": 4,
+          "rate": null,
+          "shortage": 75
+        }
+      ]
+    },
+    {
+      "no": "2026000576",
+      "name": "아르뮤제자이",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-11-12",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000576&pblancNo=2026000576",
+      "address": "경기도 안산시 상록구 성포동 586번지 일원",
+      "houseTy": "099.9015B",
+      "band": "l",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 270,
+          "req": 34,
+          "rate": null,
+          "shortage": 236
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 270,
+          "req": 7,
+          "rate": null,
+          "shortage": 229
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 270,
+          "req": 9,
+          "rate": null,
+          "shortage": 220
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 270,
+          "req": 1,
+          "rate": null,
+          "shortage": 219
+        }
+      ]
+    },
+    {
+      "no": "2026000576",
+      "name": "아르뮤제자이",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-11-12",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000576&pblancNo=2026000576",
+      "address": "경기도 안산시 상록구 성포동 586번지 일원",
+      "houseTy": "099.9015B",
+      "band": "l",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 270,
+          "req": 34,
+          "rate": null,
+          "shortage": 236
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 270,
+          "req": 7,
+          "rate": null,
+          "shortage": 229
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 270,
+          "req": 9,
+          "rate": null,
+          "shortage": 220
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 270,
+          "req": 1,
+          "rate": null,
+          "shortage": 219
+        }
+      ]
+    },
+    {
+      "no": "2026000576",
+      "name": "아르뮤제자이",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-11-12",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000576&pblancNo=2026000576",
+      "address": "경기도 안산시 상록구 성포동 586번지 일원",
+      "houseTy": "104.8286",
+      "band": "l",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 172,
+          "req": 46,
+          "rate": null,
+          "shortage": 126
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 172,
+          "req": 1,
+          "rate": null,
+          "shortage": 125
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 172,
+          "req": 9,
+          "rate": null,
+          "shortage": 116
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 172,
+          "req": 2,
+          "rate": null,
+          "shortage": 114
+        }
+      ]
+    },
+    {
+      "no": "2026000576",
+      "name": "아르뮤제자이",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-11-12",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000576&pblancNo=2026000576",
+      "address": "경기도 안산시 상록구 성포동 586번지 일원",
+      "houseTy": "104.8286",
+      "band": "l",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 172,
+          "req": 46,
+          "rate": null,
+          "shortage": 126
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 172,
+          "req": 1,
+          "rate": null,
+          "shortage": 125
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 172,
+          "req": 9,
+          "rate": null,
+          "shortage": 116
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 172,
+          "req": 2,
+          "rate": null,
+          "shortage": 114
+        }
+      ]
+    },
+    {
+      "no": "2026000560",
+      "name": "해링턴 플레이스 문래",
+      "sido": "서울",
+      "unit": "영등포구",
+      "noticeDate": "2026-11-13",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000560&pblancNo=2026000560",
+      "address": "서울특별시 영등포구 문래동3가 27-1번지 일원",
+      "houseTy": "084.9409A",
+      "band": "m",
+      "reside": "해당지역",
+      "min": 56,
+      "avg": 60.89,
+      "max": 69,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 51,
+          "req": 707,
+          "rate": 13.86,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 51,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 51,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 51,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000560",
+      "name": "해링턴 플레이스 문래",
+      "sido": "서울",
+      "unit": "영등포구",
+      "noticeDate": "2026-11-13",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000560&pblancNo=2026000560",
+      "address": "서울특별시 영등포구 문래동3가 27-1번지 일원",
+      "houseTy": "084.9409A",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 51,
+          "req": 707,
+          "rate": 13.86,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 51,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 51,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 51,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000560",
+      "name": "해링턴 플레이스 문래",
+      "sido": "서울",
+      "unit": "영등포구",
+      "noticeDate": "2026-11-13",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000560&pblancNo=2026000560",
+      "address": "서울특별시 영등포구 문래동3가 27-1번지 일원",
+      "houseTy": "084.9708B",
+      "band": "m",
+      "reside": "해당지역",
+      "min": 48,
+      "avg": 54.78,
+      "max": 64,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 25,
+          "req": 186,
+          "rate": 7.44,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 25,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 25,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 25,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000560",
+      "name": "해링턴 플레이스 문래",
+      "sido": "서울",
+      "unit": "영등포구",
+      "noticeDate": "2026-11-13",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000560&pblancNo=2026000560",
+      "address": "서울특별시 영등포구 문래동3가 27-1번지 일원",
+      "houseTy": "084.9708B",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 25,
+          "req": 186,
+          "rate": 7.44,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 25,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 25,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 25,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000560",
+      "name": "해링턴 플레이스 문래",
+      "sido": "서울",
+      "unit": "영등포구",
+      "noticeDate": "2026-11-13",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000560&pblancNo=2026000560",
+      "address": "서울특별시 영등포구 문래동3가 27-1번지 일원",
+      "houseTy": "084.9894C",
+      "band": "m",
+      "reside": "해당지역",
+      "min": 50,
+      "avg": 55.83,
+      "max": 66,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 25,
+          "req": 193,
+          "rate": 7.72,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 25,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 25,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 25,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000560",
+      "name": "해링턴 플레이스 문래",
+      "sido": "서울",
+      "unit": "영등포구",
+      "noticeDate": "2026-11-13",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000560&pblancNo=2026000560",
+      "address": "서울특별시 영등포구 문래동3가 27-1번지 일원",
+      "houseTy": "084.9894C",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 25,
+          "req": 193,
+          "rate": 7.72,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 25,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 25,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 25,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000533",
+      "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-10-30",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000533&pblancNo=2026000533",
+      "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
+      "houseTy": "074.9400A",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000533",
+      "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-10-30",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000533&pblancNo=2026000533",
+      "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
+      "houseTy": "074.9400A",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000533",
+      "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-10-30",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000533&pblancNo=2026000533",
+      "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
+      "houseTy": "074.9400A",
+      "band": "m",
+      "reside": "기타경기",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000533",
+      "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-10-30",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000533&pblancNo=2026000533",
+      "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
+      "houseTy": "084.7100A",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000533",
+      "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-10-30",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000533&pblancNo=2026000533",
+      "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
+      "houseTy": "084.7100A",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000533",
+      "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-10-30",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000533&pblancNo=2026000533",
+      "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
+      "houseTy": "084.7100A",
+      "band": "m",
+      "reside": "기타경기",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000533",
+      "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-10-30",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000533&pblancNo=2026000533",
+      "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
+      "houseTy": "084.9800B",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000533",
+      "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-10-30",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000533&pblancNo=2026000533",
+      "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
+      "houseTy": "084.9800B",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000533",
+      "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-10-30",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000533&pblancNo=2026000533",
+      "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
+      "houseTy": "084.9800B",
+      "band": "m",
+      "reside": "기타경기",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000533",
+      "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-10-30",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000533&pblancNo=2026000533",
+      "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
+      "houseTy": "084.8700D",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000533",
+      "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-10-30",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000533&pblancNo=2026000533",
+      "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
+      "houseTy": "084.8700D",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000533",
+      "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-10-30",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000533&pblancNo=2026000533",
+      "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
+      "houseTy": "084.8700D",
+      "band": "m",
+      "reside": "기타경기",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000533",
+      "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-10-30",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000533&pblancNo=2026000533",
+      "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
+      "houseTy": "084.5300G",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000533",
+      "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-10-30",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000533&pblancNo=2026000533",
+      "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
+      "houseTy": "084.5300G",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000533",
+      "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-10-30",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000533&pblancNo=2026000533",
+      "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
+      "houseTy": "084.5300G",
+      "band": "m",
+      "reside": "기타경기",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000533",
+      "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-10-30",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000533&pblancNo=2026000533",
+      "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
+      "houseTy": "084.4400H",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000533",
+      "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-10-30",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000533&pblancNo=2026000533",
+      "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
+      "houseTy": "084.4400H",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000533",
+      "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-10-30",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000533&pblancNo=2026000533",
+      "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
+      "houseTy": "084.4400H",
+      "band": "m",
+      "reside": "기타경기",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000533",
+      "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-10-30",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000533&pblancNo=2026000533",
+      "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
+      "houseTy": "084.5400I",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000533",
+      "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-10-30",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000533&pblancNo=2026000533",
+      "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
+      "houseTy": "084.5400I",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000533",
+      "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-10-30",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000533&pblancNo=2026000533",
+      "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
+      "houseTy": "084.5400I",
+      "band": "m",
+      "reside": "기타경기",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000533",
+      "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-10-30",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000533&pblancNo=2026000533",
+      "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
+      "houseTy": "084.9800J",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000533",
+      "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-10-30",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000533&pblancNo=2026000533",
+      "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
+      "houseTy": "084.9800J",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000533",
+      "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
+      "sido": "경기",
+      "unit": "안산시",
+      "noticeDate": "2026-10-30",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000533&pblancNo=2026000533",
+      "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
+      "houseTy": "084.9800J",
+      "band": "m",
+      "reside": "기타경기",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000505",
+      "name": "경희궁 에피트",
+      "sido": "서울",
+      "unit": "종로구",
+      "noticeDate": "2026-11-13",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000505&pblancNo=2026000505",
+      "address": "서울특별시 종로구 교남동 28번지 일원",
+      "houseTy": "039.9342",
+      "band": "s",
+      "reside": "해당지역",
+      "min": 64,
+      "avg": 65.5,
+      "max": 67,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 5,
+          "req": 451,
+          "rate": 90.2,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 5,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 5,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 5,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000505",
+      "name": "경희궁 에피트",
+      "sido": "서울",
+      "unit": "종로구",
+      "noticeDate": "2026-11-13",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000505&pblancNo=2026000505",
+      "address": "서울특별시 종로구 교남동 28번지 일원",
+      "houseTy": "039.9342",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 5,
+          "req": 451,
+          "rate": 90.2,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 5,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 5,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 5,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000505",
+      "name": "경희궁 에피트",
+      "sido": "서울",
+      "unit": "종로구",
+      "noticeDate": "2026-11-13",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000505&pblancNo=2026000505",
+      "address": "서울특별시 종로구 교남동 28번지 일원",
+      "houseTy": "059.9926",
+      "band": "s",
+      "reside": "해당지역",
+      "min": 64,
+      "avg": 66.5,
+      "max": 69,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 13,
+          "req": 874,
+          "rate": 67.23,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 13,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 13,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 13,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000505",
+      "name": "경희궁 에피트",
+      "sido": "서울",
+      "unit": "종로구",
+      "noticeDate": "2026-11-13",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000505&pblancNo=2026000505",
+      "address": "서울특별시 종로구 교남동 28번지 일원",
+      "houseTy": "059.9926",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 13,
+          "req": 874,
+          "rate": 67.23,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 13,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 13,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 13,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000505",
+      "name": "경희궁 에피트",
+      "sido": "서울",
+      "unit": "종로구",
+      "noticeDate": "2026-11-13",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000505&pblancNo=2026000505",
+      "address": "서울특별시 종로구 교남동 28번지 일원",
+      "houseTy": "084.9794A",
+      "band": "m",
+      "reside": "해당지역",
+      "min": 49,
+      "avg": 55,
+      "max": 68,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 25,
+          "req": 163,
+          "rate": 6.52,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 25,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 25,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 25,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000505",
+      "name": "경희궁 에피트",
+      "sido": "서울",
+      "unit": "종로구",
+      "noticeDate": "2026-11-13",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000505&pblancNo=2026000505",
+      "address": "서울특별시 종로구 교남동 28번지 일원",
+      "houseTy": "084.9794A",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 25,
+          "req": 163,
+          "rate": 6.52,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 25,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 25,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 25,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000505",
+      "name": "경희궁 에피트",
+      "sido": "서울",
+      "unit": "종로구",
+      "noticeDate": "2026-11-13",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000505&pblancNo=2026000505",
+      "address": "서울특별시 종로구 교남동 28번지 일원",
+      "houseTy": "084.9940B",
+      "band": "m",
+      "reside": "해당지역",
+      "min": 52,
+      "avg": 58.21,
+      "max": 69,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 19,
+          "req": 109,
+          "rate": 5.74,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 19,
+          "req": 132,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 19,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 19,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000505",
+      "name": "경희궁 에피트",
+      "sido": "서울",
+      "unit": "종로구",
+      "noticeDate": "2026-11-13",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000505&pblancNo=2026000505",
+      "address": "서울특별시 종로구 교남동 28번지 일원",
+      "houseTy": "084.9940B",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 19,
+          "req": 109,
+          "rate": 5.74,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 19,
+          "req": 132,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 19,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 19,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000457",
+      "name": "부천대장 하우스토리 디센트(부천대장지구 A2BL) 공공분양주택",
+      "sido": "경기",
+      "unit": "부천시",
+      "noticeDate": "2026-11-12",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000457&pblancNo=2026000457",
+      "address": "경기도 부천시 오정구 대장동, 오정동, 원종동, 삼정동 일원 부천대장 공공주택지구 내 A2블록",
+      "houseTy": "059.7100A",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 37,
+          "req": 1296,
+          "rate": 117.82,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 37,
+          "req": 2524,
+          "rate": 249.37,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타경기",
+          "supply": 37,
+          "req": 936,
+          "rate": 317.29,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 37,
+          "req": 85,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 37,
+          "req": 172,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타경기",
+          "supply": 37,
+          "req": 60,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000457",
+      "name": "부천대장 하우스토리 디센트(부천대장지구 A2BL) 공공분양주택",
+      "sido": "경기",
+      "unit": "부천시",
+      "noticeDate": "2026-11-12",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000457&pblancNo=2026000457",
+      "address": "경기도 부천시 오정구 대장동, 오정동, 원종동, 삼정동 일원 부천대장 공공주택지구 내 A2블록",
+      "houseTy": "059.7100A",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 37,
+          "req": 1296,
+          "rate": 117.82,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 37,
+          "req": 2524,
+          "rate": 249.37,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타경기",
+          "supply": 37,
+          "req": 936,
+          "rate": 317.29,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 37,
+          "req": 85,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 37,
+          "req": 172,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타경기",
+          "supply": 37,
+          "req": 60,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000457",
+      "name": "부천대장 하우스토리 디센트(부천대장지구 A2BL) 공공분양주택",
+      "sido": "경기",
+      "unit": "부천시",
+      "noticeDate": "2026-11-12",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000457&pblancNo=2026000457",
+      "address": "경기도 부천시 오정구 대장동, 오정동, 원종동, 삼정동 일원 부천대장 공공주택지구 내 A2블록",
+      "houseTy": "059.7100A",
+      "band": "s",
+      "reside": "기타경기",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 37,
+          "req": 1296,
+          "rate": 117.82,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 37,
+          "req": 2524,
+          "rate": 249.37,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타경기",
+          "supply": 37,
+          "req": 936,
+          "rate": 317.29,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 37,
+          "req": 85,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 37,
+          "req": 172,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타경기",
+          "supply": 37,
+          "req": 60,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000457",
+      "name": "부천대장 하우스토리 디센트(부천대장지구 A2BL) 공공분양주택",
+      "sido": "경기",
+      "unit": "부천시",
+      "noticeDate": "2026-11-12",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000457&pblancNo=2026000457",
+      "address": "경기도 부천시 오정구 대장동, 오정동, 원종동, 삼정동 일원 부천대장 공공주택지구 내 A2블록",
+      "houseTy": "059.9900B",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 18,
+          "req": 538,
+          "rate": 107.6,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 18,
+          "req": 966,
+          "rate": 219.78,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타경기",
+          "supply": 18,
+          "req": 483,
+          "rate": 254,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 18,
+          "req": 25,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 18,
+          "req": 55,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타경기",
+          "supply": 18,
+          "req": 21,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000457",
+      "name": "부천대장 하우스토리 디센트(부천대장지구 A2BL) 공공분양주택",
+      "sido": "경기",
+      "unit": "부천시",
+      "noticeDate": "2026-11-12",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000457&pblancNo=2026000457",
+      "address": "경기도 부천시 오정구 대장동, 오정동, 원종동, 삼정동 일원 부천대장 공공주택지구 내 A2블록",
+      "houseTy": "059.9900B",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 18,
+          "req": 538,
+          "rate": 107.6,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 18,
+          "req": 966,
+          "rate": 219.78,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타경기",
+          "supply": 18,
+          "req": 483,
+          "rate": 254,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 18,
+          "req": 25,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 18,
+          "req": 55,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타경기",
+          "supply": 18,
+          "req": 21,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000457",
+      "name": "부천대장 하우스토리 디센트(부천대장지구 A2BL) 공공분양주택",
+      "sido": "경기",
+      "unit": "부천시",
+      "noticeDate": "2026-11-12",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000457&pblancNo=2026000457",
+      "address": "경기도 부천시 오정구 대장동, 오정동, 원종동, 삼정동 일원 부천대장 공공주택지구 내 A2블록",
+      "houseTy": "059.9900B",
+      "band": "s",
+      "reside": "기타경기",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 18,
+          "req": 538,
+          "rate": 107.6,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 18,
+          "req": 966,
+          "rate": 219.78,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타경기",
+          "supply": 18,
+          "req": 483,
+          "rate": 254,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 18,
+          "req": 25,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 18,
+          "req": 55,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타경기",
+          "supply": 18,
+          "req": 21,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000457",
+      "name": "부천대장 하우스토리 디센트(부천대장지구 A2BL) 공공분양주택",
+      "sido": "경기",
+      "unit": "부천시",
+      "noticeDate": "2026-11-12",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000457&pblancNo=2026000457",
+      "address": "경기도 부천시 오정구 대장동, 오정동, 원종동, 삼정동 일원 부천대장 공공주택지구 내 A2블록",
+      "houseTy": "059.9900C",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 3,
+          "req": 84,
+          "rate": 84,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 3,
+          "req": 114,
+          "rate": 255,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타경기",
+          "supply": 3,
+          "req": 59,
+          "rate": 142,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 3,
+          "req": 13,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 3,
+          "req": 13,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타경기",
+          "supply": 3,
+          "req": 4,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000457",
+      "name": "부천대장 하우스토리 디센트(부천대장지구 A2BL) 공공분양주택",
+      "sido": "경기",
+      "unit": "부천시",
+      "noticeDate": "2026-11-12",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000457&pblancNo=2026000457",
+      "address": "경기도 부천시 오정구 대장동, 오정동, 원종동, 삼정동 일원 부천대장 공공주택지구 내 A2블록",
+      "houseTy": "059.9900C",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 3,
+          "req": 84,
+          "rate": 84,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 3,
+          "req": 114,
+          "rate": 255,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타경기",
+          "supply": 3,
+          "req": 59,
+          "rate": 142,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 3,
+          "req": 13,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 3,
+          "req": 13,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타경기",
+          "supply": 3,
+          "req": 4,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000457",
+      "name": "부천대장 하우스토리 디센트(부천대장지구 A2BL) 공공분양주택",
+      "sido": "경기",
+      "unit": "부천시",
+      "noticeDate": "2026-11-12",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000457&pblancNo=2026000457",
+      "address": "경기도 부천시 오정구 대장동, 오정동, 원종동, 삼정동 일원 부천대장 공공주택지구 내 A2블록",
+      "houseTy": "059.9900C",
+      "band": "s",
+      "reside": "기타경기",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 3,
+          "req": 84,
+          "rate": 84,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 3,
+          "req": 114,
+          "rate": 255,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타경기",
+          "supply": 3,
+          "req": 59,
+          "rate": 142,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 3,
+          "req": 13,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 3,
+          "req": 13,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타경기",
+          "supply": 3,
+          "req": 4,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000457",
+      "name": "부천대장 하우스토리 디센트(부천대장지구 A2BL) 공공분양주택",
+      "sido": "경기",
+      "unit": "부천시",
+      "noticeDate": "2026-11-12",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000457&pblancNo=2026000457",
+      "address": "경기도 부천시 오정구 대장동, 오정동, 원종동, 삼정동 일원 부천대장 공공주택지구 내 A2블록",
+      "houseTy": "074.9800A",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 8,
+          "req": 406,
+          "rate": 203,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 8,
+          "req": 478,
+          "rate": 278.5,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타경기",
+          "supply": 8,
+          "req": 234,
+          "rate": 319,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 8,
+          "req": 20,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 8,
+          "req": 34,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타경기",
+          "supply": 8,
+          "req": 10,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000457",
+      "name": "부천대장 하우스토리 디센트(부천대장지구 A2BL) 공공분양주택",
+      "sido": "경기",
+      "unit": "부천시",
+      "noticeDate": "2026-11-12",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000457&pblancNo=2026000457",
+      "address": "경기도 부천시 오정구 대장동, 오정동, 원종동, 삼정동 일원 부천대장 공공주택지구 내 A2블록",
+      "houseTy": "074.9800A",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 8,
+          "req": 406,
+          "rate": 203,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 8,
+          "req": 478,
+          "rate": 278.5,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타경기",
+          "supply": 8,
+          "req": 234,
+          "rate": 319,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 8,
+          "req": 20,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 8,
+          "req": 34,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타경기",
+          "supply": 8,
+          "req": 10,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000457",
+      "name": "부천대장 하우스토리 디센트(부천대장지구 A2BL) 공공분양주택",
+      "sido": "경기",
+      "unit": "부천시",
+      "noticeDate": "2026-11-12",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000457&pblancNo=2026000457",
+      "address": "경기도 부천시 오정구 대장동, 오정동, 원종동, 삼정동 일원 부천대장 공공주택지구 내 A2블록",
+      "houseTy": "074.9800A",
+      "band": "m",
+      "reside": "기타경기",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 8,
+          "req": 406,
+          "rate": 203,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 8,
+          "req": 478,
+          "rate": 278.5,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타경기",
+          "supply": 8,
+          "req": 234,
+          "rate": 319,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 8,
+          "req": 20,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 8,
+          "req": 34,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타경기",
+          "supply": 8,
+          "req": 10,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000457",
+      "name": "부천대장 하우스토리 디센트(부천대장지구 A2BL) 공공분양주택",
+      "sido": "경기",
+      "unit": "부천시",
+      "noticeDate": "2026-11-12",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000457&pblancNo=2026000457",
+      "address": "경기도 부천시 오정구 대장동, 오정동, 원종동, 삼정동 일원 부천대장 공공주택지구 내 A2블록",
+      "houseTy": "084.9500A",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 16,
+          "req": 786,
+          "rate": 157.2,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 16,
+          "req": 1176,
+          "rate": 311.63,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타경기",
+          "supply": 16,
+          "req": 539,
+          "rate": 440,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 16,
+          "req": 39,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 16,
+          "req": 51,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타경기",
+          "supply": 16,
+          "req": 35,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000457",
+      "name": "부천대장 하우스토리 디센트(부천대장지구 A2BL) 공공분양주택",
+      "sido": "경기",
+      "unit": "부천시",
+      "noticeDate": "2026-11-12",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000457&pblancNo=2026000457",
+      "address": "경기도 부천시 오정구 대장동, 오정동, 원종동, 삼정동 일원 부천대장 공공주택지구 내 A2블록",
+      "houseTy": "084.9500A",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 16,
+          "req": 786,
+          "rate": 157.2,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 16,
+          "req": 1176,
+          "rate": 311.63,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타경기",
+          "supply": 16,
+          "req": 539,
+          "rate": 440,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 16,
+          "req": 39,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 16,
+          "req": 51,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타경기",
+          "supply": 16,
+          "req": 35,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000457",
+      "name": "부천대장 하우스토리 디센트(부천대장지구 A2BL) 공공분양주택",
+      "sido": "경기",
+      "unit": "부천시",
+      "noticeDate": "2026-11-12",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000457&pblancNo=2026000457",
+      "address": "경기도 부천시 오정구 대장동, 오정동, 원종동, 삼정동 일원 부천대장 공공주택지구 내 A2블록",
+      "houseTy": "084.9500A",
+      "band": "m",
+      "reside": "기타경기",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 16,
+          "req": 786,
+          "rate": 157.2,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 16,
+          "req": 1176,
+          "rate": 311.63,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타경기",
+          "supply": 16,
+          "req": 539,
+          "rate": 440,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 16,
+          "req": 39,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 16,
+          "req": 51,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타경기",
+          "supply": 16,
+          "req": 35,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    }
+  ]
+}
