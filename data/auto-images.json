@@ -262,6 +262,13 @@
       "source": "분양 홈페이지"
     },
     {
+      "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
+      "image": "https://apply.lh.or.kr/upload/Files/upload_dec/2026/HSL/12/10/2026121069879678.jpg",
+      "homepage": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1027",
+      "checkedAt": "2026-12-12",
+      "source": "LH청약플러스"
+    },
+    {
       "name": "시흥거모지구 S-1블록 공공분양(본청약)",
       "image": "https://apply.lh.or.kr/upload/Files/upload_dec/2026/HSL/10/27/2026102269101495.jpg",
       "homepage": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1027",
@@ -584,6 +591,13 @@
       "source": "분양 홈페이지"
     },
     {
+      "name": "천왕역 모아엘가 트레뷰(12차)",
+      "image": "https://xn--o39a51ut4bcye6zlnzaeep8ah72bb1o.net/img/intro_vd.jpg",
+      "homepage": "https://천왕역모아엘가트레뷰.net",
+      "checkedAt": "2026-12-12",
+      "source": "분양 홈페이지"
+    },
+    {
       "name": "청계 노르웨이숲",
       "image": "https://xn--989a62gh9h1mjj1f9xaj1y.com/assets/images/main/visual-bg-new-01.jpg",
       "homepage": "https://청계노르웨이숲.com",
@@ -830,6 +844,12 @@
       "checkedAt": "2026-12-05"
     },
     {
+      "name": "남한산성입구역 한신더휴 아르크엘",
+      "homepage": "https://arc-thehue.com",
+      "reason": "홈페이지가 열리지 않음 (접속 실패·시간 초과) · 모집공고 PDF 앞쪽 5쪽에 이미지가 없음",
+      "checkedAt": "2026-12-12"
+    },
+    {
       "name": "대방역 여의도 더로드캐슬",
       "homepage": "http://www.여의도더로드캐슬.com",
       "reason": "공용 홈페이지로 보임 (제목 \"406 Not Acceptable\"에 단지명이 없음)",
@@ -978,6 +998,12 @@
       "homepage": "http://efete-eungye.com/",
       "reason": "홈페이지가 열리지 않음 (접속 실패·시간 초과)",
       "checkedAt": "2026-12-05"
+    },
+    {
+      "name": "시흥 은계 에피트(조합원 취소분)(2회차)",
+      "homepage": "http://efete-eungye.com/",
+      "reason": "홈페이지가 열리지 않음 (접속 실패·시간 초과) · 모집공고 PDF 이미지가 기준에 맞지 않음 (가장 큰 것 335×338: 가로 335px (600px 미만))",
+      "checkedAt": "2026-12-12"
     },
     {
       "name": "시흥거모 엘가 로제비앙",

@@ -482,6 +482,12 @@
         }
       ]
     },
+    "남한산성입구역 한신더휴 아르크엘": {
+      "checkedAt": "2026-12-12",
+      "homepage": null,
+      "candidates": [],
+      "pdf": "없음: 모집공고 PDF 앞쪽 5쪽에 이미지가 없음"
+    },
     "대방역 여의도 더로드캐슬": {
       "checkedAt": "2026-11-24",
       "homepage": "http://www.여의도더로드캐슬.com",
@@ -1699,6 +1705,12 @@
       ],
       "pdf": "없음: 모집공고 PDF 이미지가 기준에 맞지 않음 (가장 큰 것 335×338: 가로 335px (600px 미만))"
     },
+    "시흥 은계 에피트(조합원 취소분)(2회차)": {
+      "checkedAt": "2026-12-12",
+      "homepage": null,
+      "candidates": [],
+      "pdf": "없음: 모집공고 PDF 이미지가 기준에 맞지 않음 (가장 큰 것 335×338: 가로 335px (600px 미만))"
+    },
     "시흥거모 엘가 로제비앙": {
       "checkedAt": "2026-11-24",
       "homepage": "http://시흥거모-엘가로제비앙.com",
@@ -1737,6 +1749,17 @@
         }
       ],
       "pdf": "없음: 모집공고 PDF 이미지가 기준에 맞지 않음 (가장 큰 것 377×374: 가로 377px (600px 미만))"
+    },
+    "시흥거모지구 A-10블록 공공분양주택(본청약)": {
+      "checkedAt": "2026-12-12",
+      "homepage": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1027",
+      "candidates": [
+        {
+          "url": "https://apply.lh.or.kr/upload/Files/upload_dec/2026/HSL/12/10/2026121069879678.jpg",
+          "width": 2362,
+          "height": 1669
+        }
+      ]
     },
     "식사 푸르지오 파크센트": {
       "checkedAt": "2026-11-24",
@@ -3480,6 +3503,44 @@
           "width": 1920,
           "height": 1080,
           "note": "단순함 (entropy 6.55 < 6.8)"
+        }
+      ]
+    },
+    "천왕역 모아엘가 트레뷰(12차)": {
+      "checkedAt": "2026-12-12",
+      "homepage": "https://천왕역모아엘가트레뷰.net",
+      "candidates": [
+        {
+          "url": "https://xn--o39a51ut4bcye6zlnzaeep8ah72bb1o.net/sub/complex.jpg",
+          "width": 1100,
+          "height": 1971,
+          "note": "비율 0.56 (1.2~2.2 밖)"
+        },
+        {
+          "url": "https://xn--o39a51ut4bcye6zlnzaeep8ah72bb1o.net/img/intro_vd.jpg",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "url": "https://xn--o39a51ut4bcye6zlnzaeep8ah72bb1o.net/sub/m/complex.jpg",
+          "width": 720,
+          "height": 2746,
+          "note": "가로 720px (800px 미만)"
+        },
+        {
+          "url": "https://xn--o39a51ut4bcye6zlnzaeep8ah72bb1o.net/img/unit_bg.jpg",
+          "width": 1920,
+          "height": 1000
+        },
+        {
+          "url": "https://i.vimeocdn.com/video/2205822452-9fe7dfa461f614932ada05ad34d996bfce14cfa4860f90cbc2671817c62268e4-d?mw=1600&mh=900",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "url": "https://xn--o39a51ut4bcye6zlnzaeep8ah72bb1o.net/img/complex_img.jpg",
+          "width": 1237,
+          "height": 875
         }
       ]
     },
