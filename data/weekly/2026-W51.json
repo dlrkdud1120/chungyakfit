@@ -1,0 +1,2897 @@
+{
+  "_설명": "scripts/weekly-data.ts(GitHub Actions)가 매주 만드는 파일입니다. 직접 고치지 마세요. 홈 '이번 주 청약 소식' 팝업이 이 파일을 먼저 읽습니다.",
+  "week": "2026-W51",
+  "start": "2026-12-14",
+  "end": "2026-12-20",
+  "generatedAt": "2026-12-14T09:20:22.815Z",
+  "tipIndex": 1,
+  "notices": [
+    {
+      "houseManageNo": "2026000621",
+      "name": "의정부법조타운지구 S1블록 공공분양주택",
+      "region": "경기",
+      "unit": "의정부시",
+      "address": "경기도 의정부시 고산동 698번지 일원 의정부법조타운 공공주택지구 내 S1블록",
+      "kind": "APT",
+      "supplyKind": "국민",
+      "noticeDate": "2026-12-04",
+      "receiptStart": "2026-12-15",
+      "receiptEnd": "2026-12-18",
+      "winnerDate": "2027-01-06",
+      "overheated": false,
+      "schedule": {
+        "special": null,
+        "rank1": {
+          "start": "2026-12-15",
+          "end": "2026-12-16"
+        },
+        "rank1Areas": [
+          "해당지역 12.15~12.16",
+          "기타지역 12.15~12.16"
+        ],
+        "rank2": {
+          "start": "2026-12-17",
+          "end": "2026-12-18"
+        },
+        "rank2Areas": [
+          "해당지역 12.17~12.18",
+          "기타지역 12.17~12.18"
+        ],
+        "winner": "2027-01-06",
+        "contract": "2027-03-25"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": true,
+        "정비사업": false,
+        "공공주택지구": true,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://apply.lh.or.kr",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000621&pblancNo=2026000621",
+      "builder": "남광토건(주), 경안종합건설(주), (주)창조종합건설",
+      "developer": "한국토지주택공사 경기북부지역본부",
+      "types": [
+        {
+          "type": "059.0000A",
+          "supply": 49,
+          "special": 144,
+          "topAmount": 44807,
+          "specialKinds": {
+            "newborn": 38,
+            "newlywed": 19,
+            "first": 29,
+            "multichild": 19,
+            "parents": 6,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.0000B",
+          "supply": 20,
+          "special": 53,
+          "topAmount": 44770,
+          "specialKinds": {
+            "newborn": 14,
+            "newlywed": 7,
+            "first": 11,
+            "multichild": 7,
+            "parents": 2,
+            "youth": 0
+          }
+        },
+        {
+          "type": "074.0000A",
+          "supply": 8,
+          "special": 30,
+          "topAmount": 54283,
+          "specialKinds": {
+            "newborn": 8,
+            "newlywed": 4,
+            "first": 6,
+            "multichild": 4,
+            "parents": 1,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.0000A",
+          "supply": 11,
+          "special": 39,
+          "topAmount": 61581,
+          "specialKinds": {
+            "newborn": 10,
+            "newlywed": 5,
+            "first": 8,
+            "multichild": 5,
+            "parents": 2,
+            "youth": 0
+          }
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000617",
+      "name": "의정부법조타운지구 S3블록 공공분양주택",
+      "region": "경기",
+      "unit": "의정부시",
+      "address": "경기도 의정부시 고산동 536번지 일원 의정부법조타운 공공주택지구 내 S3블록",
+      "kind": "APT",
+      "supplyKind": "국민",
+      "noticeDate": "2026-12-04",
+      "receiptStart": "2026-12-15",
+      "receiptEnd": "2026-12-18",
+      "winnerDate": "2027-01-05",
+      "overheated": false,
+      "schedule": {
+        "special": null,
+        "rank1": {
+          "start": "2026-12-15",
+          "end": "2026-12-16"
+        },
+        "rank1Areas": [
+          "해당지역 12.15~12.16",
+          "기타지역 12.15~12.16"
+        ],
+        "rank2": {
+          "start": "2026-12-17",
+          "end": "2026-12-18"
+        },
+        "rank2Areas": [
+          "해당지역 12.17~12.18",
+          "기타지역 12.17~12.18"
+        ],
+        "winner": "2027-01-05",
+        "contract": "2027-03-25"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": true,
+        "정비사업": false,
+        "공공주택지구": true,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://apply.lh.or.kr/",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617",
+      "builder": "디엘건설 주식회사, (주) 대림",
+      "developer": "한국토지주택공사 경기북부지역본부",
+      "types": [
+        {
+          "type": "059.0000A",
+          "supply": 70,
+          "special": 199,
+          "topAmount": 44831,
+          "specialKinds": {
+            "newborn": 54,
+            "newlywed": 26,
+            "first": 40,
+            "multichild": 26,
+            "parents": 8,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.0000B",
+          "supply": 38,
+          "special": 105,
+          "topAmount": 44794,
+          "specialKinds": {
+            "newborn": 28,
+            "newlywed": 14,
+            "first": 21,
+            "multichild": 14,
+            "parents": 4,
+            "youth": 0
+          }
+        },
+        {
+          "type": "081.0000A",
+          "supply": 20,
+          "special": 66,
+          "topAmount": 59352,
+          "specialKinds": {
+            "newborn": 17,
+            "newlywed": 9,
+            "first": 13,
+            "multichild": 9,
+            "parents": 3,
+            "youth": 0
+          }
+        },
+        {
+          "type": "081.0000B",
+          "supply": 11,
+          "special": 35,
+          "topAmount": 59374,
+          "specialKinds": {
+            "newborn": 9,
+            "newlywed": 5,
+            "first": 7,
+            "multichild": 5,
+            "parents": 1,
+            "youth": 0
+          }
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000595",
+      "name": "용인반도체클러스터 라온프라이빗 파크원",
+      "region": "경기",
+      "unit": "용인시",
+      "address": "경기도 용인시 처인구 원삼면 용인반도체클러스터 일반산업단지 D2BL",
+      "kind": "APT",
+      "supplyKind": "민영",
+      "noticeDate": "2026-12-04",
+      "receiptStart": "2026-12-14",
+      "receiptEnd": "2026-12-17",
+      "winnerDate": "2026-12-23",
+      "overheated": false,
+      "schedule": {
+        "special": {
+          "start": "2026-12-14",
+          "end": "2026-12-15"
+        },
+        "rank1": {
+          "start": "2026-12-16",
+          "end": "2026-12-16"
+        },
+        "rank1Areas": [
+          "해당지역 12.16",
+          "기타지역 12.16"
+        ],
+        "rank2": {
+          "start": "2026-12-17",
+          "end": "2026-12-17"
+        },
+        "rank2Areas": [
+          "해당지역 12.17",
+          "기타지역 12.17"
+        ],
+        "winner": "2026-12-23",
+        "contract": "2027-01-04"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": true,
+        "정비사업": false,
+        "공공주택지구": false,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "http://yongin-raon.com",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595",
+      "builder": "라온건설(주)",
+      "developer": "코리아신탁(주)",
+      "types": [
+        {
+          "type": "059.9800A",
+          "supply": 9,
+          "special": 201,
+          "topAmount": 43950,
+          "specialKinds": {
+            "newborn": 21,
+            "newlywed": 32,
+            "first": 36,
+            "multichild": 21,
+            "parents": 7,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.9800B",
+          "supply": 3,
+          "special": 133,
+          "topAmount": 43000,
+          "specialKinds": {
+            "newborn": 14,
+            "newlywed": 21,
+            "first": 24,
+            "multichild": 14,
+            "parents": 5,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.9800",
+          "supply": 8,
+          "special": 210,
+          "topAmount": 56130,
+          "specialKinds": {
+            "newborn": 22,
+            "newlywed": 33,
+            "first": 38,
+            "multichild": 22,
+            "parents": 7,
+            "youth": 0
+          }
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000619",
+      "name": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
+      "region": "경기",
+      "unit": "용인시",
+      "address": "경기도 용인시 처인구 양지읍 양지리 산105-8번지 일원",
+      "kind": "APT",
+      "supplyKind": "민영",
+      "noticeDate": "2026-12-03",
+      "receiptStart": "2026-12-14",
+      "receiptEnd": "2026-12-15",
+      "winnerDate": "2026-12-21",
+      "overheated": false,
+      "schedule": {
+        "special": null,
+        "rank1": {
+          "start": "2026-12-14",
+          "end": "2026-12-14"
+        },
+        "rank1Areas": [
+          "해당지역 12.14",
+          "기타지역 12.14"
+        ],
+        "rank2": {
+          "start": "2026-12-15",
+          "end": "2026-12-15"
+        },
+        "rank2Areas": [
+          "해당지역 12.15",
+          "기타지역 12.15"
+        ],
+        "winner": "2026-12-21",
+        "contract": "2027-01-04"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": false,
+        "정비사업": false,
+        "공공주택지구": false,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://www.starhills-yg.co.kr",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619",
+      "builder": "(주)서희건설",
+      "developer": "양지지구 2블럭 지역주택조합",
+      "types": [
+        {
+          "type": "059.9671A",
+          "supply": 2,
+          "special": 0,
+          "topAmount": 43100,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.9960B",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 41900,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "069.9865A",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 47000,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.9999A",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 56200,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000547",
+      "name": "서초 롯데캐슬 아트팰리스",
+      "region": "서울",
+      "unit": "서초구",
+      "address": "서울특별시 서초구 서초동 1448번지",
+      "kind": "APT",
+      "supplyKind": "민영",
+      "noticeDate": "2026-12-03",
+      "receiptStart": "2026-12-14",
+      "receiptEnd": "2026-12-17",
+      "winnerDate": "2026-12-23",
+      "overheated": true,
+      "schedule": {
+        "special": {
+          "start": "2026-12-14",
+          "end": "2026-12-14"
+        },
+        "rank1": {
+          "start": "2026-12-15",
+          "end": "2026-12-16"
+        },
+        "rank1Areas": [
+          "해당지역 12.15",
+          "기타지역 12.16"
+        ],
+        "rank2": {
+          "start": "2026-12-17",
+          "end": "2026-12-17"
+        },
+        "rank2Areas": [
+          "해당지역 12.17",
+          "기타지역 12.17"
+        ],
+        "winner": "2026-12-23",
+        "contract": "2027-01-04"
+      },
+      "regulations": {
+        "투기과열지구": true,
+        "조정대상지역": true,
+        "분양가상한제": true,
+        "정비사업": false,
+        "공공주택지구": false,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://www.lottecastle.co.kr",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
+      "builder": "롯데건설(주)",
+      "developer": "주식회사 하나자산신탁",
+      "types": [
+        {
+          "type": "035.3230",
+          "supply": 16,
+          "special": 8,
+          "topAmount": 88350,
+          "specialKinds": {
+            "newborn": 2,
+            "newlywed": 3,
+            "first": 1,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "037.9190A",
+          "supply": 16,
+          "special": 8,
+          "topAmount": 101820,
+          "specialKinds": {
+            "newborn": 2,
+            "newlywed": 3,
+            "first": 1,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "037.8344B",
+          "supply": 19,
+          "special": 12,
+          "topAmount": 101970,
+          "specialKinds": {
+            "newborn": 3,
+            "newlywed": 4,
+            "first": 2,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "037.6645C",
+          "supply": 14,
+          "special": 8,
+          "topAmount": 100480,
+          "specialKinds": {
+            "newborn": 2,
+            "newlywed": 3,
+            "first": 1,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "039.9628B",
+          "supply": 18,
+          "special": 13,
+          "topAmount": 109260,
+          "specialKinds": {
+            "newborn": 3,
+            "newlywed": 4,
+            "first": 2,
+            "multichild": 0,
+            "parents": 1,
+            "youth": 0
+          }
+        },
+        {
+          "type": "046.7159",
+          "supply": 9,
+          "special": 5,
+          "topAmount": 117340,
+          "specialKinds": {
+            "newborn": 1,
+            "newlywed": 2,
+            "first": 0,
+            "multichild": 1,
+            "parents": 0,
+            "youth": 0
+          }
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000618",
+      "name": "의왕역 한신더휴(조합원 취소분)",
+      "region": "경기",
+      "unit": "의왕시",
+      "address": "경기도 의왕시 삼동 244-1번지 일원",
+      "kind": "APT",
+      "supplyKind": "민영",
+      "noticeDate": "2026-12-02",
+      "receiptStart": "2026-12-14",
+      "receiptEnd": "2026-12-17",
+      "winnerDate": "2026-12-23",
+      "overheated": true,
+      "schedule": {
+        "special": {
+          "start": "2026-12-14",
+          "end": "2026-12-14"
+        },
+        "rank1": {
+          "start": "2026-12-15",
+          "end": "2026-12-16"
+        },
+        "rank1Areas": [
+          "해당지역 12.15",
+          "기타지역 12.16"
+        ],
+        "rank2": {
+          "start": "2026-12-17",
+          "end": "2026-12-17"
+        },
+        "rank2Areas": [
+          "해당지역 12.17",
+          "기타지역 12.17"
+        ],
+        "winner": "2026-12-23",
+        "contract": "2027-01-04"
+      },
+      "regulations": {
+        "투기과열지구": true,
+        "조정대상지역": true,
+        "분양가상한제": false,
+        "정비사업": false,
+        "공공주택지구": false,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://의왕역한신더휴.kr",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618",
+      "builder": "한신공영(주)",
+      "developer": "우성4차아파트 및 주변가로주택정비사업조합",
+      "types": [
+        {
+          "type": "049.9881",
+          "supply": 1,
+          "special": 2,
+          "topAmount": 55700,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 1,
+            "first": 1,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.9942A",
+          "supply": 2,
+          "special": 2,
+          "topAmount": 73500,
+          "specialKinds": {
+            "newborn": 1,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "074.9930",
+          "supply": 2,
+          "special": 1,
+          "topAmount": 86200,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 1,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.9956A",
+          "supply": 5,
+          "special": 1,
+          "topAmount": 96200,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 1,
+            "parents": 0,
+            "youth": 0
+          }
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000612",
+      "name": "용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)",
+      "region": "경기",
+      "unit": "용인시",
+      "address": "경기도 용인시 처인구 원삼면 용인 반도체 클러스터 일반산업단지 D1-2BL",
+      "kind": "APT",
+      "supplyKind": "민영",
+      "noticeDate": "2026-11-27",
+      "receiptStart": "2026-12-07",
+      "receiptEnd": "2026-12-10",
+      "winnerDate": "2026-12-16",
+      "overheated": false,
+      "schedule": {
+        "special": {
+          "start": "2026-12-07",
+          "end": "2026-12-08"
+        },
+        "rank1": {
+          "start": "2026-12-09",
+          "end": "2026-12-09"
+        },
+        "rank1Areas": [
+          "해당지역 12.9",
+          "기타지역 12.9"
+        ],
+        "rank2": {
+          "start": "2026-12-10",
+          "end": "2026-12-10"
+        },
+        "rank2Areas": [
+          "해당지역 12.10",
+          "기타지역 12.10"
+        ],
+        "winner": "2026-12-16",
+        "contract": "2026-12-28"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": true,
+        "정비사업": false,
+        "공공주택지구": false,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://용인동일하이빌파크밸리2단지.com",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000612&pblancNo=2026000612",
+      "builder": "(주)동일토건",
+      "developer": "(주)디케이이엔씨",
+      "types": [
+        {
+          "type": "059.9390A",
+          "supply": 36,
+          "special": 214,
+          "topAmount": 44300,
+          "specialKinds": {
+            "newborn": 25,
+            "newlywed": 38,
+            "first": 43,
+            "multichild": 25,
+            "parents": 8,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.8977B",
+          "supply": 16,
+          "special": 103,
+          "topAmount": 43200,
+          "specialKinds": {
+            "newborn": 12,
+            "newlywed": 18,
+            "first": 21,
+            "multichild": 12,
+            "parents": 4,
+            "youth": 0
+          }
+        },
+        {
+          "type": "071.8211B",
+          "supply": 14,
+          "special": 102,
+          "topAmount": 49500,
+          "specialKinds": {
+            "newborn": 12,
+            "newlywed": 18,
+            "first": 20,
+            "multichild": 12,
+            "parents": 4,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.7577A",
+          "supply": 23,
+          "special": 153,
+          "topAmount": 56800,
+          "specialKinds": {
+            "newborn": 18,
+            "newlywed": 27,
+            "first": 30,
+            "multichild": 18,
+            "parents": 6,
+            "youth": 0
+          }
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000591",
+      "name": "소사 휴먼빌",
+      "region": "경기",
+      "unit": "부천시",
+      "address": "경기도 부천시 소사구 소사본동 277-30번지 일원",
+      "kind": "APT",
+      "supplyKind": "민영",
+      "noticeDate": "2026-11-20",
+      "receiptStart": "2026-11-30",
+      "receiptEnd": "2026-12-02",
+      "winnerDate": "2026-12-08",
+      "overheated": false,
+      "schedule": {
+        "special": {
+          "start": "2026-11-30",
+          "end": "2026-11-30"
+        },
+        "rank1": {
+          "start": "2026-12-01",
+          "end": "2026-12-01"
+        },
+        "rank1Areas": [
+          "해당지역 12.1",
+          "기타지역 12.1"
+        ],
+        "rank2": {
+          "start": "2026-12-02",
+          "end": "2026-12-02"
+        },
+        "rank2Areas": [
+          "해당지역 12.2",
+          "기타지역 12.2"
+        ],
+        "winner": "2026-12-08",
+        "contract": "2026-12-21"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": false,
+        "정비사업": false,
+        "공공주택지구": false,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://www.소사휴먼빌.com",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000591&pblancNo=2026000591",
+      "builder": "일신건영(주)",
+      "developer": "소사본동277의30번지일원가로주택정비사업조합",
+      "types": [
+        {
+          "type": "059.9906A",
+          "supply": 4,
+          "special": 5,
+          "topAmount": 55932,
+          "specialKinds": {
+            "newborn": 1,
+            "newlywed": 1,
+            "first": 1,
+            "multichild": 1,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.2735B",
+          "supply": 6,
+          "special": 6,
+          "topAmount": 54986,
+          "specialKinds": {
+            "newborn": 1,
+            "newlywed": 2,
+            "first": 1,
+            "multichild": 1,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.2599C",
+          "supply": 2,
+          "special": 0,
+          "topAmount": 55051,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.1615D",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 49355,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.5869A",
+          "supply": 4,
+          "special": 6,
+          "topAmount": 78256,
+          "specialKinds": {
+            "newborn": 1,
+            "newlywed": 2,
+            "first": 1,
+            "multichild": 1,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.6433B",
+          "supply": 4,
+          "special": 6,
+          "topAmount": 78307,
+          "specialKinds": {
+            "newborn": 1,
+            "newlywed": 2,
+            "first": 1,
+            "multichild": 1,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.9848C",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 78847,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000585",
+      "name": "고양 한신더휴 퍼스트원",
+      "region": "경기",
+      "unit": "고양시",
+      "address": "경기도 고양시 덕양구 행신동 173-1번지 일원",
+      "kind": "APT",
+      "supplyKind": "민영",
+      "noticeDate": "2026-11-19",
+      "receiptStart": "2026-11-30",
+      "receiptEnd": "2026-12-02",
+      "winnerDate": "2026-12-09",
+      "overheated": false,
+      "schedule": {
+        "special": {
+          "start": "2026-11-30",
+          "end": "2026-11-30"
+        },
+        "rank1": {
+          "start": "2026-12-01",
+          "end": "2026-12-01"
+        },
+        "rank1Areas": [
+          "해당지역 12.1",
+          "기타지역 12.1"
+        ],
+        "rank2": {
+          "start": "2026-12-02",
+          "end": "2026-12-02"
+        },
+        "rank2Areas": [
+          "해당지역 12.2",
+          "기타지역 12.2"
+        ],
+        "winner": "2026-12-09",
+        "contract": "2026-12-21"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": false,
+        "정비사업": true,
+        "공공주택지구": false,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://gy-thehue.com",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000585&pblancNo=2026000585",
+      "builder": "한신공영 주식회사",
+      "developer": "행신2의1구역재건축정비사업조합",
+      "types": [
+        {
+          "type": "059.8728",
+          "supply": 7,
+          "special": 19,
+          "topAmount": 64472,
+          "specialKinds": {
+            "newborn": 4,
+            "newlywed": 5,
+            "first": 3,
+            "multichild": 3,
+            "parents": 1,
+            "youth": 0
+          }
+        },
+        {
+          "type": "071.9348",
+          "supply": 21,
+          "special": 24,
+          "topAmount": 72944,
+          "specialKinds": {
+            "newborn": 4,
+            "newlywed": 6,
+            "first": 3,
+            "multichild": 4,
+            "parents": 2,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.9614",
+          "supply": 13,
+          "special": 18,
+          "topAmount": 84579,
+          "specialKinds": {
+            "newborn": 3,
+            "newlywed": 5,
+            "first": 2,
+            "multichild": 4,
+            "parents": 1,
+            "youth": 0
+          }
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000575",
+      "name": "왕숙 한신더휴 센텀(남양주 왕숙 A-17BL) 공공분양주택",
+      "region": "경기",
+      "unit": "남양주시",
+      "address": "경기도 남양주시 진건읍 진관리 일원 남양주 왕숙 공공주택지구 A-17BL",
+      "kind": "APT",
+      "supplyKind": "국민",
+      "noticeDate": "2026-11-19",
+      "receiptStart": "2026-11-30",
+      "receiptEnd": "2026-12-02",
+      "winnerDate": "2026-12-08",
+      "overheated": false,
+      "schedule": {
+        "special": {
+          "start": "2026-11-30",
+          "end": "2026-11-30"
+        },
+        "rank1": {
+          "start": "2026-12-01",
+          "end": "2026-12-01"
+        },
+        "rank1Areas": [
+          "해당지역 12.1",
+          "기타경기 12.1",
+          "기타지역 12.1"
+        ],
+        "rank2": {
+          "start": "2026-12-02",
+          "end": "2026-12-02"
+        },
+        "rank2Areas": [
+          "해당지역 12.2",
+          "기타경기 12.2",
+          "기타지역 12.2"
+        ],
+        "winner": "2026-12-08",
+        "contract": "2027-02-15"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": true,
+        "정비사업": false,
+        "공공주택지구": true,
+        "대규모택지개발지구": true,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://ws-thehue.com",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000575&pblancNo=2026000575",
+      "builder": "한신공영(주),쌍용건설(주),(주)대승글로벌,(주)고덕종합건설,(주)지아이",
+      "developer": "한신공영(주)",
+      "types": [
+        {
+          "type": "059.9600A",
+          "supply": 57,
+          "special": 184,
+          "topAmount": 60750,
+          "specialKinds": {
+            "newborn": 42,
+            "newlywed": 22,
+            "first": 33,
+            "multichild": 22,
+            "parents": 7,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.7100B",
+          "supply": 15,
+          "special": 48,
+          "topAmount": 60496,
+          "specialKinds": {
+            "newborn": 12,
+            "newlywed": 6,
+            "first": 9,
+            "multichild": 6,
+            "parents": 2,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.1400C",
+          "supply": 19,
+          "special": 56,
+          "topAmount": 59919,
+          "specialKinds": {
+            "newborn": 16,
+            "newlywed": 6,
+            "first": 12,
+            "multichild": 6,
+            "parents": 2,
+            "youth": 0
+          }
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026820015",
+      "name": "시흥 거모 아테라(시흥거모 A-6BL) 신혼희망타운(공공분양)(본청약)",
+      "region": "경기",
+      "unit": "시흥시",
+      "address": "경기도 시흥시 거모지구 내 A-6블록",
+      "kind": "신혼희망타운",
+      "supplyKind": "국민",
+      "noticeDate": "2026-11-06",
+      "receiptStart": "2026-11-16",
+      "receiptEnd": "2026-11-27",
+      "winnerDate": "2026-12-08",
+      "overheated": false,
+      "schedule": {
+        "special": null,
+        "rank1": {
+          "start": "2026-11-16",
+          "end": "2026-11-26"
+        },
+        "rank1Areas": [
+          "해당지역 11.16~11.26",
+          "기타경기 11.16~11.26",
+          "기타지역 11.16~11.26"
+        ],
+        "rank2": {
+          "start": "2026-11-27",
+          "end": "2026-11-27"
+        },
+        "rank2Areas": [
+          "해당지역 11.27",
+          "기타경기 11.27",
+          "기타지역 11.27"
+        ],
+        "winner": "2026-12-08",
+        "contract": "2027-03-11"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": true,
+        "정비사업": false,
+        "공공주택지구": true,
+        "대규모택지개발지구": true,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://apply.lh.or.kr",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820015&pblancNo=2026820015",
+      "builder": "금호건설 주식회사",
+      "developer": "한국토지주택공사경기남부지역본부",
+      "types": [
+        {
+          "type": "055.0000A",
+          "supply": 0,
+          "special": 277,
+          "topAmount": 43390,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.0000A",
+          "supply": 0,
+          "special": 26,
+          "topAmount": 46436,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.0000B",
+          "supply": 0,
+          "special": 24,
+          "topAmount": 46359,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.0000C",
+          "supply": 0,
+          "special": 29,
+          "topAmount": 46328,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        }
+      ]
+    }
+  ],
+  "remndr": [
+    {
+      "houseManageNo": "2026910314",
+      "name": "천왕역 모아엘가 트레뷰(12차)",
+      "region": "서울",
+      "unit": "구로구",
+      "address": "서울특별시 구로구 오리로 1165",
+      "homepage": "https://천왕역모아엘가트레뷰.net",
+      "developer": "주식회사 이레에이치앤씨",
+      "kind": "무순위",
+      "noticeDate": "2026-12-10",
+      "receiptStart": "2026-12-15",
+      "receiptEnd": "2026-12-15",
+      "winnerDate": "2026-12-18",
+      "contractDate": "2026-12-21",
+      "supply": 18,
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910314&pblancNo=2026910314",
+      "types": [
+        {
+          "type": "084.5396A",
+          "supply": 12,
+          "special": 0,
+          "topAmount": 107600
+        },
+        {
+          "type": "084.8949B",
+          "supply": 6,
+          "special": 0,
+          "topAmount": 108600
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026910315",
+      "name": "중앙하이츠 구성 플랫폼시티",
+      "region": "경기",
+      "unit": "용인시",
+      "address": "경기도 용인시 기흥구 마북동 298-1번지 일원",
+      "homepage": "https://www.중앙하이츠구성플랫폼시티.com",
+      "developer": "마북동298의1번지일원가로주택정비사업조합",
+      "kind": "무순위",
+      "noticeDate": "2026-12-09",
+      "receiptStart": "2026-12-14",
+      "receiptEnd": "2026-12-14",
+      "winnerDate": "2026-12-17",
+      "contractDate": "2026-12-22",
+      "supply": 21,
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910315&pblancNo=2026910315",
+      "types": [
+        {
+          "type": "059.9670A",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 57730
+        },
+        {
+          "type": "074.9857",
+          "supply": 6,
+          "special": 0,
+          "topAmount": 75080
+        },
+        {
+          "type": "079.9780",
+          "supply": 9,
+          "special": 0,
+          "topAmount": 82270
+        },
+        {
+          "type": "084.9932",
+          "supply": 5,
+          "special": 0,
+          "topAmount": 85210
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026910320",
+      "name": "평택 고덕 우미 린 더 프리미어",
+      "region": "경기",
+      "unit": "평택시",
+      "address": "경기도 평택시 고덕 국제화계획지구 내 Abc-33블록",
+      "homepage": "https://pg2.lynn.co.kr/",
+      "developer": "우미건설(주),지에스건설(주),이에스아이주식회사",
+      "kind": "무순위",
+      "noticeDate": "2026-12-08",
+      "receiptStart": "2026-12-14",
+      "receiptEnd": "2026-12-14",
+      "winnerDate": "2026-12-17",
+      "contractDate": "2026-12-22",
+      "supply": 5,
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910320&pblancNo=2026910320",
+      "types": [
+        {
+          "type": "111.5911A",
+          "supply": 5,
+          "special": 0,
+          "topAmount": 66760
+        }
+      ]
+    }
+  ],
+  "lastWeekRows": [
+    {
+      "no": "2026000591",
+      "name": "소사 휴먼빌",
+      "sido": "경기",
+      "unit": "부천시",
+      "noticeDate": "2026-11-20",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000591&pblancNo=2026000591",
+      "address": "경기도 부천시 소사구 소사본동 277-30번지 일원",
+      "houseTy": "059.9906A",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 4,
+          "req": 2,
+          "rate": null,
+          "shortage": 2
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 4,
+          "req": 7,
+          "rate": 3.5,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 4,
+          "req": 1,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 4,
+          "req": 3,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000591",
+      "name": "소사 휴먼빌",
+      "sido": "경기",
+      "unit": "부천시",
+      "noticeDate": "2026-11-20",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000591&pblancNo=2026000591",
+      "address": "경기도 부천시 소사구 소사본동 277-30번지 일원",
+      "houseTy": "059.9906A",
+      "band": "s",
+      "reside": "기타지역",
+      "min": 35,
+      "avg": 35,
+      "max": 35,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 4,
+          "req": 2,
+          "rate": null,
+          "shortage": 2
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 4,
+          "req": 7,
+          "rate": 3.5,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 4,
+          "req": 1,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 4,
+          "req": 3,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000591",
+      "name": "소사 휴먼빌",
+      "sido": "경기",
+      "unit": "부천시",
+      "noticeDate": "2026-11-20",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000591&pblancNo=2026000591",
+      "address": "경기도 부천시 소사구 소사본동 277-30번지 일원",
+      "houseTy": "059.2735B",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 9,
+          "req": 0,
+          "rate": null,
+          "shortage": 9
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 9,
+          "req": 8,
+          "rate": null,
+          "shortage": 1
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 9,
+          "req": 0,
+          "rate": null,
+          "shortage": 1
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 9,
+          "req": 1,
+          "rate": 1,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000591",
+      "name": "소사 휴먼빌",
+      "sido": "경기",
+      "unit": "부천시",
+      "noticeDate": "2026-11-20",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000591&pblancNo=2026000591",
+      "address": "경기도 부천시 소사구 소사본동 277-30번지 일원",
+      "houseTy": "059.2735B",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 9,
+          "req": 0,
+          "rate": null,
+          "shortage": 9
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 9,
+          "req": 8,
+          "rate": null,
+          "shortage": 1
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 9,
+          "req": 0,
+          "rate": null,
+          "shortage": 1
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 9,
+          "req": 1,
+          "rate": 1,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000591",
+      "name": "소사 휴먼빌",
+      "sido": "경기",
+      "unit": "부천시",
+      "noticeDate": "2026-11-20",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000591&pblancNo=2026000591",
+      "address": "경기도 부천시 소사구 소사본동 277-30번지 일원",
+      "houseTy": "059.2599C",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 2,
+          "req": 1,
+          "rate": null,
+          "shortage": 1
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 2,
+          "req": 1,
+          "rate": 1,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 2,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 2,
+          "req": 1,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000591",
+      "name": "소사 휴먼빌",
+      "sido": "경기",
+      "unit": "부천시",
+      "noticeDate": "2026-11-20",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000591&pblancNo=2026000591",
+      "address": "경기도 부천시 소사구 소사본동 277-30번지 일원",
+      "houseTy": "059.2599C",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 2,
+          "req": 1,
+          "rate": null,
+          "shortage": 1
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 2,
+          "req": 1,
+          "rate": 1,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 2,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 2,
+          "req": 1,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000591",
+      "name": "소사 휴먼빌",
+      "sido": "경기",
+      "unit": "부천시",
+      "noticeDate": "2026-11-20",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000591&pblancNo=2026000591",
+      "address": "경기도 부천시 소사구 소사본동 277-30번지 일원",
+      "houseTy": "059.1615D",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": 1
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 1,
+          "req": 3,
+          "rate": 3,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 1,
+          "req": 1,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 1,
+          "req": 2,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000591",
+      "name": "소사 휴먼빌",
+      "sido": "경기",
+      "unit": "부천시",
+      "noticeDate": "2026-11-20",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000591&pblancNo=2026000591",
+      "address": "경기도 부천시 소사구 소사본동 277-30번지 일원",
+      "houseTy": "059.1615D",
+      "band": "s",
+      "reside": "기타지역",
+      "min": 30,
+      "avg": 30,
+      "max": 30,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": 1
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 1,
+          "req": 3,
+          "rate": 3,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 1,
+          "req": 1,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 1,
+          "req": 2,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000591",
+      "name": "소사 휴먼빌",
+      "sido": "경기",
+      "unit": "부천시",
+      "noticeDate": "2026-11-20",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000591&pblancNo=2026000591",
+      "address": "경기도 부천시 소사구 소사본동 277-30번지 일원",
+      "houseTy": "084.5869A",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 9,
+          "req": 0,
+          "rate": null,
+          "shortage": 9
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 9,
+          "req": 1,
+          "rate": null,
+          "shortage": 8
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 9,
+          "req": 3,
+          "rate": null,
+          "shortage": 5
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 9,
+          "req": 6,
+          "rate": 1.2,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000591",
+      "name": "소사 휴먼빌",
+      "sido": "경기",
+      "unit": "부천시",
+      "noticeDate": "2026-11-20",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000591&pblancNo=2026000591",
+      "address": "경기도 부천시 소사구 소사본동 277-30번지 일원",
+      "houseTy": "084.5869A",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 9,
+          "req": 0,
+          "rate": null,
+          "shortage": 9
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 9,
+          "req": 1,
+          "rate": null,
+          "shortage": 8
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 9,
+          "req": 3,
+          "rate": null,
+          "shortage": 5
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 9,
+          "req": 6,
+          "rate": 1.2,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000591",
+      "name": "소사 휴먼빌",
+      "sido": "경기",
+      "unit": "부천시",
+      "noticeDate": "2026-11-20",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000591&pblancNo=2026000591",
+      "address": "경기도 부천시 소사구 소사본동 277-30번지 일원",
+      "houseTy": "084.6433B",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 9,
+          "req": 1,
+          "rate": null,
+          "shortage": 8
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 9,
+          "req": 2,
+          "rate": null,
+          "shortage": 6
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 9,
+          "req": 1,
+          "rate": null,
+          "shortage": 5
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 9,
+          "req": 3,
+          "rate": null,
+          "shortage": 2
+        }
+      ]
+    },
+    {
+      "no": "2026000591",
+      "name": "소사 휴먼빌",
+      "sido": "경기",
+      "unit": "부천시",
+      "noticeDate": "2026-11-20",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000591&pblancNo=2026000591",
+      "address": "경기도 부천시 소사구 소사본동 277-30번지 일원",
+      "houseTy": "084.6433B",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 9,
+          "req": 1,
+          "rate": null,
+          "shortage": 8
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 9,
+          "req": 2,
+          "rate": null,
+          "shortage": 6
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 9,
+          "req": 1,
+          "rate": null,
+          "shortage": 5
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 9,
+          "req": 3,
+          "rate": null,
+          "shortage": 2
+        }
+      ]
+    },
+    {
+      "no": "2026000591",
+      "name": "소사 휴먼빌",
+      "sido": "경기",
+      "unit": "부천시",
+      "noticeDate": "2026-11-20",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000591&pblancNo=2026000591",
+      "address": "경기도 부천시 소사구 소사본동 277-30번지 일원",
+      "houseTy": "084.9848C",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 1,
+          "req": 1,
+          "rate": 1,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000591",
+      "name": "소사 휴먼빌",
+      "sido": "경기",
+      "unit": "부천시",
+      "noticeDate": "2026-11-20",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000591&pblancNo=2026000591",
+      "address": "경기도 부천시 소사구 소사본동 277-30번지 일원",
+      "houseTy": "084.9848C",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 1,
+          "req": 1,
+          "rate": 1,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000585",
+      "name": "고양 한신더휴 퍼스트원",
+      "sido": "경기",
+      "unit": "고양시",
+      "noticeDate": "2026-11-19",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000585&pblancNo=2026000585",
+      "address": "경기도 고양시 덕양구 행신동 173-1번지 일원",
+      "houseTy": "059.8728",
+      "band": "s",
+      "reside": "해당지역",
+      "min": 55,
+      "avg": 58.67,
+      "max": 63,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 7,
+          "req": 111,
+          "rate": 15.86,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 7,
+          "req": 203,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 7,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 7,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000585",
+      "name": "고양 한신더휴 퍼스트원",
+      "sido": "경기",
+      "unit": "고양시",
+      "noticeDate": "2026-11-19",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000585&pblancNo=2026000585",
+      "address": "경기도 고양시 덕양구 행신동 173-1번지 일원",
+      "houseTy": "059.8728",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 7,
+          "req": 111,
+          "rate": 15.86,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 7,
+          "req": 203,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 7,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 7,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000585",
+      "name": "고양 한신더휴 퍼스트원",
+      "sido": "경기",
+      "unit": "고양시",
+      "noticeDate": "2026-11-19",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000585&pblancNo=2026000585",
+      "address": "경기도 고양시 덕양구 행신동 173-1번지 일원",
+      "houseTy": "071.9348",
+      "band": "m",
+      "reside": "해당지역",
+      "min": 48,
+      "avg": 53.78,
+      "max": 63,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 21,
+          "req": 73,
+          "rate": 3.48,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 21,
+          "req": 89,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 21,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 21,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000585",
+      "name": "고양 한신더휴 퍼스트원",
+      "sido": "경기",
+      "unit": "고양시",
+      "noticeDate": "2026-11-19",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000585&pblancNo=2026000585",
+      "address": "경기도 고양시 덕양구 행신동 173-1번지 일원",
+      "houseTy": "071.9348",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 21,
+          "req": 73,
+          "rate": 3.48,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 21,
+          "req": 89,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 21,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 21,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000585",
+      "name": "고양 한신더휴 퍼스트원",
+      "sido": "경기",
+      "unit": "고양시",
+      "noticeDate": "2026-11-19",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000585&pblancNo=2026000585",
+      "address": "경기도 고양시 덕양구 행신동 173-1번지 일원",
+      "houseTy": "084.9614",
+      "band": "m",
+      "reside": "해당지역",
+      "min": 54,
+      "avg": 58.33,
+      "max": 63,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 13,
+          "req": 54,
+          "rate": 4.15,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 13,
+          "req": 49,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 13,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 13,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000585",
+      "name": "고양 한신더휴 퍼스트원",
+      "sido": "경기",
+      "unit": "고양시",
+      "noticeDate": "2026-11-19",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000585&pblancNo=2026000585",
+      "address": "경기도 고양시 덕양구 행신동 173-1번지 일원",
+      "houseTy": "084.9614",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 13,
+          "req": 54,
+          "rate": 4.15,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 13,
+          "req": 49,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 13,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 13,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000575",
+      "name": "왕숙 한신더휴 센텀(남양주 왕숙 A-17BL) 공공분양주택",
+      "sido": "경기",
+      "unit": "남양주시",
+      "noticeDate": "2026-11-19",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000575&pblancNo=2026000575",
+      "address": "경기도 남양주시 진건읍 진관리 일원 남양주 왕숙 공공주택지구 A-17BL",
+      "houseTy": "059.9600A",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 57,
+          "req": 1272,
+          "rate": 74.82,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 57,
+          "req": 2195,
+          "rate": 167.52,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타경기",
+          "supply": 57,
+          "req": 1419,
+          "rate": 243.09,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 57,
+          "req": 79,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 57,
+          "req": 181,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타경기",
+          "supply": 57,
+          "req": 82,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000575",
+      "name": "왕숙 한신더휴 센텀(남양주 왕숙 A-17BL) 공공분양주택",
+      "sido": "경기",
+      "unit": "남양주시",
+      "noticeDate": "2026-11-19",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000575&pblancNo=2026000575",
+      "address": "경기도 남양주시 진건읍 진관리 일원 남양주 왕숙 공공주택지구 A-17BL",
+      "houseTy": "059.9600A",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 57,
+          "req": 1272,
+          "rate": 74.82,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 57,
+          "req": 2195,
+          "rate": 167.52,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타경기",
+          "supply": 57,
+          "req": 1419,
+          "rate": 243.09,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 57,
+          "req": 79,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 57,
+          "req": 181,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타경기",
+          "supply": 57,
+          "req": 82,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000575",
+      "name": "왕숙 한신더휴 센텀(남양주 왕숙 A-17BL) 공공분양주택",
+      "sido": "경기",
+      "unit": "남양주시",
+      "noticeDate": "2026-11-19",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000575&pblancNo=2026000575",
+      "address": "경기도 남양주시 진건읍 진관리 일원 남양주 왕숙 공공주택지구 A-17BL",
+      "houseTy": "059.9600A",
+      "band": "s",
+      "reside": "기타경기",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 57,
+          "req": 1272,
+          "rate": 74.82,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 57,
+          "req": 2195,
+          "rate": 167.52,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타경기",
+          "supply": 57,
+          "req": 1419,
+          "rate": 243.09,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 57,
+          "req": 79,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 57,
+          "req": 181,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타경기",
+          "supply": 57,
+          "req": 82,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000575",
+      "name": "왕숙 한신더휴 센텀(남양주 왕숙 A-17BL) 공공분양주택",
+      "sido": "경기",
+      "unit": "남양주시",
+      "noticeDate": "2026-11-19",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000575&pblancNo=2026000575",
+      "address": "경기도 남양주시 진건읍 진관리 일원 남양주 왕숙 공공주택지구 A-17BL",
+      "houseTy": "059.7100B",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 15,
+          "req": 275,
+          "rate": 55,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 15,
+          "req": 489,
+          "rate": 159.57,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타경기",
+          "supply": 15,
+          "req": 361,
+          "rate": 210.33,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 15,
+          "req": 15,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 15,
+          "req": 29,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타경기",
+          "supply": 15,
+          "req": 11,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000575",
+      "name": "왕숙 한신더휴 센텀(남양주 왕숙 A-17BL) 공공분양주택",
+      "sido": "경기",
+      "unit": "남양주시",
+      "noticeDate": "2026-11-19",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000575&pblancNo=2026000575",
+      "address": "경기도 남양주시 진건읍 진관리 일원 남양주 왕숙 공공주택지구 A-17BL",
+      "houseTy": "059.7100B",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 15,
+          "req": 275,
+          "rate": 55,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 15,
+          "req": 489,
+          "rate": 159.57,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타경기",
+          "supply": 15,
+          "req": 361,
+          "rate": 210.33,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 15,
+          "req": 15,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 15,
+          "req": 29,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타경기",
+          "supply": 15,
+          "req": 11,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000575",
+      "name": "왕숙 한신더휴 센텀(남양주 왕숙 A-17BL) 공공분양주택",
+      "sido": "경기",
+      "unit": "남양주시",
+      "noticeDate": "2026-11-19",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000575&pblancNo=2026000575",
+      "address": "경기도 남양주시 진건읍 진관리 일원 남양주 왕숙 공공주택지구 A-17BL",
+      "houseTy": "059.7100B",
+      "band": "s",
+      "reside": "기타경기",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 15,
+          "req": 275,
+          "rate": 55,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 15,
+          "req": 489,
+          "rate": 159.57,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타경기",
+          "supply": 15,
+          "req": 361,
+          "rate": 210.33,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 15,
+          "req": 15,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 15,
+          "req": 29,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타경기",
+          "supply": 15,
+          "req": 11,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000575",
+      "name": "왕숙 한신더휴 센텀(남양주 왕숙 A-17BL) 공공분양주택",
+      "sido": "경기",
+      "unit": "남양주시",
+      "noticeDate": "2026-11-19",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000575&pblancNo=2026000575",
+      "address": "경기도 남양주시 진건읍 진관리 일원 남양주 왕숙 공공주택지구 A-17BL",
+      "houseTy": "059.1400C",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 19,
+          "req": 292,
+          "rate": 48.67,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 19,
+          "req": 446,
+          "rate": 118,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타경기",
+          "supply": 19,
+          "req": 334,
+          "rate": 155,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 19,
+          "req": 31,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 19,
+          "req": 45,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타경기",
+          "supply": 19,
+          "req": 37,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000575",
+      "name": "왕숙 한신더휴 센텀(남양주 왕숙 A-17BL) 공공분양주택",
+      "sido": "경기",
+      "unit": "남양주시",
+      "noticeDate": "2026-11-19",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000575&pblancNo=2026000575",
+      "address": "경기도 남양주시 진건읍 진관리 일원 남양주 왕숙 공공주택지구 A-17BL",
+      "houseTy": "059.1400C",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 19,
+          "req": 292,
+          "rate": 48.67,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 19,
+          "req": 446,
+          "rate": 118,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타경기",
+          "supply": 19,
+          "req": 334,
+          "rate": 155,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 19,
+          "req": 31,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 19,
+          "req": 45,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타경기",
+          "supply": 19,
+          "req": 37,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000575",
+      "name": "왕숙 한신더휴 센텀(남양주 왕숙 A-17BL) 공공분양주택",
+      "sido": "경기",
+      "unit": "남양주시",
+      "noticeDate": "2026-11-19",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000575&pblancNo=2026000575",
+      "address": "경기도 남양주시 진건읍 진관리 일원 남양주 왕숙 공공주택지구 A-17BL",
+      "houseTy": "059.1400C",
+      "band": "s",
+      "reside": "기타경기",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 19,
+          "req": 292,
+          "rate": 48.67,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 19,
+          "req": 446,
+          "rate": 118,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타경기",
+          "supply": 19,
+          "req": 334,
+          "rate": 155,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 19,
+          "req": 31,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 19,
+          "req": 45,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타경기",
+          "supply": 19,
+          "req": 37,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    }
+  ]
+}
