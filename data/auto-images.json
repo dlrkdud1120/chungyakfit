@@ -93,6 +93,13 @@
       "source": "LH청약플러스"
     },
     {
+      "name": "남한산성입구역 한신더휴 아르크엘",
+      "image": "https://arc-thehue.com/img/sub/cg1117_day_2x.jpg?v=1",
+      "homepage": "https://arc-thehue.com",
+      "checkedAt": "2026-12-14",
+      "source": "분양 홈페이지"
+    },
+    {
       "name": "더 리치먼드 미아",
       "image": "https://www.xn--9m1b22au9hqqan3e93vy4o.com/img/main/main_visual3.jpg",
       "homepage": "https://www.더리치먼드미아.com",
@@ -260,6 +267,13 @@
       "homepage": "https://www.수원역아너스빌.com",
       "checkedAt": "2026-11-24",
       "source": "분양 홈페이지"
+    },
+    {
+      "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
+      "image": "https://apply.lh.or.kr/upload/Files/upload_dec/2026/HSL/12/14/2026121069879678.jpg",
+      "homepage": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1027",
+      "checkedAt": "2026-12-14",
+      "source": "LH청약플러스"
     },
     {
       "name": "시흥거모지구 S-1블록 공공분양(본청약)",
@@ -581,6 +595,13 @@
       "image": "https://www.lottecastle.co.kr/files/etc/2022/10/202210280831196910.jpg",
       "homepage": "https://www.lottecastle.co.kr/",
       "checkedAt": "2026-11-24",
+      "source": "분양 홈페이지"
+    },
+    {
+      "name": "천왕역 모아엘가 트레뷰(12차)",
+      "image": "https://xn--o39a51ut4bcye6zlnzaeep8ah72bb1o.net/img/intro_vd.jpg",
+      "homepage": "https://천왕역모아엘가트레뷰.net",
+      "checkedAt": "2026-12-14",
       "source": "분양 홈페이지"
     },
     {
@@ -978,6 +999,12 @@
       "homepage": "http://efete-eungye.com/",
       "reason": "홈페이지가 열리지 않음 (접속 실패·시간 초과)",
       "checkedAt": "2026-12-05"
+    },
+    {
+      "name": "시흥 은계 에피트(조합원 취소분)(2회차)",
+      "homepage": "http://efete-eungye.com/",
+      "reason": "홈페이지가 열리지 않음 (접속 실패·시간 초과) · 모집공고 PDF 이미지가 기준에 맞지 않음 (가장 큰 것 335×338: 가로 335px (600px 미만))",
+      "checkedAt": "2026-12-14"
     },
     {
       "name": "시흥거모 엘가 로제비앙",
