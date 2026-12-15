@@ -1,13 +1,12 @@
 # 새 공고 조감도 매일 모으기
 #
 # 매일 오전 7시(한국시간)에 scripts/daily-images.ts를 돌려
-# 최근 분양 공고·무순위 중 처음 보는 단지의 대표 이미지를 모으고, main에 바로 넣지 않고 Pull Request로 올립니다.
-#   - 처음 보는 단지가 없는 날은 PR을 만들지 않습니다.
-#   - PR은 하나(auto/daily-images)만 씁니다. 병합하기 전에 다음 날 실행되면 그날 결과로 PR 내용이 바뀝니다.
-#     (병합하지 않은 단지는 main에서 아직 "처음 보는 단지"라 다음 날 다시 모아서 같이 올라옵니다)
-#   - 실패하면 PR을 만들지 않고 실행 요약에 실패 내용만 남깁니다. 사이트는 지금처럼 지도 썸네일로 동작합니다.
+# 최근 분양 공고·무순위 중 처음 보는 단지의 대표 이미지를 모아 main에 바로 커밋합니다. (Vercel이 자동으로 배포)
+#   - 처음 보는 단지가 없는 날은 커밋하지 않습니다.
+#   - 엉뚱한 사진이 들어가면 /admin/images에서 "지도 사용"으로 바꾸거나 data/image-overrides.json에 적으면 됩니다.
+#   - 실패하면 아무것도 커밋하지 않고 실행 요약에 실패 내용만 남깁니다. 사이트는 지금처럼 지도 썸네일로 동작합니다.
 #
-# 필요한 설정은 주간 자동화(weekly-data.yml)와 같습니다: APPLYHOME_API_KEY secret, Actions의 PR 만들기 허용
+# 필요한 설정: APPLYHOME_API_KEY secret, Settings > Actions > Workflow permissions의 "Read and write permissions"
 
 name: 새 공고 조감도
 
@@ -18,7 +17,6 @@ on:
 
 permissions:
   contents: write
-  pull-requests: write
 
 concurrency:
   group: daily-images
@@ -54,29 +52,33 @@ jobs:
         if: success()
         run: cat .daily/summary.md >> "$GITHUB_STEP_SUMMARY"
 
-      - name: Pull Request 만들기
+      - name: main에 바로 반영
         if: success() && steps.images.outputs.count != '0'
-        uses: peter-evans/create-pull-request@v7
-        with:
-          branch: auto/daily-images
-          base: main
-          title: "[자동] 새 공고 조감도 (${{ steps.images.outputs.date }})"
-          body-path: .daily/summary.md
-          commit-message: "[자동] 새 공고 조감도 (${{ steps.images.outputs.date }})"
-          add-paths: |
-            data/auto-images.json
-            data/image-candidates.json
-            data/complexes.csv
-            public/images/complexes/*.jpg
-          delete-branch: true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/auto-images.json data/image-candidates.json data/complexes.csv
+          git add public/images/complexes/*.jpg 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "바뀐 파일이 없어 커밋하지 않습니다."
+            exit 0
+          fi
+          git commit -m "[자동] 새 공고 조감도 (${{ steps.images.outputs.date }})"
+          # 그사이 main에 다른 커밋이 올라왔을 수 있어 받아서 다시 올림
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          echo "main에 올리지 못했습니다." >&2
+          exit 1
 
-      - name: 실패 내용 남기기 (PR은 만들지 않음)
+      - name: 실패 내용 남기기
         if: failure()
         run: |
           {
             echo "## 새 공고 조감도 모으기 실패"
             echo ""
-            echo "PR을 만들지 않았습니다. 사이트는 지금처럼 지도 썸네일로 동작합니다."
+            echo "아무것도 커밋하지 않았습니다. 사이트는 지금처럼 지도 썸네일로 동작합니다."
             echo ""
             if [ -f .daily/error.txt ]; then
               echo "**원인:** $(cat .daily/error.txt)"
