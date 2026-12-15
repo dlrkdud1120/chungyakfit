@@ -7,8 +7,8 @@
  *  1) 청약홈에서 최근 분양 공고와 무순위·잔여세대 공고를 받음
  *  2) 그중 이미지를 한 번도 확인하지 않은 단지만 골라 collect-images --new-only로 모음
  *     (직접 넣은 조감도·image-overrides.json이 있는 단지, 이미 확인한 단지는 건너뜀)
- *  3) 단지별 결과를 .daily/summary.md에 적음 → PR 본문. 성공한 단지는 이미지 주소를 같이 적어 PR에서 바로 확인
- *  4) GITHUB_OUTPUT에 count(이번에 확인한 단지 수)를 남김. 0이면 PR을 만들지 않음
+ *  3) 단지별 결과를 .daily/summary.md에 적음 → Actions 실행 요약. 성공한 단지는 이미지 주소를 같이 적어 바로 확인
+ *  4) GITHUB_OUTPUT에 count(이번에 확인한 단지 수)를 남김. 0이면 커밋하지 않음
  *
  * 이미지 우선순위와 고르는 기준은 collect-images와 같고, 여기서는 대상만 정합니다.
  * 공고 API를 받지 못하면 아무 파일도 쓰지 않고 실패(종료 코드 1)로 끝납니다.
@@ -117,8 +117,8 @@ async function main() {
     ...(warnings.length ? warnings.map((w) => `- ${w}`) : ["경고 없음"]),
     "",
     "---",
-    "이미지를 확인하고 병합해 주세요. 엉뚱한 사진은 이 PR에서 빼거나, 병합 후 /admin/images에서 \"지도 사용\"으로 바꾸면 됩니다.",
-    "병합하지 않으면 다음 날 실행 때 이 PR이 그날 결과로 새로 바뀝니다. 이 PR은 GitHub Actions가 자동으로 만들었습니다.",
+    "이 결과는 main에 바로 반영됩니다. 엉뚱한 사진은 /admin/images에서 \"지도 사용\"으로 바꾸면 됩니다.",
+    "GitHub Actions가 자동으로 모았습니다.",
   ];
   mkdirSync(SUMMARY_DIR, { recursive: true });
   writeFileSync(path.join(SUMMARY_DIR, "summary.md"), `${lines.join("\n")}\n`, "utf8");
