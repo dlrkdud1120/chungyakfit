@@ -932,6 +932,41 @@
         }
       ]
     },
+    "동탄신도시 금강펜테리움 6차 센트럴파크(A59BL)(4차)": {
+      "checkedAt": "2026-12-19",
+      "homepage": "https://blog.naver.com/kkvista",
+      "candidates": [
+        {
+          "url": "https://blogfiles.pstatic.net/MjAxODAzMTJfMzUg/MDAxNTIwODE0NTEwMzMx.G3txscREi881zZplJbHblRDxjoqhV-99MS6Ccr1uNMUg.9EgQRa32KvdeKp749zGDdm6JOv9OyCBDDrghw8gUZTIg.JPEG.kkvista/%ED%8E%9C%ED%84%B0%EB%A6%AC%EC%9B%80_%EB%A9%94%EC%9D%B8%EC%8B%9C%EC%95%88_500kb_%EC%84%B8%EB%A1%9C+%EC%A1%B0%EC%A0%88_2_%EC%B5%9C%EC%A2%85.jpg",
+          "width": 1890,
+          "height": 725,
+          "note": "비율 2.61 (1.2~2.2 밖)"
+        },
+        {
+          "url": "https://editor-static.pstatic.net/v/basic/1.81.0/img/se-sp-viewer.ee5afa38.png",
+          "width": 932,
+          "height": 836,
+          "note": "비율 1.11 (1.2~2.2 밖)"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjA3MjlfMyAg/MDAxNzg1Mjg0NzExMDcy.ukSWqJgl8qq7Us9QFwcb4GR9NOR3s4fYz8DpzGKfT94g.Iv8xelHxl2bi8K5Qz57pj4bySpwxs1GsrkFrlowKtaQg.PNG/image.png?type=w3840",
+          "width": 859,
+          "height": 646
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTdfMTA1/MDAxNzk3NDY4MTAzMTA4.4AVds5WA_Wop0C2i2eiiQr7w2DLpNPrt_X73LTAJWU0g.QsG0aXEo9zcFU1hcf5s64Gn8e1vWX7yHlQFFpAHZzPEg.JPEG/%EC%8D%B8%EB%84%A4%EC%9D%BC_%EB%B8%94%EB%A1%9C%EA%B7%B8.jpg?type=w966",
+          "width": 966,
+          "height": 249,
+          "note": "비율 3.88 (1.2~2.2 밖)"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTVfMTg4/MDAxNzk3MzIwNjkwMzYw.AFthW33Ex2YQep8qt5K-BhSgFte9xErdVg23tuErlCAg.P7q67dBmKdEhmWSaadwVLEqiq_S6Q8qNc4eGLyApSucg.JPEG/%EC%8D%B8%EB%84%A4%EC%9D%BC_%EB%B8%94%EB%A1%9C%EA%B7%B8.jpg?type=w966",
+          "width": 966,
+          "height": 249,
+          "note": "비율 3.88 (1.2~2.2 밖)"
+        }
+      ]
+    },
     "동탄신도시 금강펜테리움 7차 센트럴파크 불법행위재공급": {
       "checkedAt": "2026-11-24",
       "homepage": "https://blog.naver.com/kkvista",
@@ -1644,6 +1679,17 @@
       "homepage": null,
       "candidates": [],
       "pdf": "없음: 모집공고 PDF 이미지가 기준에 맞지 않음 (가장 큰 것 377×374: 가로 377px (600px 미만))"
+    },
+    "수원당수지구 B-3블록 공공분양주택": {
+      "checkedAt": "2026-12-19",
+      "homepage": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1027",
+      "candidates": [
+        {
+          "url": "https://apply.lh.or.kr/upload/Files/upload_dec/2026/HSL/12/18/2026121870031423.jpg",
+          "width": 2483,
+          "height": 2042
+        }
+      ]
     },
     "수원역 아너스빌 타임원": {
       "checkedAt": "2026-11-24",
@@ -3493,6 +3539,41 @@
           "url": "http://hf-sclass.com/img/unit_bg.jpg",
           "width": 1920,
           "height": 1000
+        }
+      ]
+    },
+    "지웰 엘리움 양주 덕계역(2회차)": {
+      "checkedAt": "2026-12-19",
+      "homepage": "https://sales.g-well.co.kr/yjdg/",
+      "candidates": [
+        {
+          "url": "https://sales.g-well.co.kr/yjdg/home/img/location_img1_n.jpg",
+          "width": 2233,
+          "height": 2759,
+          "note": "비율 0.81 (1.2~2.2 밖)"
+        },
+        {
+          "url": "https://sales.g-well.co.kr/yjdg/home/img/block_img_n.jpg",
+          "width": 1200,
+          "height": 2800,
+          "note": "비율 0.43 (1.2~2.2 밖)"
+        },
+        {
+          "url": "https://sales.g-well.co.kr/yjdg/home/img/main_visual02_n.jpg",
+          "width": 2000,
+          "height": 1152
+        },
+        {
+          "url": "https://sales.g-well.co.kr/yjdg/home/img/main_visual01_n.png",
+          "width": 2000,
+          "height": 1152,
+          "note": "투명한 부분이 45% (장식용 이미지)"
+        },
+        {
+          "url": "https://sales.g-well.co.kr/yjdg/home/img/business_img_n.jpg",
+          "width": 1200,
+          "height": 486,
+          "note": "비율 2.47 (1.2~2.2 밖)"
         }
       ]
     },
