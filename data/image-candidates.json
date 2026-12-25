@@ -891,6 +891,46 @@
       ],
       "pdf": "없음: 모집공고 PDF 이미지가 기준에 맞지 않음 (가장 큰 것 335×339: 가로 335px (600px 미만))"
     },
+    "동작 보라매역 프리센트": {
+      "checkedAt": "2026-12-25",
+      "homepage": "https://pricent.co.kr/",
+      "candidates": [
+        {
+          "url": "https://pricent.co.kr/upload_design/popup/261116384/1794825087tp_Pricent_Location_20261116.png",
+          "width": 1135,
+          "height": 2048,
+          "note": "비율 0.55 (1.2~2.2 밖)"
+        },
+        {
+          "url": "https://pricent.co.kr/images/main/visual1_240111.jpg?v=1",
+          "width": 2000,
+          "height": 1080
+        },
+        {
+          "url": "https://pricent.co.kr/upload_design/popup/261120739/1795158540tp_aerial-display.jpg",
+          "width": 2048,
+          "height": 946
+        },
+        {
+          "url": "https://pricent.co.kr/images/apt/apt-info1.jpg",
+          "width": 1201,
+          "height": 1570,
+          "note": "비율 0.76 (1.2~2.2 밖)"
+        },
+        {
+          "url": "https://pricent.co.kr/images/premium/location-environment1_241025.jpg",
+          "width": 1200,
+          "height": 1571,
+          "note": "비율 0.76 (1.2~2.2 밖)"
+        },
+        {
+          "url": "https://pricent.co.kr/images/main/cont3_bg2.jpg",
+          "width": 2000,
+          "height": 800,
+          "note": "비율 2.50 (1.2~2.2 밖)"
+        }
+      ]
+    },
     "동작 센트럴 동문 디 이스트": {
       "checkedAt": "2026-11-24",
       "homepage": "https://dongjak-dmapt.co.kr",
@@ -1246,6 +1286,47 @@
         }
       ],
       "pdf": "없음: 모집공고 PDF 이미지가 기준에 맞지 않음 (가장 큰 것 335×338: 가로 335px (600px 미만))"
+    },
+    "디에이치 반포124": {
+      "checkedAt": "2026-12-25",
+      "homepage": "https://the-h-banpo124.com",
+      "candidates": [
+        {
+          "url": "https://the-h-banpo124.com/assets/images/sub/place_zoom.jpg",
+          "width": 3300,
+          "height": 2220
+        },
+        {
+          "url": "https://the-h-banpo124.com/assets/images/main/intro-bg.jpg",
+          "width": 1920,
+          "height": 1000,
+          "note": "단순함 (entropy 4.25 < 6.8)"
+        },
+        {
+          "url": "https://the-h-banpo124.com/assets/images/main/renew/visual-bg.jpg",
+          "width": 1920,
+          "height": 1000,
+          "note": "단순함 (entropy 6.15 < 6.8)"
+        },
+        {
+          "url": "https://the-h-banpo124.com/assets/images/main/renew/calendar-bg.jpg",
+          "width": 1920,
+          "height": 1000,
+          "note": "단순함 (entropy 4.38 < 6.8)"
+        },
+        {
+          "url": "https://the-h-banpo124.com/assets/images/main/renew/club-bg.jpg",
+          "width": 1920,
+          "height": 1000,
+          "note": "단순함 (entropy 6.03 < 6.8)"
+        },
+        {
+          "url": "https://the-h-banpo124.com/assets/images/main/contact-bg.jpg",
+          "width": 1920,
+          "height": 1000,
+          "note": "단순함 (entropy 3.49 < 6.8)"
+        }
+      ]
     },
     "디에이치 아델스타": {
       "checkedAt": "2026-11-24",
@@ -1628,6 +1709,47 @@
           "width": 800,
           "height": 3421,
           "note": "비율 0.23 (1.2~2.2 밖)"
+        }
+      ]
+    },
+    "서대문포레스트힐 중앙하이츠": {
+      "checkedAt": "2026-12-25",
+      "homepage": "https://www.서대문포레스트힐중앙하이츠.com",
+      "candidates": [
+        {
+          "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/location/location1_2_view_261218.jpg",
+          "width": 2400,
+          "height": 2100,
+          "note": "비율 1.14 (1.2~2.2 밖)"
+        },
+        {
+          "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/location/location2_261221.jpg",
+          "width": 1300,
+          "height": 2020,
+          "note": "비율 0.64 (1.2~2.2 밖)"
+        },
+        {
+          "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/sky_main_poster.jpg",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/ov_forest.webp",
+          "width": 2000,
+          "height": 1000,
+          "note": "투명한 부분이 100% (장식용 이미지)"
+        },
+        {
+          "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/ov_cg.webp",
+          "width": 2000,
+          "height": 1000,
+          "note": "투명한 부분이 85% (장식용 이미지)"
+        },
+        {
+          "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/sky_front.webp",
+          "width": 2000,
+          "height": 1000,
+          "note": "투명한 부분이 38% (장식용 이미지)"
         }
       ]
     },
