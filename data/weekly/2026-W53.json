@@ -1,0 +1,3372 @@
+{
+  "_설명": "scripts/weekly-data.ts(GitHub Actions)가 매주 만드는 파일입니다. 직접 고치지 마세요. 홈 '이번 주 청약 소식' 팝업이 이 파일을 먼저 읽습니다.",
+  "week": "2026-W53",
+  "start": "2026-12-28",
+  "end": "2027-01-03",
+  "generatedAt": "2026-12-28T00:31:44.703Z",
+  "tipIndex": 3,
+  "notices": [
+    {
+      "houseManageNo": "2026000613",
+      "name": "장안 솔렌시아 아파트",
+      "region": "서울",
+      "unit": "동대문구",
+      "address": "서울특별시 동대문구 장안동 330.-6,10번지",
+      "kind": "APT",
+      "supplyKind": "민영",
+      "noticeDate": "2026-12-21",
+      "receiptStart": "2026-12-31",
+      "receiptEnd": "2027-01-06",
+      "winnerDate": "2027-01-12",
+      "overheated": true,
+      "schedule": {
+        "special": {
+          "start": "2026-12-31",
+          "end": "2026-12-31"
+        },
+        "rank1": {
+          "start": "2027-01-04",
+          "end": "2027-01-05"
+        },
+        "rank1Areas": [
+          "해당지역 1.4",
+          "기타지역 1.5"
+        ],
+        "rank2": {
+          "start": "2027-01-06",
+          "end": "2027-01-06"
+        },
+        "rank2Areas": [
+          "해당지역 1.6",
+          "기타지역 1.6"
+        ],
+        "winner": "2027-01-12",
+        "contract": "2027-01-24"
+      },
+      "regulations": {
+        "투기과열지구": true,
+        "조정대상지역": true,
+        "분양가상한제": false,
+        "정비사업": false,
+        "공공주택지구": false,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://www.장안솔렌시아아파트.com",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613",
+      "builder": "솔렌시아종합건설 주식회사",
+      "developer": "주식회사 아모로워터",
+      "types": [
+        {
+          "type": "054.0800",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 80700,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "055.1600",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 78700,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "058.9300A",
+          "supply": 3,
+          "special": 9,
+          "topAmount": 86700,
+          "specialKinds": {
+            "newborn": 2,
+            "newlywed": 2,
+            "first": 1,
+            "multichild": 1,
+            "parents": 1,
+            "youth": 0
+          }
+        },
+        {
+          "type": "058.8300B",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 81700,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "058.5000C",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 81700,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.6300A",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 79700,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.6200B",
+          "supply": 4,
+          "special": 7,
+          "topAmount": 87200,
+          "specialKinds": {
+            "newborn": 1,
+            "newlywed": 2,
+            "first": 1,
+            "multichild": 2,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.1600C",
+          "supply": 6,
+          "special": 5,
+          "topAmount": 87200,
+          "specialKinds": {
+            "newborn": 1,
+            "newlywed": 1,
+            "first": 1,
+            "multichild": 1,
+            "parents": 0,
+            "youth": 0
+          }
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000648",
+      "name": "수원당수지구 B-3블록 공공분양주택",
+      "region": "경기",
+      "unit": "수원시",
+      "address": "경기도 수원시 권선구 금곡동, 당수동 일원 수원당수 공공주택지구 내 B-3블록",
+      "kind": "APT",
+      "supplyKind": "국민",
+      "noticeDate": "2026-12-18",
+      "receiptStart": "2026-12-28",
+      "receiptEnd": "2026-12-30",
+      "winnerDate": "2027-01-14",
+      "overheated": false,
+      "schedule": {
+        "special": null,
+        "rank1": {
+          "start": "2026-12-28",
+          "end": "2026-12-29"
+        },
+        "rank1Areas": [
+          "해당지역 12.28~12.29",
+          "기타경기 12.28~12.29",
+          "기타지역 12.28~12.29"
+        ],
+        "rank2": {
+          "start": "2026-12-30",
+          "end": "2026-12-30"
+        },
+        "rank2Areas": [
+          "해당지역 12.30",
+          "기타경기 12.30",
+          "기타지역 12.30"
+        ],
+        "winner": "2027-01-14",
+        "contract": "2027-04-06"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": true,
+        "정비사업": false,
+        "공공주택지구": true,
+        "대규모택지개발지구": true,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://apply.lh.or.kr",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648",
+      "builder": "주식회사 대광건영, 주식회사 무진종합건설, 주식회사 케이디",
+      "developer": "한국토지주택공사 경기남부지역본부",
+      "types": [
+        {
+          "type": "059.0000A",
+          "supply": 37,
+          "special": 109,
+          "topAmount": 50801,
+          "specialKinds": {
+            "newborn": 30,
+            "newlywed": 15,
+            "first": 22,
+            "multichild": 15,
+            "parents": 4,
+            "youth": 0
+          }
+        },
+        {
+          "type": "074.0000A",
+          "supply": 38,
+          "special": 112,
+          "topAmount": 61976,
+          "specialKinds": {
+            "newborn": 30,
+            "newlywed": 16,
+            "first": 22,
+            "multichild": 16,
+            "parents": 4,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.0000A",
+          "supply": 24,
+          "special": 74,
+          "topAmount": 72515,
+          "specialKinds": {
+            "newborn": 20,
+            "newlywed": 10,
+            "first": 15,
+            "multichild": 10,
+            "parents": 3,
+            "youth": 0
+          }
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000642",
+      "name": "지웰 엘리움 양주 덕계역(2회차)",
+      "region": "경기",
+      "unit": "양주시",
+      "address": "경기도 양주시 덕계동 152번지 일원(양주 덕계공업지구 특별계획구역 복합용지2BL)",
+      "kind": "APT",
+      "supplyKind": "민영",
+      "noticeDate": "2026-12-18",
+      "receiptStart": "2026-12-28",
+      "receiptEnd": "2026-12-30",
+      "winnerDate": "2027-01-06",
+      "overheated": false,
+      "schedule": {
+        "special": {
+          "start": "2026-12-28",
+          "end": "2026-12-28"
+        },
+        "rank1": {
+          "start": "2026-12-29",
+          "end": "2026-12-29"
+        },
+        "rank1Areas": [
+          "해당지역 12.29",
+          "기타지역 12.29"
+        ],
+        "rank2": {
+          "start": "2026-12-30",
+          "end": "2026-12-30"
+        },
+        "rank2Areas": [
+          "해당지역 12.30",
+          "기타지역 12.30"
+        ],
+        "winner": "2027-01-06",
+        "contract": "2027-01-18"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": false,
+        "정비사업": false,
+        "공공주택지구": false,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://sales.g-well.co.kr/yjdg/",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000642&pblancNo=2026000642",
+      "builder": "대방산업개발 주식회사",
+      "developer": "주식회사 신영피에프브이제3호",
+      "types": [
+        {
+          "type": "049.9922",
+          "supply": 108,
+          "special": 132,
+          "topAmount": 35100,
+          "specialKinds": {
+            "newborn": 24,
+            "newlywed": 36,
+            "first": 17,
+            "multichild": 24,
+            "parents": 7,
+            "youth": 0
+          }
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000644",
+      "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
+      "region": "경기",
+      "unit": "시흥시",
+      "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구내 A-10블록",
+      "kind": "APT",
+      "supplyKind": "국민",
+      "noticeDate": "2026-12-11",
+      "receiptStart": "2026-12-21",
+      "receiptEnd": "2027-01-05",
+      "winnerDate": "2027-01-15",
+      "overheated": false,
+      "schedule": {
+        "special": null,
+        "rank1": {
+          "start": "2026-12-21",
+          "end": "2027-01-04"
+        },
+        "rank1Areas": [
+          "해당지역 12.21~1.4",
+          "기타경기 12.21~1.4",
+          "기타지역 12.21~1.4"
+        ],
+        "rank2": {
+          "start": "2027-01-05",
+          "end": "2027-01-05"
+        },
+        "rank2Areas": [
+          "해당지역 1.5",
+          "기타경기 1.5",
+          "기타지역 1.5"
+        ],
+        "winner": "2027-01-15",
+        "contract": "2027-04-06"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": true,
+        "정비사업": false,
+        "공공주택지구": true,
+        "대규모택지개발지구": true,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://apply.lh.or.kr",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644",
+      "builder": "(주)서희건설, 지평토건(주), (주)삼전건설",
+      "developer": "한국토지주택공사 경기남부지역본부",
+      "types": [
+        {
+          "type": "051.0000A",
+          "supply": 3,
+          "special": 14,
+          "topAmount": 40534,
+          "specialKinds": {
+            "newborn": 4,
+            "newlywed": 2,
+            "first": 2,
+            "multichild": 2,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.0000A",
+          "supply": 12,
+          "special": 36,
+          "topAmount": 46665,
+          "specialKinds": {
+            "newborn": 9,
+            "newlywed": 5,
+            "first": 7,
+            "multichild": 5,
+            "parents": 1,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.0000B",
+          "supply": 12,
+          "special": 33,
+          "topAmount": 47048,
+          "specialKinds": {
+            "newborn": 9,
+            "newlywed": 4,
+            "first": 7,
+            "multichild": 4,
+            "parents": 2,
+            "youth": 0
+          }
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000635",
+      "name": "시흥 은계 에피트(조합원 취소분)(2회차)",
+      "region": "경기",
+      "unit": "시흥시",
+      "address": "경기도 시흥시 은행동 289-31번지 일원",
+      "kind": "APT",
+      "supplyKind": "민영",
+      "noticeDate": "2026-12-11",
+      "receiptStart": "2026-12-21",
+      "receiptEnd": "2026-12-22",
+      "winnerDate": "2026-12-29",
+      "overheated": false,
+      "schedule": {
+        "special": null,
+        "rank1": {
+          "start": "2026-12-21",
+          "end": "2026-12-21"
+        },
+        "rank1Areas": [
+          "해당지역 12.21",
+          "기타지역 12.21"
+        ],
+        "rank2": {
+          "start": "2026-12-22",
+          "end": "2026-12-22"
+        },
+        "rank2Areas": [
+          "해당지역 12.22",
+          "기타지역 12.22"
+        ],
+        "winner": "2026-12-29",
+        "contract": "2027-01-09"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": false,
+        "정비사업": false,
+        "공공주택지구": false,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "http://efete-eungye.com/",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000635&pblancNo=2026000635",
+      "builder": "에이치엘디앤아이한라 주식회사",
+      "developer": "신극동아파트 가로주택정비사업조합",
+      "types": [
+        {
+          "type": "039.1570",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 30977,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "048.8190",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 36500,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.0050B",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 44600,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000610",
+      "name": "남한산성입구역 한신더휴 아르크엘",
+      "region": "경기",
+      "unit": "성남시",
+      "address": "경기도 성남시 중원구 금광동 4071번지 일원",
+      "kind": "APT",
+      "supplyKind": "민영",
+      "noticeDate": "2026-12-11",
+      "receiptStart": "2026-12-21",
+      "receiptEnd": "2026-12-24",
+      "winnerDate": "2026-12-31",
+      "overheated": true,
+      "schedule": {
+        "special": {
+          "start": "2026-12-21",
+          "end": "2026-12-21"
+        },
+        "rank1": {
+          "start": "2026-12-22",
+          "end": "2026-12-23"
+        },
+        "rank1Areas": [
+          "해당지역 12.22",
+          "기타지역 12.23"
+        ],
+        "rank2": {
+          "start": "2026-12-24",
+          "end": "2026-12-24"
+        },
+        "rank2Areas": [
+          "해당지역 12.24",
+          "기타지역 12.24"
+        ],
+        "winner": "2026-12-31",
+        "contract": "2027-01-12"
+      },
+      "regulations": {
+        "투기과열지구": true,
+        "조정대상지역": true,
+        "분양가상한제": false,
+        "정비사업": false,
+        "공공주택지구": false,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://arc-thehue.com",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000610&pblancNo=2026000610",
+      "builder": "한신공영(주)",
+      "developer": "금광동4071번지가로주택정비사업조합",
+      "types": [
+        {
+          "type": "015.9900",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 19540,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.9900",
+          "supply": 11,
+          "special": 10,
+          "topAmount": 116310,
+          "specialKinds": {
+            "newborn": 2,
+            "newlywed": 3,
+            "first": 1,
+            "multichild": 2,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "075.9900A",
+          "supply": 8,
+          "special": 9,
+          "topAmount": 129270,
+          "specialKinds": {
+            "newborn": 1,
+            "newlywed": 3,
+            "first": 1,
+            "multichild": 2,
+            "parents": 1,
+            "youth": 0
+          }
+        },
+        {
+          "type": "075.9900B",
+          "supply": 18,
+          "special": 22,
+          "topAmount": 126700,
+          "specialKinds": {
+            "newborn": 4,
+            "newlywed": 6,
+            "first": 3,
+            "multichild": 4,
+            "parents": 1,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.9900A",
+          "supply": 2,
+          "special": 5,
+          "topAmount": 138360,
+          "specialKinds": {
+            "newborn": 1,
+            "newlywed": 1,
+            "first": 1,
+            "multichild": 1,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.9900B",
+          "supply": 18,
+          "special": 20,
+          "topAmount": 140380,
+          "specialKinds": {
+            "newborn": 4,
+            "newlywed": 5,
+            "first": 2,
+            "multichild": 4,
+            "parents": 1,
+            "youth": 0
+          }
+        },
+        {
+          "type": "104.9900",
+          "supply": 14,
+          "special": 2,
+          "topAmount": 149330,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 1,
+            "parents": 1,
+            "youth": 0
+          }
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000595",
+      "name": "용인반도체클러스터 라온프라이빗 파크원",
+      "region": "경기",
+      "unit": "용인시",
+      "address": "경기도 용인시 처인구 원삼면 용인반도체클러스터 일반산업단지 D2BL",
+      "kind": "APT",
+      "supplyKind": "민영",
+      "noticeDate": "2026-12-04",
+      "receiptStart": "2026-12-14",
+      "receiptEnd": "2026-12-17",
+      "winnerDate": "2026-12-23",
+      "overheated": false,
+      "schedule": {
+        "special": {
+          "start": "2026-12-14",
+          "end": "2026-12-15"
+        },
+        "rank1": {
+          "start": "2026-12-16",
+          "end": "2026-12-16"
+        },
+        "rank1Areas": [
+          "해당지역 12.16",
+          "기타지역 12.16"
+        ],
+        "rank2": {
+          "start": "2026-12-17",
+          "end": "2026-12-17"
+        },
+        "rank2Areas": [
+          "해당지역 12.17",
+          "기타지역 12.17"
+        ],
+        "winner": "2026-12-23",
+        "contract": "2027-01-04"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": true,
+        "정비사업": false,
+        "공공주택지구": false,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "http://yongin-raon.com",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595",
+      "builder": "라온건설(주)",
+      "developer": "코리아신탁(주)",
+      "types": [
+        {
+          "type": "059.9800A",
+          "supply": 9,
+          "special": 201,
+          "topAmount": 43950,
+          "specialKinds": {
+            "newborn": 21,
+            "newlywed": 32,
+            "first": 36,
+            "multichild": 21,
+            "parents": 7,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.9800B",
+          "supply": 3,
+          "special": 133,
+          "topAmount": 43000,
+          "specialKinds": {
+            "newborn": 14,
+            "newlywed": 21,
+            "first": 24,
+            "multichild": 14,
+            "parents": 5,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.9800",
+          "supply": 8,
+          "special": 210,
+          "topAmount": 56130,
+          "specialKinds": {
+            "newborn": 22,
+            "newlywed": 33,
+            "first": 38,
+            "multichild": 22,
+            "parents": 7,
+            "youth": 0
+          }
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000619",
+      "name": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
+      "region": "경기",
+      "unit": "용인시",
+      "address": "경기도 용인시 처인구 양지읍 양지리 산105-8번지 일원",
+      "kind": "APT",
+      "supplyKind": "민영",
+      "noticeDate": "2026-12-03",
+      "receiptStart": "2026-12-14",
+      "receiptEnd": "2026-12-15",
+      "winnerDate": "2026-12-21",
+      "overheated": false,
+      "schedule": {
+        "special": null,
+        "rank1": {
+          "start": "2026-12-14",
+          "end": "2026-12-14"
+        },
+        "rank1Areas": [
+          "해당지역 12.14",
+          "기타지역 12.14"
+        ],
+        "rank2": {
+          "start": "2026-12-15",
+          "end": "2026-12-15"
+        },
+        "rank2Areas": [
+          "해당지역 12.15",
+          "기타지역 12.15"
+        ],
+        "winner": "2026-12-21",
+        "contract": "2027-01-04"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": false,
+        "정비사업": false,
+        "공공주택지구": false,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://www.starhills-yg.co.kr",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619",
+      "builder": "(주)서희건설",
+      "developer": "양지지구 2블럭 지역주택조합",
+      "types": [
+        {
+          "type": "059.9671A",
+          "supply": 2,
+          "special": 0,
+          "topAmount": 43100,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.9960B",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 41900,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "069.9865A",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 47000,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.9999A",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 56200,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000547",
+      "name": "서초 롯데캐슬 아트팰리스",
+      "region": "서울",
+      "unit": "서초구",
+      "address": "서울특별시 서초구 서초동 1448번지",
+      "kind": "APT",
+      "supplyKind": "민영",
+      "noticeDate": "2026-12-03",
+      "receiptStart": "2026-12-14",
+      "receiptEnd": "2026-12-17",
+      "winnerDate": "2026-12-23",
+      "overheated": true,
+      "schedule": {
+        "special": {
+          "start": "2026-12-14",
+          "end": "2026-12-14"
+        },
+        "rank1": {
+          "start": "2026-12-15",
+          "end": "2026-12-16"
+        },
+        "rank1Areas": [
+          "해당지역 12.15",
+          "기타지역 12.16"
+        ],
+        "rank2": {
+          "start": "2026-12-17",
+          "end": "2026-12-17"
+        },
+        "rank2Areas": [
+          "해당지역 12.17",
+          "기타지역 12.17"
+        ],
+        "winner": "2026-12-23",
+        "contract": "2027-01-04"
+      },
+      "regulations": {
+        "투기과열지구": true,
+        "조정대상지역": true,
+        "분양가상한제": true,
+        "정비사업": false,
+        "공공주택지구": false,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://www.lottecastle.co.kr",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
+      "builder": "롯데건설(주)",
+      "developer": "주식회사 하나자산신탁",
+      "types": [
+        {
+          "type": "035.3230",
+          "supply": 16,
+          "special": 8,
+          "topAmount": 88350,
+          "specialKinds": {
+            "newborn": 2,
+            "newlywed": 3,
+            "first": 1,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "037.9190A",
+          "supply": 16,
+          "special": 8,
+          "topAmount": 101820,
+          "specialKinds": {
+            "newborn": 2,
+            "newlywed": 3,
+            "first": 1,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "037.8344B",
+          "supply": 19,
+          "special": 12,
+          "topAmount": 101970,
+          "specialKinds": {
+            "newborn": 3,
+            "newlywed": 4,
+            "first": 2,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "037.6645C",
+          "supply": 14,
+          "special": 8,
+          "topAmount": 100480,
+          "specialKinds": {
+            "newborn": 2,
+            "newlywed": 3,
+            "first": 1,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "039.9628B",
+          "supply": 18,
+          "special": 13,
+          "topAmount": 109260,
+          "specialKinds": {
+            "newborn": 3,
+            "newlywed": 4,
+            "first": 2,
+            "multichild": 0,
+            "parents": 1,
+            "youth": 0
+          }
+        },
+        {
+          "type": "046.7159",
+          "supply": 9,
+          "special": 5,
+          "topAmount": 117340,
+          "specialKinds": {
+            "newborn": 1,
+            "newlywed": 2,
+            "first": 0,
+            "multichild": 1,
+            "parents": 0,
+            "youth": 0
+          }
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000618",
+      "name": "의왕역 한신더휴(조합원 취소분)",
+      "region": "경기",
+      "unit": "의왕시",
+      "address": "경기도 의왕시 삼동 244-1번지 일원",
+      "kind": "APT",
+      "supplyKind": "민영",
+      "noticeDate": "2026-12-02",
+      "receiptStart": "2026-12-14",
+      "receiptEnd": "2026-12-17",
+      "winnerDate": "2026-12-23",
+      "overheated": true,
+      "schedule": {
+        "special": {
+          "start": "2026-12-14",
+          "end": "2026-12-14"
+        },
+        "rank1": {
+          "start": "2026-12-15",
+          "end": "2026-12-16"
+        },
+        "rank1Areas": [
+          "해당지역 12.15",
+          "기타지역 12.16"
+        ],
+        "rank2": {
+          "start": "2026-12-17",
+          "end": "2026-12-17"
+        },
+        "rank2Areas": [
+          "해당지역 12.17",
+          "기타지역 12.17"
+        ],
+        "winner": "2026-12-23",
+        "contract": "2027-01-04"
+      },
+      "regulations": {
+        "투기과열지구": true,
+        "조정대상지역": true,
+        "분양가상한제": false,
+        "정비사업": false,
+        "공공주택지구": false,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://의왕역한신더휴.kr",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618",
+      "builder": "한신공영(주)",
+      "developer": "우성4차아파트 및 주변가로주택정비사업조합",
+      "types": [
+        {
+          "type": "049.9881",
+          "supply": 1,
+          "special": 2,
+          "topAmount": 55700,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 1,
+            "first": 1,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "059.9942A",
+          "supply": 2,
+          "special": 2,
+          "topAmount": 73500,
+          "specialKinds": {
+            "newborn": 1,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 0,
+            "youth": 0
+          }
+        },
+        {
+          "type": "074.9930",
+          "supply": 2,
+          "special": 1,
+          "topAmount": 86200,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 0,
+            "parents": 1,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.9956A",
+          "supply": 5,
+          "special": 1,
+          "topAmount": 96200,
+          "specialKinds": {
+            "newborn": 0,
+            "newlywed": 0,
+            "first": 0,
+            "multichild": 1,
+            "parents": 0,
+            "youth": 0
+          }
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026000611",
+      "name": "병점복합타운 주복1블록 공공분양",
+      "region": "경기",
+      "unit": "화성시",
+      "address": "경기도 화성시 병점구 병점동, 진안동 일원 병점복합타운 내 주복1블록",
+      "kind": "APT",
+      "supplyKind": "국민",
+      "noticeDate": "2026-11-26",
+      "receiptStart": "2026-12-07",
+      "receiptEnd": "2026-12-10",
+      "winnerDate": "2026-12-23",
+      "overheated": false,
+      "schedule": {
+        "special": null,
+        "rank1": {
+          "start": "2026-12-07",
+          "end": "2026-12-08"
+        },
+        "rank1Areas": [
+          "해당지역 12.7~12.8",
+          "기타지역 12.7~12.8"
+        ],
+        "rank2": {
+          "start": "2026-12-09",
+          "end": "2026-12-10"
+        },
+        "rank2Areas": [
+          "해당지역 12.9~12.10",
+          "기타지역 12.9~12.10"
+        ],
+        "winner": "2026-12-23",
+        "contract": "2027-03-09"
+      },
+      "regulations": {
+        "투기과열지구": false,
+        "조정대상지역": false,
+        "분양가상한제": true,
+        "정비사업": false,
+        "공공주택지구": false,
+        "대규모택지개발지구": false,
+        "수도권내민영공공주택지구": false
+      },
+      "homepage": "https://apply.lh.or.kr",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611",
+      "builder": "(주)태왕이앤씨,우경건설(주), 토브디엔씨(주)",
+      "developer": "한국토지주택공사 경기남부지역본부",
+      "types": [
+        {
+          "type": "061.9800A",
+          "supply": 10,
+          "special": 26,
+          "topAmount": 50089,
+          "specialKinds": {
+            "newborn": 7,
+            "newlywed": 3,
+            "first": 6,
+            "multichild": 3,
+            "parents": 1,
+            "youth": 0
+          }
+        },
+        {
+          "type": "063.8300A",
+          "supply": 14,
+          "special": 40,
+          "topAmount": 51584,
+          "specialKinds": {
+            "newborn": 11,
+            "newlywed": 5,
+            "first": 8,
+            "multichild": 5,
+            "parents": 2,
+            "youth": 0
+          }
+        },
+        {
+          "type": "065.9900A",
+          "supply": 20,
+          "special": 58,
+          "topAmount": 53858,
+          "specialKinds": {
+            "newborn": 15,
+            "newlywed": 8,
+            "first": 11,
+            "multichild": 8,
+            "parents": 2,
+            "youth": 0
+          }
+        },
+        {
+          "type": "066.9700A",
+          "supply": 9,
+          "special": 29,
+          "topAmount": 54657,
+          "specialKinds": {
+            "newborn": 7,
+            "newlywed": 4,
+            "first": 6,
+            "multichild": 4,
+            "parents": 1,
+            "youth": 0
+          }
+        },
+        {
+          "type": "071.8800A",
+          "supply": 30,
+          "special": 89,
+          "topAmount": 58665,
+          "specialKinds": {
+            "newborn": 24,
+            "newlywed": 12,
+            "first": 18,
+            "multichild": 12,
+            "parents": 3,
+            "youth": 0
+          }
+        },
+        {
+          "type": "072.9800A",
+          "supply": 30,
+          "special": 90,
+          "topAmount": 59562,
+          "specialKinds": {
+            "newborn": 24,
+            "newlywed": 12,
+            "first": 18,
+            "multichild": 12,
+            "parents": 4,
+            "youth": 0
+          }
+        },
+        {
+          "type": "072.9800B",
+          "supply": 30,
+          "special": 90,
+          "topAmount": 59562,
+          "specialKinds": {
+            "newborn": 24,
+            "newlywed": 12,
+            "first": 18,
+            "multichild": 12,
+            "parents": 4,
+            "youth": 0
+          }
+        },
+        {
+          "type": "073.9900A",
+          "supply": 30,
+          "special": 89,
+          "topAmount": 60388,
+          "specialKinds": {
+            "newborn": 24,
+            "newlywed": 12,
+            "first": 18,
+            "multichild": 12,
+            "parents": 3,
+            "youth": 0
+          }
+        },
+        {
+          "type": "084.8100A",
+          "supply": 10,
+          "special": 32,
+          "topAmount": 69218,
+          "specialKinds": {
+            "newborn": 9,
+            "newlywed": 4,
+            "first": 6,
+            "multichild": 4,
+            "parents": 2,
+            "youth": 0
+          }
+        }
+      ]
+    }
+  ],
+  "remndr": [
+    {
+      "houseManageNo": "2026930054",
+      "name": "동작 보라매역 프리센트",
+      "region": "서울",
+      "unit": "동작구",
+      "address": "서울특별시 동작구 신대방동 377-1",
+      "homepage": "https://pricent.co.kr/",
+      "developer": "대신자산신탁 주식회사",
+      "kind": "불법행위 재공급",
+      "noticeDate": "2026-12-24",
+      "receiptStart": "2026-12-29",
+      "receiptEnd": "2026-12-30",
+      "winnerDate": "2027-01-05",
+      "contractDate": "2027-01-19",
+      "supply": 2,
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930054&pblancNo=2026930054",
+      "types": [
+        {
+          "type": "042.7600C",
+          "supply": 1,
+          "special": 0,
+          "topAmount": 66100
+        },
+        {
+          "type": "043.2110D",
+          "supply": 0,
+          "special": 1,
+          "topAmount": 68700
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026930052",
+      "name": "평택지제역자이",
+      "region": "경기",
+      "unit": "평택시",
+      "address": "경기도 평택시 지제동삭3로 11(영신지구 도시개발사업구역 A3BL)",
+      "homepage": null,
+      "developer": "교보자산신탁(주)",
+      "kind": "불법행위 재공급",
+      "noticeDate": "2026-12-23",
+      "receiptStart": "2026-12-28",
+      "receiptEnd": "2026-12-28",
+      "winnerDate": "2027-01-04",
+      "contractDate": "2027-01-12",
+      "supply": 1,
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930052&pblancNo=2026930052",
+      "types": [
+        {
+          "type": "084.9807B",
+          "supply": 0,
+          "special": 1,
+          "topAmount": 48680
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026910327",
+      "name": "해링턴 플레이스 문래",
+      "region": "서울",
+      "unit": "영등포구",
+      "address": "서울특별시 영등포구 문래동3가 27-1번지 일원",
+      "homepage": "https://www.해링턴플레이스문래.com",
+      "developer": "우리자산신탁 주식회사",
+      "kind": "무순위",
+      "noticeDate": "2026-12-23",
+      "receiptStart": "2026-12-28",
+      "receiptEnd": "2026-12-28",
+      "winnerDate": "2027-01-04",
+      "contractDate": "2027-01-09",
+      "supply": 128,
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910327&pblancNo=2026910327",
+      "types": [
+        {
+          "type": "084.9409A",
+          "supply": 56,
+          "special": 0,
+          "topAmount": 182700
+        },
+        {
+          "type": "084.9708B",
+          "supply": 33,
+          "special": 0,
+          "topAmount": 178500
+        },
+        {
+          "type": "084.9894C",
+          "supply": 39,
+          "special": 0,
+          "topAmount": 177500
+        }
+      ]
+    },
+    {
+      "houseManageNo": "2026910326",
+      "name": "아르뮤제자이",
+      "region": "경기",
+      "unit": "안산시",
+      "address": "경기도 안산시 상록구 성포동 586번지 일원",
+      "homepage": "https://xi.co.kr/armusee",
+      "developer": "우리자산신탁 주식회사",
+      "kind": "무순위",
+      "noticeDate": "2026-12-21",
+      "receiptStart": "2026-12-28",
+      "receiptEnd": "2026-12-28",
+      "winnerDate": "2027-01-04",
+      "contractDate": "2027-01-05",
+      "supply": 156,
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910326&pblancNo=2026910326",
+      "types": [
+        {
+          "type": "084.8861A",
+          "supply": 156,
+          "special": 0,
+          "topAmount": 110500
+        }
+      ]
+    }
+  ],
+  "lastWeekRows": [
+    {
+      "no": "2026000619",
+      "name": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
+      "sido": "경기",
+      "unit": "용인시",
+      "noticeDate": "2026-12-03",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619",
+      "address": "경기도 용인시 처인구 양지읍 양지리 산105-8번지 일원",
+      "houseTy": "059.9671A",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 2,
+          "req": 0,
+          "rate": null,
+          "shortage": 2
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 2,
+          "req": 6,
+          "rate": 3,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 2,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 2,
+          "req": 9,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000619",
+      "name": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
+      "sido": "경기",
+      "unit": "용인시",
+      "noticeDate": "2026-12-03",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619",
+      "address": "경기도 용인시 처인구 양지읍 양지리 산105-8번지 일원",
+      "houseTy": "059.9671A",
+      "band": "s",
+      "reside": "기타지역",
+      "min": 44,
+      "avg": 44,
+      "max": 44,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 2,
+          "req": 0,
+          "rate": null,
+          "shortage": 2
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 2,
+          "req": 6,
+          "rate": 3,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 2,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 2,
+          "req": 9,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000619",
+      "name": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
+      "sido": "경기",
+      "unit": "용인시",
+      "noticeDate": "2026-12-03",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619",
+      "address": "경기도 용인시 처인구 양지읍 양지리 산105-8번지 일원",
+      "houseTy": "059.9960B",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": 1
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 1,
+          "req": 2,
+          "rate": 2,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 1,
+          "req": 7,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000619",
+      "name": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
+      "sido": "경기",
+      "unit": "용인시",
+      "noticeDate": "2026-12-03",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619",
+      "address": "경기도 용인시 처인구 양지읍 양지리 산105-8번지 일원",
+      "houseTy": "059.9960B",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": 1
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 1,
+          "req": 2,
+          "rate": 2,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 1,
+          "req": 7,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000619",
+      "name": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
+      "sido": "경기",
+      "unit": "용인시",
+      "noticeDate": "2026-12-03",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619",
+      "address": "경기도 용인시 처인구 양지읍 양지리 산105-8번지 일원",
+      "houseTy": "069.9865A",
+      "band": "m",
+      "reside": "해당지역",
+      "min": 58,
+      "avg": 58,
+      "max": 58,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 1,
+          "req": 3,
+          "rate": 3,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 1,
+          "req": 6,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000619",
+      "name": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
+      "sido": "경기",
+      "unit": "용인시",
+      "noticeDate": "2026-12-03",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619",
+      "address": "경기도 용인시 처인구 양지읍 양지리 산105-8번지 일원",
+      "houseTy": "069.9865A",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 1,
+          "req": 3,
+          "rate": 3,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 1,
+          "req": 6,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000619",
+      "name": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
+      "sido": "경기",
+      "unit": "용인시",
+      "noticeDate": "2026-12-03",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619",
+      "address": "경기도 용인시 처인구 양지읍 양지리 산105-8번지 일원",
+      "houseTy": "084.9999A",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 1,
+          "req": 2,
+          "rate": 2,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 1,
+          "req": 6,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000619",
+      "name": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
+      "sido": "경기",
+      "unit": "용인시",
+      "noticeDate": "2026-12-03",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619",
+      "address": "경기도 용인시 처인구 양지읍 양지리 산105-8번지 일원",
+      "houseTy": "084.9999A",
+      "band": "m",
+      "reside": "기타지역",
+      "min": 61,
+      "avg": 61,
+      "max": 61,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 1,
+          "req": 2,
+          "rate": 2,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 1,
+          "req": 6,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000618",
+      "name": "의왕역 한신더휴(조합원 취소분)",
+      "sido": "경기",
+      "unit": "의왕시",
+      "noticeDate": "2026-12-02",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618",
+      "address": "경기도 의왕시 삼동 244-1번지 일원",
+      "houseTy": "049.9881",
+      "band": "s",
+      "reside": "해당지역",
+      "min": 42,
+      "avg": 42,
+      "max": 42,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 1,
+          "req": 7,
+          "rate": 7,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000618",
+      "name": "의왕역 한신더휴(조합원 취소분)",
+      "sido": "경기",
+      "unit": "의왕시",
+      "noticeDate": "2026-12-02",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618",
+      "address": "경기도 의왕시 삼동 244-1번지 일원",
+      "houseTy": "049.9881",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 1,
+          "req": 7,
+          "rate": 7,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 1,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000618",
+      "name": "의왕역 한신더휴(조합원 취소분)",
+      "sido": "경기",
+      "unit": "의왕시",
+      "noticeDate": "2026-12-02",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618",
+      "address": "경기도 의왕시 삼동 244-1번지 일원",
+      "houseTy": "059.9942A",
+      "band": "s",
+      "reside": "해당지역",
+      "min": 64,
+      "avg": 64,
+      "max": 64,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 2,
+          "req": 4,
+          "rate": 2,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 2,
+          "req": 87,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 2,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 2,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000618",
+      "name": "의왕역 한신더휴(조합원 취소분)",
+      "sido": "경기",
+      "unit": "의왕시",
+      "noticeDate": "2026-12-02",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618",
+      "address": "경기도 의왕시 삼동 244-1번지 일원",
+      "houseTy": "059.9942A",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 2,
+          "req": 4,
+          "rate": 2,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 2,
+          "req": 87,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 2,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 2,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000618",
+      "name": "의왕역 한신더휴(조합원 취소분)",
+      "sido": "경기",
+      "unit": "의왕시",
+      "noticeDate": "2026-12-02",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618",
+      "address": "경기도 의왕시 삼동 244-1번지 일원",
+      "houseTy": "074.9930",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 2,
+          "req": 0,
+          "rate": null,
+          "shortage": 2
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 2,
+          "req": 22,
+          "rate": 11,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 2,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 2,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000618",
+      "name": "의왕역 한신더휴(조합원 취소분)",
+      "sido": "경기",
+      "unit": "의왕시",
+      "noticeDate": "2026-12-02",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618",
+      "address": "경기도 의왕시 삼동 244-1번지 일원",
+      "houseTy": "074.9930",
+      "band": "m",
+      "reside": "기타지역",
+      "min": 59,
+      "avg": 61.5,
+      "max": 64,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 2,
+          "req": 0,
+          "rate": null,
+          "shortage": 2
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 2,
+          "req": 22,
+          "rate": 11,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 2,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 2,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000618",
+      "name": "의왕역 한신더휴(조합원 취소분)",
+      "sido": "경기",
+      "unit": "의왕시",
+      "noticeDate": "2026-12-02",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618",
+      "address": "경기도 의왕시 삼동 244-1번지 일원",
+      "houseTy": "084.9956A",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 5,
+          "req": 5,
+          "rate": 1,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 5,
+          "req": 15,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 5,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 5,
+          "req": 47,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000618",
+      "name": "의왕역 한신더휴(조합원 취소분)",
+      "sido": "경기",
+      "unit": "의왕시",
+      "noticeDate": "2026-12-02",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618",
+      "address": "경기도 의왕시 삼동 244-1번지 일원",
+      "houseTy": "084.9956A",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 5,
+          "req": 5,
+          "rate": 1,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 5,
+          "req": 15,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 5,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 5,
+          "req": 47,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000611",
+      "name": "병점복합타운 주복1블록 공공분양",
+      "sido": "경기",
+      "unit": "화성시",
+      "noticeDate": "2026-11-26",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611",
+      "address": "경기도 화성시 병점구 병점동, 진안동 일원 병점복합타운 내 주복1블록",
+      "houseTy": "061.9800A",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000611",
+      "name": "병점복합타운 주복1블록 공공분양",
+      "sido": "경기",
+      "unit": "화성시",
+      "noticeDate": "2026-11-26",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611",
+      "address": "경기도 화성시 병점구 병점동, 진안동 일원 병점복합타운 내 주복1블록",
+      "houseTy": "061.9800A",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000611",
+      "name": "병점복합타운 주복1블록 공공분양",
+      "sido": "경기",
+      "unit": "화성시",
+      "noticeDate": "2026-11-26",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611",
+      "address": "경기도 화성시 병점구 병점동, 진안동 일원 병점복합타운 내 주복1블록",
+      "houseTy": "063.8300A",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000611",
+      "name": "병점복합타운 주복1블록 공공분양",
+      "sido": "경기",
+      "unit": "화성시",
+      "noticeDate": "2026-11-26",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611",
+      "address": "경기도 화성시 병점구 병점동, 진안동 일원 병점복합타운 내 주복1블록",
+      "houseTy": "063.8300A",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000611",
+      "name": "병점복합타운 주복1블록 공공분양",
+      "sido": "경기",
+      "unit": "화성시",
+      "noticeDate": "2026-11-26",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611",
+      "address": "경기도 화성시 병점구 병점동, 진안동 일원 병점복합타운 내 주복1블록",
+      "houseTy": "065.9900A",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000611",
+      "name": "병점복합타운 주복1블록 공공분양",
+      "sido": "경기",
+      "unit": "화성시",
+      "noticeDate": "2026-11-26",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611",
+      "address": "경기도 화성시 병점구 병점동, 진안동 일원 병점복합타운 내 주복1블록",
+      "houseTy": "065.9900A",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000611",
+      "name": "병점복합타운 주복1블록 공공분양",
+      "sido": "경기",
+      "unit": "화성시",
+      "noticeDate": "2026-11-26",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611",
+      "address": "경기도 화성시 병점구 병점동, 진안동 일원 병점복합타운 내 주복1블록",
+      "houseTy": "066.9700A",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000611",
+      "name": "병점복합타운 주복1블록 공공분양",
+      "sido": "경기",
+      "unit": "화성시",
+      "noticeDate": "2026-11-26",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611",
+      "address": "경기도 화성시 병점구 병점동, 진안동 일원 병점복합타운 내 주복1블록",
+      "houseTy": "066.9700A",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000611",
+      "name": "병점복합타운 주복1블록 공공분양",
+      "sido": "경기",
+      "unit": "화성시",
+      "noticeDate": "2026-11-26",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611",
+      "address": "경기도 화성시 병점구 병점동, 진안동 일원 병점복합타운 내 주복1블록",
+      "houseTy": "071.8800A",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000611",
+      "name": "병점복합타운 주복1블록 공공분양",
+      "sido": "경기",
+      "unit": "화성시",
+      "noticeDate": "2026-11-26",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611",
+      "address": "경기도 화성시 병점구 병점동, 진안동 일원 병점복합타운 내 주복1블록",
+      "houseTy": "071.8800A",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000611",
+      "name": "병점복합타운 주복1블록 공공분양",
+      "sido": "경기",
+      "unit": "화성시",
+      "noticeDate": "2026-11-26",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611",
+      "address": "경기도 화성시 병점구 병점동, 진안동 일원 병점복합타운 내 주복1블록",
+      "houseTy": "072.9800A",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000611",
+      "name": "병점복합타운 주복1블록 공공분양",
+      "sido": "경기",
+      "unit": "화성시",
+      "noticeDate": "2026-11-26",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611",
+      "address": "경기도 화성시 병점구 병점동, 진안동 일원 병점복합타운 내 주복1블록",
+      "houseTy": "072.9800A",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000611",
+      "name": "병점복합타운 주복1블록 공공분양",
+      "sido": "경기",
+      "unit": "화성시",
+      "noticeDate": "2026-11-26",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611",
+      "address": "경기도 화성시 병점구 병점동, 진안동 일원 병점복합타운 내 주복1블록",
+      "houseTy": "072.9800B",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000611",
+      "name": "병점복합타운 주복1블록 공공분양",
+      "sido": "경기",
+      "unit": "화성시",
+      "noticeDate": "2026-11-26",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611",
+      "address": "경기도 화성시 병점구 병점동, 진안동 일원 병점복합타운 내 주복1블록",
+      "houseTy": "072.9800B",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000611",
+      "name": "병점복합타운 주복1블록 공공분양",
+      "sido": "경기",
+      "unit": "화성시",
+      "noticeDate": "2026-11-26",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611",
+      "address": "경기도 화성시 병점구 병점동, 진안동 일원 병점복합타운 내 주복1블록",
+      "houseTy": "073.9900A",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000611",
+      "name": "병점복합타운 주복1블록 공공분양",
+      "sido": "경기",
+      "unit": "화성시",
+      "noticeDate": "2026-11-26",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611",
+      "address": "경기도 화성시 병점구 병점동, 진안동 일원 병점복합타운 내 주복1블록",
+      "houseTy": "073.9900A",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000611",
+      "name": "병점복합타운 주복1블록 공공분양",
+      "sido": "경기",
+      "unit": "화성시",
+      "noticeDate": "2026-11-26",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611",
+      "address": "경기도 화성시 병점구 병점동, 진안동 일원 병점복합타운 내 주복1블록",
+      "houseTy": "084.8100A",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000611",
+      "name": "병점복합타운 주복1블록 공공분양",
+      "sido": "경기",
+      "unit": "화성시",
+      "noticeDate": "2026-11-26",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611",
+      "address": "경기도 화성시 병점구 병점동, 진안동 일원 병점복합타운 내 주복1블록",
+      "houseTy": "084.8100A",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": []
+    },
+    {
+      "no": "2026000595",
+      "name": "용인반도체클러스터 라온프라이빗 파크원",
+      "sido": "경기",
+      "unit": "용인시",
+      "noticeDate": "2026-12-04",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595",
+      "address": "경기도 용인시 처인구 원삼면 용인반도체클러스터 일반산업단지 D2BL",
+      "houseTy": "059.9800A",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 165,
+          "req": 8,
+          "rate": null,
+          "shortage": 157
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 165,
+          "req": 19,
+          "rate": null,
+          "shortage": 138
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 165,
+          "req": 2,
+          "rate": null,
+          "shortage": 136
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 165,
+          "req": 13,
+          "rate": null,
+          "shortage": 123
+        }
+      ]
+    },
+    {
+      "no": "2026000595",
+      "name": "용인반도체클러스터 라온프라이빗 파크원",
+      "sido": "경기",
+      "unit": "용인시",
+      "noticeDate": "2026-12-04",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595",
+      "address": "경기도 용인시 처인구 원삼면 용인반도체클러스터 일반산업단지 D2BL",
+      "houseTy": "059.9800A",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 165,
+          "req": 8,
+          "rate": null,
+          "shortage": 157
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 165,
+          "req": 19,
+          "rate": null,
+          "shortage": 138
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 165,
+          "req": 2,
+          "rate": null,
+          "shortage": 136
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 165,
+          "req": 13,
+          "rate": null,
+          "shortage": 123
+        }
+      ]
+    },
+    {
+      "no": "2026000595",
+      "name": "용인반도체클러스터 라온프라이빗 파크원",
+      "sido": "경기",
+      "unit": "용인시",
+      "noticeDate": "2026-12-04",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595",
+      "address": "경기도 용인시 처인구 원삼면 용인반도체클러스터 일반산업단지 D2BL",
+      "houseTy": "059.9800B",
+      "band": "s",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 107,
+          "req": 1,
+          "rate": null,
+          "shortage": 106
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 107,
+          "req": 10,
+          "rate": null,
+          "shortage": 96
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 107,
+          "req": 1,
+          "rate": null,
+          "shortage": 95
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 107,
+          "req": 7,
+          "rate": null,
+          "shortage": 88
+        }
+      ]
+    },
+    {
+      "no": "2026000595",
+      "name": "용인반도체클러스터 라온프라이빗 파크원",
+      "sido": "경기",
+      "unit": "용인시",
+      "noticeDate": "2026-12-04",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595",
+      "address": "경기도 용인시 처인구 원삼면 용인반도체클러스터 일반산업단지 D2BL",
+      "houseTy": "059.9800B",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 107,
+          "req": 1,
+          "rate": null,
+          "shortage": 106
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 107,
+          "req": 10,
+          "rate": null,
+          "shortage": 96
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 107,
+          "req": 1,
+          "rate": null,
+          "shortage": 95
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 107,
+          "req": 7,
+          "rate": null,
+          "shortage": 88
+        }
+      ]
+    },
+    {
+      "no": "2026000595",
+      "name": "용인반도체클러스터 라온프라이빗 파크원",
+      "sido": "경기",
+      "unit": "용인시",
+      "noticeDate": "2026-12-04",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595",
+      "address": "경기도 용인시 처인구 원삼면 용인반도체클러스터 일반산업단지 D2BL",
+      "houseTy": "084.9800",
+      "band": "m",
+      "reside": "해당지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 184,
+          "req": 1,
+          "rate": null,
+          "shortage": 183
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 184,
+          "req": 23,
+          "rate": null,
+          "shortage": 160
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 184,
+          "req": 3,
+          "rate": null,
+          "shortage": 157
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 184,
+          "req": 18,
+          "rate": null,
+          "shortage": 139
+        }
+      ]
+    },
+    {
+      "no": "2026000595",
+      "name": "용인반도체클러스터 라온프라이빗 파크원",
+      "sido": "경기",
+      "unit": "용인시",
+      "noticeDate": "2026-12-04",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595",
+      "address": "경기도 용인시 처인구 원삼면 용인반도체클러스터 일반산업단지 D2BL",
+      "houseTy": "084.9800",
+      "band": "m",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 184,
+          "req": 1,
+          "rate": null,
+          "shortage": 183
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 184,
+          "req": 23,
+          "rate": null,
+          "shortage": 160
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 184,
+          "req": 3,
+          "rate": null,
+          "shortage": 157
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 184,
+          "req": 18,
+          "rate": null,
+          "shortage": 139
+        }
+      ]
+    },
+    {
+      "no": "2026000547",
+      "name": "서초 롯데캐슬 아트팰리스",
+      "sido": "서울",
+      "unit": "서초구",
+      "noticeDate": "2026-12-03",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
+      "address": "서울특별시 서초구 서초동 1448번지",
+      "houseTy": "035.3230",
+      "band": "s",
+      "reside": "해당지역",
+      "min": 54,
+      "avg": 55.57,
+      "max": 59,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 16,
+          "req": 332,
+          "rate": 20.75,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 16,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 16,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 16,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000547",
+      "name": "서초 롯데캐슬 아트팰리스",
+      "sido": "서울",
+      "unit": "서초구",
+      "noticeDate": "2026-12-03",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
+      "address": "서울특별시 서초구 서초동 1448번지",
+      "houseTy": "035.3230",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 16,
+          "req": 332,
+          "rate": 20.75,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 16,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 16,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 16,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000547",
+      "name": "서초 롯데캐슬 아트팰리스",
+      "sido": "서울",
+      "unit": "서초구",
+      "noticeDate": "2026-12-03",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
+      "address": "서울특별시 서초구 서초동 1448번지",
+      "houseTy": "037.9190A",
+      "band": "s",
+      "reside": "해당지역",
+      "min": 53,
+      "avg": 55.71,
+      "max": 64,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 16,
+          "req": 122,
+          "rate": 7.63,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 16,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 16,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 16,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000547",
+      "name": "서초 롯데캐슬 아트팰리스",
+      "sido": "서울",
+      "unit": "서초구",
+      "noticeDate": "2026-12-03",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
+      "address": "서울특별시 서초구 서초동 1448번지",
+      "houseTy": "037.9190A",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 16,
+          "req": 122,
+          "rate": 7.63,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 16,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 16,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 16,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000547",
+      "name": "서초 롯데캐슬 아트팰리스",
+      "sido": "서울",
+      "unit": "서초구",
+      "noticeDate": "2026-12-03",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
+      "address": "서울특별시 서초구 서초동 1448번지",
+      "houseTy": "037.8344B",
+      "band": "s",
+      "reside": "해당지역",
+      "min": 59,
+      "avg": 61.38,
+      "max": 67,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 19,
+          "req": 426,
+          "rate": 22.42,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 19,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 19,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 19,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000547",
+      "name": "서초 롯데캐슬 아트팰리스",
+      "sido": "서울",
+      "unit": "서초구",
+      "noticeDate": "2026-12-03",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
+      "address": "서울특별시 서초구 서초동 1448번지",
+      "houseTy": "037.8344B",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 19,
+          "req": 426,
+          "rate": 22.42,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 19,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 19,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 19,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000547",
+      "name": "서초 롯데캐슬 아트팰리스",
+      "sido": "서울",
+      "unit": "서초구",
+      "noticeDate": "2026-12-03",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
+      "address": "서울특별시 서초구 서초동 1448번지",
+      "houseTy": "037.6645C",
+      "band": "s",
+      "reside": "해당지역",
+      "min": 54,
+      "avg": 57.83,
+      "max": 59,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 14,
+          "req": 84,
+          "rate": 6,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 14,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 14,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 14,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000547",
+      "name": "서초 롯데캐슬 아트팰리스",
+      "sido": "서울",
+      "unit": "서초구",
+      "noticeDate": "2026-12-03",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
+      "address": "서울특별시 서초구 서초동 1448번지",
+      "houseTy": "037.6645C",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 14,
+          "req": 84,
+          "rate": 6,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 14,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 14,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 14,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000547",
+      "name": "서초 롯데캐슬 아트팰리스",
+      "sido": "서울",
+      "unit": "서초구",
+      "noticeDate": "2026-12-03",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
+      "address": "서울특별시 서초구 서초동 1448번지",
+      "houseTy": "039.9628B",
+      "band": "s",
+      "reside": "해당지역",
+      "min": 64,
+      "avg": 66,
+      "max": 69,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 18,
+          "req": 716,
+          "rate": 39.78,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 18,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 18,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 18,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000547",
+      "name": "서초 롯데캐슬 아트팰리스",
+      "sido": "서울",
+      "unit": "서초구",
+      "noticeDate": "2026-12-03",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
+      "address": "서울특별시 서초구 서초동 1448번지",
+      "houseTy": "039.9628B",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 18,
+          "req": 716,
+          "rate": 39.78,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 18,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 18,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 18,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000547",
+      "name": "서초 롯데캐슬 아트팰리스",
+      "sido": "서울",
+      "unit": "서초구",
+      "noticeDate": "2026-12-03",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
+      "address": "서울특별시 서초구 서초동 1448번지",
+      "houseTy": "046.7159",
+      "band": "s",
+      "reside": "해당지역",
+      "min": 65,
+      "avg": 67,
+      "max": 69,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 9,
+          "req": 577,
+          "rate": 64.11,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 9,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 9,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 9,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    },
+    {
+      "no": "2026000547",
+      "name": "서초 롯데캐슬 아트팰리스",
+      "sido": "서울",
+      "unit": "서초구",
+      "noticeDate": "2026-12-03",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
+      "address": "서울특별시 서초구 서초동 1448번지",
+      "houseTy": "046.7159",
+      "band": "s",
+      "reside": "기타지역",
+      "min": null,
+      "avg": null,
+      "max": null,
+      "cmpet": [
+        {
+          "rank": 1,
+          "reside": "해당지역",
+          "supply": 9,
+          "req": 577,
+          "rate": 64.11,
+          "shortage": null
+        },
+        {
+          "rank": 1,
+          "reside": "기타지역",
+          "supply": 9,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "해당지역",
+          "supply": 9,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        },
+        {
+          "rank": 2,
+          "reside": "기타지역",
+          "supply": 9,
+          "req": 0,
+          "rate": null,
+          "shortage": null
+        }
+      ]
+    }
+  ]
+}
