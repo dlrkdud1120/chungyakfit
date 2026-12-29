@@ -3730,6 +3730,43 @@
       "candidates": [],
       "pdf": "없음: 모집공고 PDF 이미지가 기준에 맞지 않음 (가장 큰 것 377×374: 가로 377px (600px 미만))"
     },
+    "진위역 서희스타힐스 더 파크뷰(조합원 취소분)": {
+      "checkedAt": "2026-12-29",
+      "homepage": "https://starhills-jinwi.com",
+      "candidates": [
+        {
+          "url": "https://starhills-jinwi.com/assets/images/aerial.webp",
+          "width": 1920,
+          "height": 1440
+        },
+        {
+          "url": "https://starhills-jinwi.com/assets/images/location.webp",
+          "width": 1920,
+          "height": 1440
+        },
+        {
+          "url": "https://starhills-jinwi.com/assets/images/siteplan.webp",
+          "width": 1920,
+          "height": 1187,
+          "note": "단순함 (entropy 6.53 < 6.8)"
+        },
+        {
+          "url": "https://starhills-jinwi.com/assets/images/hero.webp",
+          "width": 1920,
+          "height": 1023
+        },
+        {
+          "url": "https://starhills-jinwi.com/assets/images/location-leaflet-fast.webp",
+          "width": 1600,
+          "height": 1170
+        },
+        {
+          "url": "https://starhills-jinwi.com/assets/images/print-pc-fast.webp",
+          "width": 1920,
+          "height": 960
+        }
+      ]
+    },
     "창경궁 롯데캐슬 시그니처": {
       "checkedAt": "2026-11-24",
       "homepage": "https://www.lottecastle.co.kr/",
@@ -3896,6 +3933,46 @@
     },
     "청계 노르웨이숲(14차)": {
       "checkedAt": "2026-11-24",
+      "homepage": "https://청계노르웨이숲.com",
+      "candidates": [
+        {
+          "url": "https://xn--989a62gh9h1mjj1f9xaj1y.com/assets/images/main/visual-bg-01.jpg",
+          "width": 1920,
+          "height": 970
+        },
+        {
+          "url": "https://xn--989a62gh9h1mjj1f9xaj1y.com/assets/images/main/visual-bg-new-01.jpg",
+          "width": 1920,
+          "height": 970
+        },
+        {
+          "url": "https://xn--989a62gh9h1mjj1f9xaj1y.com/assets/images/main/unit-bg.jpg",
+          "width": 1920,
+          "height": 970,
+          "note": "단순함 (entropy 1.51 < 6.8)"
+        },
+        {
+          "url": "https://xn--989a62gh9h1mjj1f9xaj1y.com/assets/images/main/schedule-bg.jpg",
+          "width": 1920,
+          "height": 970,
+          "note": "단순함 (entropy 4.92 < 6.8)"
+        },
+        {
+          "url": "https://xn--989a62gh9h1mjj1f9xaj1y.com/assets/images/main/location-bg.png",
+          "width": 1920,
+          "height": 970,
+          "note": "단순함 (entropy 3.90 < 6.8)"
+        },
+        {
+          "url": "https://xn--989a62gh9h1mjj1f9xaj1y.com/assets/images/main/contact-bg.png",
+          "width": 1920,
+          "height": 970,
+          "note": "단순함 (entropy 4.26 < 6.8)"
+        }
+      ]
+    },
+    "청계 노르웨이숲(15차)": {
+      "checkedAt": "2026-12-29",
       "homepage": "https://청계노르웨이숲.com",
       "candidates": [
         {
