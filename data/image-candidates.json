@@ -161,6 +161,17 @@
         }
       ]
     },
+    "고양창릉지구 S-2블록 공공분양주택": {
+      "checkedAt": "2026-12-31",
+      "homepage": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1027",
+      "candidates": [
+        {
+          "url": "https://apply.lh.or.kr/upload/Files/upload_dec/2026/HSL/12/30/2026123070215132.jpg",
+          "width": 4583,
+          "height": 4346
+        }
+      ]
+    },
     "고척 푸르지오 힐스테이트": {
       "checkedAt": "2026-11-24",
       "homepage": "https://prugio.com/hb/2025/gocheok/",
@@ -353,6 +364,46 @@
       "homepage": null,
       "candidates": [],
       "pdf": "없음: 모집공고 PDF 이미지가 기준에 맞지 않음 (가장 큰 것 377×374: 가로 377px (600px 미만))"
+    },
+    "구리갈매역세권 S-1블록 우미 린 더 시그니처": {
+      "checkedAt": "2026-12-31",
+      "homepage": "https://gg1.lynn.co.kr/",
+      "candidates": [
+        {
+          "url": "https://gg1.lynn.co.kr/upload/datacenter/7e149b71a96e4849ab4ad129de0cd981.jpg",
+          "width": 1105,
+          "height": 5603,
+          "note": "비율 0.20 (1.2~2.2 밖)"
+        },
+        {
+          "url": "https://gg1.lynn.co.kr/upload/datacenter/82b367d921e143ef95041c11b50dada3.jpg",
+          "width": 1100,
+          "height": 1590,
+          "note": "비율 0.69 (1.2~2.2 밖)"
+        },
+        {
+          "url": "https://gg1.lynn.co.kr/resources/assets/v4/images/main/brand_motion_img.jpg",
+          "width": 1536,
+          "height": 729
+        },
+        {
+          "url": "https://gg1.lynn.co.kr/upload/datacenter/1f5f639db14349028f2473a095c49408.png",
+          "width": 1000,
+          "height": 729,
+          "note": "투명한 부분이 34% (장식용 이미지)"
+        },
+        {
+          "url": "https://gg1.lynn.co.kr/resources/assets/v4/images/main/community_inner_img01.jpg",
+          "width": 970,
+          "height": 729
+        },
+        {
+          "url": "https://gg1.lynn.co.kr/resources/assets/v4/images/main/community_inner_img02.jpg",
+          "width": 970,
+          "height": 729,
+          "note": "단순함 (entropy 6.70 < 6.8)"
+        }
+      ]
     },
     "구리역 하이니티 리버파크": {
       "checkedAt": "2026-12-05",
@@ -2198,6 +2249,17 @@
       "homepage": null,
       "candidates": [],
       "pdf": "없음: 모집공고 PDF 이미지가 기준에 맞지 않음 (가장 큰 것 377×374: 가로 377px (600px 미만))"
+    },
+    "안산신길2 A-1블록 신혼희망타운(공공분양)(본청약)": {
+      "checkedAt": "2026-12-31",
+      "homepage": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1027",
+      "candidates": [
+        {
+          "url": "https://apply.lh.or.kr/upload/Files/upload_dec/2026/HSL/12/26/2026122670156728.jpg",
+          "width": 1417,
+          "height": 1218
+        }
+      ]
     },
     "안양 에버포레 자연앤 e편한세상(A1BL)": {
       "checkedAt": "2026-12-05",

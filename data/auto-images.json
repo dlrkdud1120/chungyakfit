@@ -37,6 +37,20 @@
       "source": "분양 홈페이지"
     },
     {
+      "name": "고양창릉지구 S-2블록 공공분양주택",
+      "image": "https://apply.lh.or.kr/upload/Files/upload_dec/2026/HSL/12/30/2026123070215132.jpg",
+      "homepage": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1027",
+      "checkedAt": "2026-12-31",
+      "source": "LH청약플러스"
+    },
+    {
+      "name": "고양창릉지구 S-2블록 지분적립형 분양주택",
+      "image": "https://apply.lh.or.kr/upload/Files/upload_dec/2026/HSL/12/30/2026123070215132.jpg",
+      "homepage": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1027",
+      "checkedAt": "2026-12-31",
+      "source": "LH청약플러스"
+    },
+    {
       "name": "고척 푸르지오 힐스테이트",
       "image": "https://prugio.com/hb/2025/gocheok/assets/images/main/premium-bg-03.jpg",
       "homepage": "https://prugio.com/hb/2025/gocheok/",
@@ -69,6 +83,13 @@
       "image": "https://guri.ensvil.com/bon/img/mimg01.jpg",
       "homepage": "https://guri.ensvil.com/",
       "checkedAt": "2026-11-17",
+      "source": "분양 홈페이지"
+    },
+    {
+      "name": "구리갈매역세권 S-1블록 우미 린 더 시그니처",
+      "image": "https://gg1.lynn.co.kr/resources/assets/v4/images/main/brand_motion_img.jpg",
+      "homepage": "https://gg1.lynn.co.kr/",
+      "checkedAt": "2026-12-31",
       "source": "분양 홈페이지"
     },
     {
@@ -386,6 +407,13 @@
       "homepage": "https://아크메르동탄.kr",
       "checkedAt": "2026-11-17",
       "source": "분양 홈페이지"
+    },
+    {
+      "name": "안산신길2 A-1블록 신혼희망타운(공공분양)(본청약)",
+      "image": "https://apply.lh.or.kr/upload/Files/upload_dec/2026/HSL/12/26/2026122670156728.jpg",
+      "homepage": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1027",
+      "checkedAt": "2026-12-31",
+      "source": "LH청약플러스"
     },
     {
       "name": "안산신길2 A-6블록 신혼희망타운(공공분양)(본청약)",
